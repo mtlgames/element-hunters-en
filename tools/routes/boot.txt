@@ -1,0 +1,6 @@
+# Cold boot to the title (up by frame 600), then Start and A into a new game: ends on the face/hair picker.
+700 -
+6 start
+300 -
+6 a
+300 -
