@@ -12,7 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| text.md | files, encoding, string tables, control codes, fonts | container verified; control codes guessed |
+| text.md | files, encoding, string tables, control codes, fonts, buffers | container, fonts, spacing, buffers verified |
+| boxes/ | one shot per box of docs/boxes.tsv (marker build filled to the limit) | measured |
 | graphics.md | formats and the graphics-text survey | formats verified; readings unverified |
-| scripts.md | scene numbers, warp hooks, text expander | verified by the debug tool |
+| scripts.md | scene numbers, warp hooks, game modes, flags, text expander | verified by the debug tool |
 | prior-work.md | earlier fan patch, official names | from web pages |

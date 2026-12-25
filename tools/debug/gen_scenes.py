@@ -46,6 +46,10 @@ def main():
             rows.setdefault(name, [False, 60])
             if step[0] == "MAP":
                 rows[name][0] = True
+            elif step[0] == "MODE":
+                rows[name][1] += 700 + 6 + 300 + 6 + 500  # the steps warp.lua plays for MODE
+            elif step[0] == "DO":
+                rows[name][1] += sum(int((key.split("@") + ["8"])[1]) + 62 for key in step[1:])
             else:
                 rows[name][1] += int(step[0])
     # a menu with a MAP line starts after the new game, which takes NEWGAME frames

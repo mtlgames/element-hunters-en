@@ -39,8 +39,8 @@ Expander `0x02008FF8(mgr, r1 = UTF-16LE ptr)` handles `0x0000`, `0x0001`, `0x000
 | 0x000A | 0 | `{nl}` | 4,597×; newline |
 | 0x000B | 0 | `{page}` | 540×; end of message page (wait for button), always last before `0x0000` |
 | 0x000F | 0 | `{prompt}` | 73×; end of prompt (yes/no?), always last before `0x0000` |
-| 0x0012 | 0 | `{col12}` | 41×; colour start (buttons), balanced with `0x0010` (exact colour unverified) |
-| 0x0014 | 0 | `{col14}` | 40×; colour start (key terms), balanced with `0x0010` (exact colour unverified) |
+| 0x0012 | 0 | `{col12}` | 41×; colour start (buttons), balanced with `0x0010`; green (verified in-game) |
+| 0x0014 | 0 | `{col14}` | 40×; colour start (key terms), balanced with `0x0010`; red (verified in-game) |
 | 0x0010 | 0 | `{/col}` | 81×; colour end |
 
 Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045` contains literal fullwidth `｛緑：ＬやＲボタン｝` (apparent authoring typo). `MessMode:164..183` hold the name-entry character grid (marked `data`). `MessEvent.dat` has a non-monotonic tail `[22, 1]` in its group table, preserved verbatim.
@@ -53,9 +53,24 @@ Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045
 | LC12_OPED.NFTR | 12x12 2bpp | 483 | space , - . / 0-9 A-Z a-z |
 | LC8.NFTR | 7x7 1bpp | 69 | none (katakana) |
 
-ASCII glyphs all advance 7 px (`i` is 2 px wide, advances 7). Missing punctuation must be added. Unverified: whether the
-renderer reads CWDH advances (if it does, proportional widths are a font-only edit). Longest Japanese lines: 17-19
-characters in Talk/Scenario (12 px each), 3 lines per page.
+**The renderer reads the CWDH advances (verified in-game), so proportional English is a font edit only, no code.**
+`tools/fonts.py` builds the English fonts: LC12* get proportional letters (digits stay 7 px) and the missing punctuation
+(`fonts/lc12_extra.txt`), LC8 gets a Latin alphabet (`fonts/lc8_latin.txt`). Glyph pixels: 1 = ink, 2 = drop shadow.
+
+- LC8 draws the element names beside the atomic number (bank, viewer, recipes) (verified). Other screens use the 12 px fonts.
+- Menus draw letters 1 px tighter than the font says (`gap=-1` in `docs/boxes.tsv`) (measured).
+- The dialogue box wraps by itself at the pixel width, mid-word, so breaks must be stored; after 3 lines it waits for a
+  button and scrolls on, so a message can be longer than the Japanese (verified).
+- `{col12}` is green, `{col14}` red (verified).
+- The player name holds 8 characters; a longer default name (`MessMode:191`) ends in a black screen (verified).
+- The current mission's title and description are copied into a 0x680-byte heap record with 0x100 bytes for each (title
+  `+0x480`, description `+0x580`; unchecked copy at `0x0209DB38`). More than 127 characters hangs the next screen change
+  (verified). `tools/code_patches.py` enlarges the record: the description holds 447. Everything else is drawn straight
+  from the loaded file, which gets as much memory as it needs (verified: all files at 2-3 times their size).
+- Mission info and report place the field after a label by its character count, not its width: count x 14 px (`0x02123EBC`,
+  `0x021242E0`), x 12 (`0x021241DC`), x 7 (`0x021238F8`, `0x02124394`). English labels leave a gap there: change the
+  factors in phase 7.
+- Box limits: `docs/boxes.tsv`, checked by `tools/boxmap.py`.
 
 ## Code
 arm9 is BLZ-compressed (957,260 -> 1,605,176 bytes; `ndspy.codeCompression.decompress`; recompressing matches size and

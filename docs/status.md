@@ -2,22 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Last build: `build/element-hunters_en.nds` (identity, sha1 `6a259aa20f986bea90776ba20dc4118e999ca920`, smoke ok).
-- **Done:** phases 0-1 (setup, recon). Phase 2 (debug tool): `tools/debug/`, 357/357 scenes from cold boot, string
-  viewer; hooks in `docs/re/scripts.md`. No save editor: every scene is reached by warp. Phase 3 (identity build):
-  `tools/ndsrom.py`, `tools/mess.py`, `tools/build.py`, `tests/test_identity.py` (byte-identical ROM and all 10
-  `mess/*.dat` containers; 2,030/2,030 `2d/` LZ10 files and `arm9` BLZ decompress identically after recompression).
-  Phase 4 (extract): verified expander control codes at `0x02008FF8` (`docs/re/text.md`), added `decode`/`encode`
-  to `tools/mess.py`, extracted all 10 `mess/*.dat` files to `script/*.json` via `tools/extract.py` (6,508 strings:
-  4,802 `todo`, 1,706 `data`), verified byte-identical roundtrip and full coverage in `tests/test_extract.py`.
-- **Next:** phase 5: font/VWF spike, verify `{col12}`/`{col14}` colours in-game, marker build, and `docs/boxes.tsv`
-  width gate (`boxes.py`).
+- **Phase:** 6. Translate, not started. Last build: `build/element-hunters_en.nds` (English fonts and code patch, no
+  English text yet, sha1 `f38530adad325230884d745893ef486ad1365d11`, smoke ok).
+- **Done:** phases 0-4 (setup, recon, debug tool, identity build, extract). Phase 5 (engine spike, marker build):
+  - Fonts: the game reads per-letter widths, so proportional English is a font edit (`tools/fonts.py`, `fonts/`).
+  - Code: one patch (`tools/code_patches.py`): the mission description buffer, which hung the game when overrun.
+  - Boxes: `docs/boxes.tsv` (40 boxes, a shot each in `docs/re/boxes/`), gate `tools/boxmap.py`: every string mapped to
+    a box, English checked in pixels, lines and glyphs. Marker build: `tools/build.py --marker`.
+- **Next:** phase 6: glossary, `tools/batches.py` over `script/*.json` (fill `en`), and the graphics-text redraws beside it.
+- **For the translators** (limits in `docs/boxes.tsv`):
+  - Store line breaks (`{nl}`): the game wraps mid-word. Dialogue: 3 lines of 184 px (~30 letters), the third 168 px;
+    longer text pages by itself every 3 lines, so a message may use more lines than the Japanese.
+  - Speaker names 103 px (~17 letters). Element names 72 px in the small font.
+  - Default player name (`MessMode:191`): 8 characters at most.
+- **For phase 7:**
+  - Mission info places the target after its label by character count (addresses in `docs/re/text.md`): narrow the factors.
+  - The name entry grid types kana first; the tabs `MessMode:187-190` and grid strings decide which letters are offered.
 - **Limits of the debug tool:**
   - Events/talk/bosses are called over the lobby or a mission map, not their own place: backgrounds and actors can differ.
-  - About 21 short talk scripts (`tk*_n003/007/008/009` kind) show only the map in their proof shot (line probably
-    gated on a flag). Cover their text with the string viewer.
-  - Menus: only title, character maker, name entry and the info panel. Mission results, profile, equipment, save/load
-    screens have no scene yet: add to `tools/debug/menus.txt` before phase 8.
+  - Talk scripts (`sc_tk*`) called that way show empty or garbled boxes, in the dump too. Cover their text with the string
+    viewer or by talking to the characters.
+  - The teacher's help list (`MessTalk:2079-2098`) has no route; its buttons are the same kind as the lab's (`box_talk_button`).
   - Viewer strings with an embedded `0000` spill their tail into the next name slot.
   - A `regen.py` full run takes ~35 min at 6 jobs; `--resume` skips states newer than the ROM.
 - **Seen so far:** game code BELJ (maker AF), 32 MB dump. Title is up by frame 600. Drawn-text suspects on the face

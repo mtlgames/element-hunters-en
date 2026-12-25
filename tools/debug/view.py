@@ -1,6 +1,6 @@
 """view.py FILE:ID[-ID]... : show any string in the game's dialogue box, one shot sheet for the lot.
 
-    python -X utf8 tools/debug/view.py MessTalk:1-20 MessScenario:5 [--rom R] [--out work/qa/view]
+    python -X utf8 tools/debug/view.py MessTalk:1-20 MessScenario:5 "text=Any{nl}line{page}" [--rom R] [--out work/qa/view]
 The game's own event sc_ev_140 supplies the boxes; mashing A moves to the next one. log.txt gets "VIEW <id>".
 """
 import argparse
@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import mess  # noqa: E402
 from nds_gfx import files  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 
@@ -24,7 +25,10 @@ def units(data, i):
 
 
 def parse(specs, F):
-    for spec in specs:
+    for n, spec in enumerate(specs):
+        if spec.startswith("text="):
+            yield f"text{n}", list(struct.unpack(f"<{len(raw := mess.encode(spec[5:])) // 2}H", raw))[:-1]
+            continue
         name, ids = spec.split(":")
         first, _, last = ids.partition("-")
         for i in range(int(first), int(last or first) + 1):

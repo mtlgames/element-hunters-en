@@ -9,6 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/smoke.py`  (cold boot of the build, or of the dump while there is no build)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" <rom> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --debugger --frames 3600 --mash 60 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - Strings:  `python -X utf8 tools/debug/view.py MessTalk:1-20` (any string in the game's dialogue box)
+- Boxes:    `python -X utf8 tools/boxmap.py` (width gate: `docs/boxes.tsv`); shots: `tools/build.py --marker --out work/marker.nds`, then `tools/debug/boxshots.py work/marker.nds work/qa/boxes`
 - States:   `python -X utf8 tools/debug/regen.py [--resume]` (every scene; `gen_scenes.py` rewrites the list)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

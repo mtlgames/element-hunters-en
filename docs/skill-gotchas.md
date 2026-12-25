@@ -1,3 +1,9 @@
 - emulator-qa.md: `scene_states.py regen` cannot pass `--debugger` to emu.py, and DeSmuME exec hooks miss under JIT; wrap `emu_run` (tools/debug/regen.py).
 - emulator-qa.md: DeSmuME Lua `setregister("arm9.r15")` does nothing; to call a function, set r14 at a function's entry and fix the arguments in an exec hook at the target.
 - emulator-qa.md: with `scene_states.py` there is no `--mash`: the warp's own route must press every confirm.
+- platform-nds.md: NFTR text drawn by the NitroSDK canvas reads CWDH, so a proportional English font can be a font-file edit with no code. A new code must sit in the first CMAP block whose range holds it.
+- platform-nds.md: the kanji 回 looks like a box in a box. Compare with the dump before calling a glyph missing.
+- emulator-qa.md: emulator slots are shared machine-wide, so a job behind other repos queues for minutes. Never put a subprocess timeout around emu.py (it has its own); after a killed run, stop the orphans by PID.
+- emulator-qa.md: a debug menu's list of modes (title, results, ending) points to a "current mode" word: dump RAM in 6-8 known screens, keep small words that differ in each, xref the writer, swap its argument.
+- pipeline.md: a filled marker build also finds fixed text buffers: a short marker passed where the filled one hung at the next screen change (heap block after the buffer overwritten). Then build one ROM per text file to find the string.
+- pipeline.md: fill marker lines to the measured limit and close them with "]": a bracket missing on screen disproves the limit. Routes need waits, because longer text takes longer to type.

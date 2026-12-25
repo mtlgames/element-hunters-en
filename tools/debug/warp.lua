@@ -21,12 +21,30 @@ if route then  -- "MAP <script>" picks the map to start on; other lines are rout
   end
 end
 
-if not (route and not scene) then L.load_route(DIR .. "newgame.txt") end
+if BASE and scene then  -- --var BASE=1 with --state-in: a state of the same ROM at newgame.txt frame 2280 (skips the boot)
+  for _ = 1, 6 do L.press("a", 6); L.press("-", 100) end
+elseif not (route and not scene) then L.load_route(DIR .. "newgame.txt") end
+local mode  -- "MODE <n>": start game mode n (docs/re/scripts.md) in place of the character maker
 if route then
   for _, step in ipairs(route) do
     local frames, keys = step:match("^(%d+)%s+(%S+)$")
     if frames then L.press(keys, tonumber(frames)) end
+    if step:match("^MODE%s") then
+      mode = tonumber(step:match("%d+"))
+      for _, s in ipairs({ { "-", 700 }, { "start", 6 }, { "-", 300 }, { "a", 6 }, { "-", 500 } }) do L.press(s[1], s[2]) end
+    end
+    for key in (not NO_KEYS and step:match("^DO%s+(.+)$") or ""):gmatch("%S+") do  -- each key: 8 frames (key@N: N), then 62 of nothing
+      local k, hold = key:match("^(.-)@(%d+)$")
+      k = k or key
+      L.press(k == "." and "-" or k, tonumber(hold or 8))
+      L.press("-", 62)
+    end
   end
+end
+if mode then
+  L.on_exec(0x0201CF40, function()  -- change mode(manager, r1 = mode, r2 = argument)
+    if mode then memory.setregister("arm9.r1", mode); mode = nil end
+  end)
 end
 
 local function get(n) return memory.getregister("arm9.r" .. n) end
@@ -58,5 +76,10 @@ if scene then
 end
 L.on_frame(function(n)
   if n == 1 then mark(false) end
+  if swapped and n > swapped + 60 then  -- a new game locks the START command menu (bit 3): unlock it
+    local p = memory.readdword(0x021888C4) + 0x181
+    local b = memory.readbyte(p)
+    if AND(b, 8) ~= 0 then memory.writebyte(p, b - 8) end
+  end
   if route and not scene and L.route_done() then mark(true) end  -- a menu with no scene load of its own
 end)

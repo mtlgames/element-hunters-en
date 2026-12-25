@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| fonts/lc12_extra.txt | drawn for this project | MIT, same as repo | yes | punctuation missing from LC12, LC12_INFO, LC12_OPED | - |
+| fonts/lc8_latin.txt | drawn for this project | MIT, same as repo | yes | Latin letters for LC8 (element names) | - |
+
+The letters A-Z, a-z and 0-9 of the 12 px fonts are the game's own; `tools/fonts.py` only narrows their advance widths.

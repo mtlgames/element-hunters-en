@@ -23,5 +23,28 @@ then `sc_*`). Scene number N = that index = `MessDeBug` string 235+N. No file na
 Every drawn message goes through the expander `0x02008FF8(mgr, r1 = UTF-16 pointer)`, which handles control codes
 into a 0x400 buffer. Loaded `mess/*.dat` handles sit at `mgr+0x20+file*4`; file IDs at `0x0217A8F0`.
 
+## Game modes (verified: swapping r1 starts the mode; `MODE n` in tools/debug/menus.txt)
+Change mode `0x0201CF40(manager, r1 = mode, r2 = argument)`; next mode `0x021888A6`, current mode `0x021888A8` (s16).
+
+| Mode | Screen | Mode | Screen |
+|---|---|---|---|
+| 3 | logos, then title | 15 | name entry |
+| 4, 5 | title | 17 | tutorial picture |
+| 6 | field | 20 (also 9, 16) | character maker |
+| 10 | lab | 21 | element code |
+| 12 | mission report | 22 | load / delete / save |
+| 13 | wireless lobby (developer screen) | 23 | opening |
+| 14 | mission select | 24 | ending, credits |
+| | | 25 | wireless error |
+
+1, 2, 7, 8, 11, 18, 19 and 26 stayed black from the title.
+
+## Flags (verified: hooks)
+`0x02018C78(r0 = struct whose first word is the bitmap, r1 = flag)` = is a flag set (tools/debug/flags.lua logs and sets
+them; setting all of them turns the top screen black). START is tested at `0x0201D1xx`; a new game also locks it with bit 3
+of the byte at `[0x021888C4] + 0x181` (warp.lua clears it).
+
 ## Unverified
-The leftover debug menu (`MessDeBug` 19-37) is still in the ROM; how to open it was not looked for.
+- Talk scripts (`sc_tk*`) called over a map show empty or garbled boxes, in the dump too: they read their strings on from a
+  pointer the call does not set. Reach talk text by talking to the characters, or with the string viewer.
+- The leftover debug menu (`MessDeBug` 19-37) is still in the ROM; how to open it was not looked for.

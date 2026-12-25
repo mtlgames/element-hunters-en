@@ -20,3 +20,57 @@ nameentry 200 -
 info MAP sc_a00_s001
 info 8 t28,14
 info 200 -
+# "name MODE <n>": title, then game mode n (docs/re/scripts.md). "name DO key key@N .": each key for 8 (N) frames, then
+# 62 frames of nothing; "." = no key. The box_ scenes show every text box once (tools/debug/boxshots.py).
+box_command MAP sc_a00_s001
+box_command DO start@12 . .
+box_guide MAP sc_a00_s001
+box_guide DO start@12 . . down down a . .
+box_profile MAP sc_a00_s001
+box_profile DO start@12 . . a . .
+box_record MAP sc_a00_s001
+box_record DO start@12 . . a . . t18,150 . down@30 .
+box_spec MAP sc_a00_s001
+box_spec DO start@12 . . down a . t182,105 a . down@24 .
+box_ability MAP sc_a00_s001
+box_ability DO start@12 . . down a . t182,105 a . down@24 down@24 .
+box_mission MAP sc_a00_s001
+box_mission DO t28,14 . .
+box_mission_desc MAP sc_a00_s001
+box_mission_desc DO t28,14 . . t228,162 .
+box_talk_button MAP sc_a00_s005
+box_talk_button DO up@110 a . . . a . . . a . . .
+box_lab MAP sc_a00_s005
+box_lab DO up@110 a . . . a . . . a . . . a . . . .
+box_storage MAP sc_a00_s005
+box_storage DO up@110 a . . . a . . . a . . . a . . . . a . . a . .
+box_make MAP sc_a00_s005
+box_make DO up@110 a . . . a . . . a . . . down a . . . . a . . t182,105 . a . . a . .
+box_bank MAP sc_a00_s005
+box_bank DO up@110 a . . . a . . . a . . . down down a . . . . t182,105 . a . .
+box_element MAP sc_a00_s005
+box_element DO up@110 a . . . a . . . a . . . down down a . . . . t182,105 . a . . t18,150 . .
+box_formula MAP sc_a00_s005
+box_formula DO up@110 a . . . a . . . a . . . down down a . . . . t182,105 . a . . t18,150 . . down@24 .
+box_prompt MAP sc_a00_s002
+box_prompt DO down@30 left@75 up@30 a . . . . . .
+box_area MAP sc_a00_s002
+box_area DO down@30 left@75 up@30 a . . . . a . . . a . . . . a . . . a . . . a . . . a . . . a . . . a . . .
+box_counter MAP sc_a00_s002
+box_counter DO down@30 left@75 up@30 a . . . . a . . . a . . . . a . . . a . . . a . . . a . . . a . . . a . . . a . . .
+box_counter_tab MAP sc_a00_s002
+box_counter_tab DO down@30 left@75 up@30 a . . . . a . . . a . . . . a . . . a . . . a . . . a . . . a . . . a . . . a . . . down@24 . down@24 . down@24 . down@24 .
+box_report MODE 12
+box_report DO .
+box_report_line MODE 12
+box_report_line DO down@40 down@40 .
+box_report_news MODE 12
+box_report_news DO down@40 down@40 a . down@40 a . down@40 .
+box_load MODE 22
+box_load DO . a .
+box_opening MODE 23
+box_opening DO . .
+box_ending MODE 24
+box_ending DO . .
+box_wireless MODE 25
+box_wireless DO . .

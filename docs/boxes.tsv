@@ -1,0 +1,44 @@
+# Measured boxes (px). Gate: python -X utf8 tools/boxmap.py. Groups: tools/boxmap.py. Shots: marker build filled to the limit
+# (tools/build.py --marker, tools/debug/boxshots.py; every line ends in "]", which must be visible).
+# Note options: lines, last, gap, font, scroll, chars (see tools/boxmap.py).
+# group	wrap	line_max	shot	note
+speaker	px	103	docs/re/boxes/dialogue.png	lines=1 gap=-1 yellow name line of the dialogue box, clipped past this
+dialogue	px	184	docs/re/boxes/dialogue.png	lines=3 last=168 scroll=1 a longer text pages by itself every 3 lines; auto-wrap is mid-word, so store the breaks
+prompt	px	224	docs/re/boxes/box_prompt.png	lines=3 last=212 full-width box over the field, 15 px pitch; also the face and name screens
+prompt_small	px	228	docs/re/boxes/box_load.png	lines=4 gap=-1 save, load and delete screens, 12 px pitch
+button	px	126	docs/re/boxes/box_command.png	lines=1 gap=-1 three-button lists; clipped by the canvas past this
+head	px	126	docs/re/boxes/box_lab.png	lines=1 gap=-1 panel title, clipped at x=147
+head_wide	px	174	docs/re/boxes/box_report.png	lines=1 gap=-1 panel title, clipped at x=195
+line	px	188	docs/re/boxes/box_storage.png	lines=1 gap=-1 line under the panel title
+body	px	188	docs/re/boxes/box_wireless.png	lines=6 gap=-1 panel text, clipped at x=224 on some panels
+info_desc	px	190	docs/re/boxes/box_spec.png	lines=7 gap=-1 scrolling text boxes: element, arms and ability descriptions
+info_formula	px	190	docs/re/boxes/box_formula.png	lines=15 gap=-1 compound examples, same box, scrolls
+arms_name	px	116	docs/re/boxes/box_make.png	lines=1 gap=-1 room up to the count at the right edge
+count	px	28	docs/re/boxes/box_make.png	lines=1 gap=-1 right-aligned count beside the arms name
+storage_label	px	124	docs/re/boxes/box_make.png	lines=1 gap=-1 drawn on the arms name line when no arms is chosen
+ability_name	px	170	docs/re/boxes/box_ability.png	lines=1 gap=-1 after the ability icon
+element_name	px	72	docs/re/boxes/box_bank.png	lines=1 font=LC8.NFTR between the atomic number and the grams
+element_symbol	px	24	docs/re/boxes/box_make.png	lines=1 gap=-1 'none' in place of a symbol
+element_rank	px	40	docs/re/boxes/box_profile.png	lines=1 gap=-1 rank field
+menu_unit	px	36	docs/re/boxes/box_bank.png	lines=1 gap=-1 x N g; stays as it is
+menu_record	px	124	docs/re/boxes/box_record.png	lines=4 gap=1 one line per record, letters set 1 px wider; the value is on the line below
+boss_name	px	100	docs/re/boxes/box_mission.png	lines=1 gap=-1 between the quotes of the mission target
+target_label	px	72	docs/re/boxes/box_mission.png	lines=1 gap=-1 text before a target element, which sits at a fixed x
+target_boss	px	38	docs/re/boxes/box_mission.png	lines=1 gap=-1 text before a target boss, which sits at a fixed x
+mission_type	px	90	docs/re/boxes/box_mission.png	lines=1 gap=-1 right-aligned beside MISSION-NN
+mission_title	px	180	docs/re/boxes/box_mission.png	lines=1 gap=-1
+mission_desc	px	190	docs/re/boxes/box_mission_desc.png	lines=8 gap=-1 clipped at x=224
+area_name	px	124	docs/re/boxes/box_area.png	lines=1 gap=-1 centred over the map
+counter_label	px	90	docs/re/boxes/box_counter_tab.png	lines=1 gap=-1
+report_label	px	94	docs/re/boxes/box_report_news.png	lines=1 gap=-1
+report_result	px	88	docs/re/boxes/box_report.png	lines=1 gap=-1 beside MISSION-NN, runs into the scroll arrow past this
+report_line	px	190	docs/re/boxes/box_report_line.png	lines=1 gap=-1
+report_news	px	186	docs/re/boxes/box_report_news.png	lines=1 gap=-1
+separator	px	24	docs/re/boxes/box_report.png	lines=1 gap=-1 punctuation between numbers; stays as it is
+name_button	px	40	docs/re/boxes/nameentry.png	lines=1 gap=-1 three keys under the grid; 52 for the first two, 40 for OK, which starts further right
+name_tab	px	28	docs/re/boxes/nameentry.png	lines=1 gap=-1 four tabs over the grid; the next tab covers what is longer
+name_default	px	56	docs/re/boxes/nameentry.png	lines=1 chars=8 more overruns the name buffer (black screen)
+talk_menu	px	142	docs/re/boxes/box_talk_button.png	lines=1 gap=-1 choice buttons inside a conversation, clipped by the canvas past this
+oped_op	px	240	docs/re/boxes/box_opening.png	lines=1 font=LC12_OPED.NFTR
+oped_ed	px	240	docs/re/boxes/box_ending.png	lines=1 font=LC12_OPED.NFTR
+unused	px	120	docs/re/boxes/box_guide.png	lines=2 gap=-1 on no screen reached: key config (no menu opens it), info headers, element states, and the guide texts, which the guide screen draws as graphics (the shot: Japanese in a marker build)
