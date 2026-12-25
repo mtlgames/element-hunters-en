@@ -17,7 +17,7 @@ No Japanese text in `Script_data/`, `bindata/`, arm9 (decompressed) or overlay 0
 | MissionTxt | 168 | mission title + briefing pairs |
 | MessEvent | 104 | system prompts |
 
-## Container (verified: every string of all 10 files ends in 0x0000 exactly at the next offset)
+## Container (verified: every string of all 10 files ends in 0x0000 exactly at the next offset; `tools/mess.py` byte-identical roundtrip in `tests/test_identity.py`)
 - header: u32 `a`=0x0C, `b`, `c`
 - `a..b`: u32 string offsets, in UTF-16 units from `c`
 - `b..c`: u16 group table: first string index of each group (repeats = empty groups; may end in a zero pad)
@@ -53,5 +53,7 @@ renderer reads CWDH advances (if it does, proportional widths are a font-only ed
 characters in Talk/Scenario (12 px each), 3 lines per page.
 
 ## Code
-arm9 is BLZ-compressed (957,260 -> 1,605,176 bytes; `ndspy.codeCompression.decompress`). One overlay (0), 4,896 bytes,
-compressed. Load address 0x02000000. No free-space search done: text grows inside NitroFS, so none is needed yet.
+arm9 is BLZ-compressed (957,260 -> 1,605,176 bytes; `ndspy.codeCompression.decompress`; recompressing matches size and
+decompresses identically, differing by 1 header byte at offset 957,252: 0x4C vs 0x49). One overlay (0), 4,896 bytes,
+compressed (`ndspy` recompresses to 3,928 bytes). All 2,030 LZ10-compressed `2d/` files decompress identically after
+`ndspy.lz10.compress` (15 byte-identical). Load address 0x02000000. No free-space search done: text grows inside NitroFS, so none is needed yet.

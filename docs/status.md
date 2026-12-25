@@ -2,10 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Last build: none yet.
+- **Phase:** 4. Extract, not started. Last build: `build/element-hunters_en.nds` (identity, sha1 `6a259aa20f986bea90776ba20dc4118e999ca920`, smoke ok).
 - **Done:** phases 0-1 (setup, recon). Phase 2 (debug tool): `tools/debug/`, 357/357 scenes from cold boot, string
-  viewer; hooks in `docs/re/scripts.md`. No save editor: every scene is reached by warp.
-- **Next:** phase 3: unpack/repack byte-identical test (`ndsrom.py` from the skill).
+  viewer; hooks in `docs/re/scripts.md`. No save editor: every scene is reached by warp. Phase 3 (identity build):
+  `tools/ndsrom.py`, `tools/mess.py`, `tools/build.py`, `tests/test_identity.py` (byte-identical ROM and all 10
+  `mess/*.dat` containers; 2,030/2,030 `2d/` LZ10 files and `arm9` BLZ decompress identically after recompression).
+- **Next:** phase 4: extract all `mess/*.dat` strings (with control codes and `encode(decode())` roundtrip test).
 - **Limits of the debug tool:**
   - Events/talk/bosses are called over the lobby or a mission map, not their own place: backgrounds and actors can differ.
   - About 21 short talk scripts (`tk*_n003/007/008/009` kind) show only the map in their proof shot (line probably
