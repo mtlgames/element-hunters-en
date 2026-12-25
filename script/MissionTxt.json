@@ -93,8 +93,8 @@
    "group": 0,
    "box": "mission_title",
    "jp": "ドングウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Dongu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -103,8 +103,8 @@
    "group": 0,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ドングウ」の{nl}しゅつげんをかくにん{nl}せなかに上手く乗って{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Dongu has been sighted.{nl}Find a good moment to get on its back.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,8 +113,8 @@
    "group": 1,
    "box": "mission_title",
    "jp": "トット　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Totto Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -123,8 +123,8 @@
    "group": 1,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「トット」の{nl}大量発生をかくにん{nl}マップのおくへと進み{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! A swarm of Totto has been{nl}sighted. Head deep into the map. Hunt{nl}them down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -133,8 +133,8 @@
    "group": 2,
    "box": "mission_title",
    "jp": "レアメタルのカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Rare Metal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "group": 2,
    "box": "mission_desc",
    "jp": "取ってきてほしい元素があるの{nl}白いラインをしたＱＥＸが持つ{nl}「レアメタル」ぞくせいが{nl}発明にひつようだから{nl}取ってきてちょうだい♪",
-   "en": "",
-   "status": "todo",
+   "en": "There's an element I want you to grab{nl}for me. QEX with white lines have the{nl}Rare Metal attribute, and I need it for{nl}my invention, so go get it, okay?♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "group": 3,
    "box": "mission_title",
    "jp": "オニヨロイ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -163,8 +163,8 @@
    "group": 3,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -173,8 +173,8 @@
    "group": 4,
    "box": "mission_title",
    "jp": "カムリ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Kamuri Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -183,8 +183,8 @@
    "group": 4,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「カムリ」の{nl}大量発生をかくにん{nl}カラにこもっていたら{nl}たたき出して{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! A swarm of Kamuri has{nl}been sighted. If they hide in their{nl}shells, drive them out. Hunt them{nl}down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,8 +193,8 @@
    "group": 5,
    "box": "mission_title",
    "jp": "Rb元素のカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Element Rb",
+   "status": "done",
    "notes": ""
   },
   {
@@ -203,8 +203,8 @@
    "group": 5,
    "box": "mission_desc",
    "jp": "地球にて元素の消失をかくにん{nl}リキッドぞくせい{nl}青いラインのＱＥＸを見つけ出し{nl}「Rb元素（ルビジウム）」を{nl}すみやかにカイシュウせよ",
-   "en": "",
-   "status": "todo",
+   "en": "Element loss confirmed on Earth.{nl}Find the QEX with blue lines and the{nl}Liquid attribute.{nl}Collect Rb (Rubidium) at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -213,8 +213,8 @@
    "group": 6,
    "box": "mission_title",
    "jp": "ツチオニ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "group": 6,
    "box": "mission_desc",
    "jp": "「ツチオニ」を見つけたわ！{nl}こいつのコア元素が発明に{nl}ひつようだから{nl}クロウを上手に使って{nl}トウバツしてきてちょうだい♪",
-   "en": "",
-   "status": "todo",
+   "en": "I found Tsuchioni! I need its core{nl}element for an invention, so make{nl}good use of your Claw and go hunt it{nl}down for me, okay?♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -233,8 +233,8 @@
    "group": 7,
    "box": "mission_title",
    "jp": "オンソク　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,8 +243,8 @@
    "group": 7,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オンソク」の{nl}しゅつげんをかくにん{nl}ＱＥＸのスピードに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Onsoku has been sighted.{nl}Beware of the QEX's speed.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "group": 8,
    "box": "mission_title",
    "jp": "I元素のカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Element I",
+   "status": "done",
    "notes": ""
   },
   {
@@ -263,8 +263,8 @@
    "group": 8,
    "box": "mission_desc",
    "jp": "地球にて元素の消失をかくにん{nl}ストーンぞくせいの{nl}むらさきラインのＱＥＸを{nl}見つけ出し{nl}「Ｉ元素（ヨウソ）」を{nl}すみやかにカイシュウせよ",
-   "en": "",
-   "status": "todo",
+   "en": "Element loss confirmed on Earth.{nl}Find the QEX with purple lines and the{nl}Stone attribute.{nl}Collect I (Iodine) at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -273,8 +273,8 @@
    "group": 9,
    "box": "mission_title",
    "jp": "フユノリュウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "group": 9,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}このミッションにかんしては{nl}上からきょかをもらうまで{nl}受けることをきんしする",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Taking this mission is forbidden until{nl}permission is granted from higher-ups.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "group": 10,
    "box": "mission_title",
    "jp": "オニヨロイ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -303,8 +303,8 @@
    "group": 10,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -313,8 +313,8 @@
    "group": 11,
    "box": "mission_title",
    "jp": "リキッドのカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Liquid",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,8 +323,8 @@
    "group": 11,
    "box": "mission_desc",
    "jp": "地球にて元素の消失をかくにん{nl}青いラインをしたＱＥＸが持つ{nl}「リキッド」ぞくせいを{nl}すみやかにカイシュウせよ",
-   "en": "",
-   "status": "todo",
+   "en": "Element loss confirmed on Earth.{nl}QEX with blue lines have the Liquid{nl}attribute.{nl}Collect it at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -333,8 +333,8 @@
    "group": 12,
    "box": "mission_title",
    "jp": "ハジシ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Hajishi Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -343,8 +343,8 @@
    "group": 12,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ハジシ」の{nl}大量発生をかくにん{nl}バリアユニットをかいじょすると{nl}ＱＥＸがあらわれることがある{nl}バリアユニットを見つけ出して{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! A swarm of Hajishi has been{nl}sighted. QEX may appear when a{nl}Barrier Unit is deactivated. Find the{nl}Barrier Units. Hunt them down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -353,8 +353,8 @@
    "group": 13,
    "box": "mission_title",
    "jp": "コケガミ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "group": 13,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}水中を泳ぐＱＥＸタイプ{nl}「コケガミ」の{nl}しゅつげんをかくにん{nl}ミズベに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Kokegami has been sighted.{nl}It is a type of QEX that swims{nl}underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,8 +373,8 @@
    "group": 14,
    "box": "mission_title",
    "jp": "コセキリュウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Kosekiryu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -383,8 +383,8 @@
    "group": 14,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「コセキリュウ」の{nl}大量発生をかくにん{nl}マップのおくへと進み{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! A swarm of Kosekiryu has{nl}been sighted. Head deep into the map.{nl}Hunt them down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -393,8 +393,8 @@
    "group": 15,
    "box": "mission_title",
    "jp": "カイオウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -403,8 +403,8 @@
    "group": 15,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}海中を泳ぐＱＥＸタイプ{nl}「カイオウ」の{nl}しゅつげんをかくにん{nl}大きな口に気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in the{nl}sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -413,8 +413,8 @@
    "group": 16,
    "box": "mission_title",
    "jp": "ダイミョウアブ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Daimyoabu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -423,8 +423,8 @@
    "group": 16,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}空をとぶＱＥＸタイプ{nl}「ダイミョウアブ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Daimyoabu has been sighted.{nl}It is a type of QEX that flies.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "group": 17,
    "box": "mission_title",
    "jp": "ギングウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -443,8 +443,8 @@
    "group": 17,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}ドングウから進化したＱＥＸ{nl}「ギングウ」の{nl}しゅつげんをかくにん{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Gingu has been sighted.{nl}It is a QEX evolved from Dongu.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,8 +453,8 @@
    "group": 18,
    "box": "mission_title",
    "jp": "Cd元素のカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Element Cd",
+   "status": "done",
    "notes": ""
   },
   {
@@ -463,8 +463,8 @@
    "group": 18,
    "box": "mission_desc",
    "jp": "地球にて{nl}元素の消失をかくにん{nl}メタルぞくせい{nl}「Cd元素（カドミウム）」を{nl}すみやかにカイシュウせよ",
-   "en": "",
-   "status": "todo",
+   "en": "Element loss confirmed on Earth.{nl}Collect the Metal-attribute element Cd{nl}(Cadmium) at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "group": 19,
    "box": "mission_title",
    "jp": "ツチオニ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -483,8 +483,8 @@
    "group": 19,
    "box": "mission_desc",
    "jp": "「ツチオニ」を見つけたわ！{nl}こいつのコア元素が発明に{nl}ひつようだから{nl}クロウを上手に使って{nl}トウバツしてきてちょうだい♪",
-   "en": "",
-   "status": "todo",
+   "en": "I found Tsuchioni! I need its core{nl}element for an invention, so make{nl}good use of your Claw and go hunt it{nl}down for me, okay?♪",
+   "status": "done",
    "notes": ""
   },
   {
@@ -493,8 +493,8 @@
    "group": 20,
    "box": "mission_title",
    "jp": "ムシャブカ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Mushabuka Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "group": 20,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}地中と空中を泳ぐＱＥＸタイプ{nl}「ムシャブカ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Mushabuka has been sighted.{nl}It is a type of QEX that swims through{nl}the ground and the air.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -513,8 +513,8 @@
    "group": 21,
    "box": "mission_title",
    "jp": "エンユウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -523,8 +523,8 @@
    "group": 21,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}地中を泳ぐＱＥＸタイプ{nl}「エンユウ」の{nl}しゅつげんをかくにん{nl}ＱＥＸのスピードに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Enyu has been sighted.{nl}It is a type of QEX that swims through{nl}the ground.{nl}Beware of the QEX's speed.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -533,8 +533,8 @@
    "group": 22,
    "box": "mission_title",
    "jp": "ミズガミ、ギングウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Mizugami and Gingu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -543,8 +543,8 @@
    "group": 22,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ギングウ」と{nl}コケガミから進化したＱＥＸ{nl}「ミズガミ」の{nl}しゅつげんをかくにん{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Gingu and Mizugami have been sighted.{nl}Mizugami is a QEX evolved from{nl}Kokegami.{nl}Hunt them down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -553,8 +553,8 @@
    "group": 23,
    "box": "mission_title",
    "jp": "C元素のカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Element C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -563,8 +563,8 @@
    "group": 23,
    "box": "mission_desc",
    "jp": "発明に必要な元素{nl}「C元素（タンソ）」が{nl}このミッションにあるわ！{nl}一方通行のところにいる{nl}ＱＥＸが入手しやすいから{nl}さがしてみて",
-   "en": "",
-   "status": "todo",
+   "en": "An element I need for my invention, C{nl}(Carbon), is in this mission! It's easiest{nl}to get from the QEX in the one-way{nl}area, so try looking there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "group": 24,
    "box": "mission_title",
    "jp": "フユノリュウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "group": 24,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Find where you can attack it. Hunt it{nl}down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -593,8 +593,8 @@
    "group": 25,
    "box": "mission_title",
    "jp": "Xe元素のカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Element Xe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -603,8 +603,8 @@
    "group": 25,
    "box": "mission_desc",
    "jp": "発明に必要な元素{nl}「Xe元素（キセノン）」が{nl}このミッションにあるわ！{nl}かくれたところにＱＥＸが{nl}いるからさがしてみて",
-   "en": "",
-   "status": "todo",
+   "en": "An element I need for my invention,{nl}Xe (Xenon), is in this mission!{nl}There's a QEX in a hidden spot, so{nl}try looking for it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -613,8 +613,8 @@
    "group": 26,
    "box": "mission_title",
    "jp": "ドクタマ、オニメ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Dokutama and Onime Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -623,8 +623,8 @@
    "group": 26,
    "box": "mission_desc",
    "jp": "「ドクタマ」と「オニメ」の{nl}大量発生を見つけたわ！{nl}カマイリメが{nl}ドクタマを食べる前に{nl}上手くたおしてみて",
-   "en": "",
-   "status": "todo",
+   "en": "I found a swarm of Dokutama and{nl}Onime! See if you can beat them{nl}before Kamairime eats the Dokutama!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,8 +633,8 @@
    "group": 27,
    "box": "mission_title",
    "jp": "エンユウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "group": 27,
    "box": "mission_desc",
    "jp": "地中を泳ぐＱＥＸタイプ{nl}「エンユウ」を見つけたわ！{nl}あいつの動く速さに気をつけて{nl}たおしてみて",
-   "en": "",
-   "status": "todo",
+   "en": "I found Enyu, a type of QEX that{nl}swims through the ground! Watch out{nl}for how fast it moves, and see if you{nl}can beat it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -653,8 +653,8 @@
    "group": 28,
    "box": "mission_title",
    "jp": "オオカゼノリュウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Okazenoryu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "group": 28,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}空中を飛ぶＱＥＸタイプ{nl}「オオカゼノリュウ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Okazenoryu has been sighted.{nl}It is a type of QEX that flies.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -673,8 +673,8 @@
    "group": 29,
    "box": "mission_title",
    "jp": "H元素、O元素のカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Elements H and O",
+   "status": "done",
    "notes": ""
   },
   {
@@ -683,8 +683,8 @@
    "group": 29,
    "box": "mission_desc",
    "jp": "地球にて元素の消失をかくにん{nl}ガスぞくせい{nl}「Ｈ元素（スイソ）」と{nl}「Ｏ元素（サンソ）」を{nl}すみやかにカイシュウせよ",
-   "en": "",
-   "status": "todo",
+   "en": "Element loss confirmed on Earth.{nl}Collect the Gas-attribute elements H{nl}(Hydrogen) and O (Oxygen) at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "group": 30,
    "box": "mission_title",
    "jp": "Ra元素、Rg元素のカイシュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Collect Elements Ra and Rg",
+   "status": "done",
    "notes": ""
   },
   {
@@ -703,8 +703,8 @@
    "group": 30,
    "box": "mission_desc",
    "jp": "地球にて元素の消失をかくにん{nl}ウランぞくせい{nl}「Ra元素（ラジウム）」と{nl}「Rg元素（レントゲニウム）」を{nl}すみやかにカイシュウせよ",
-   "en": "",
-   "status": "todo",
+   "en": "Element loss confirmed on Earth.{nl}Collect the Uranium-attribute{nl}elements Ra (Radium) and Rg{nl}(Roentgenium) at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "group": 31,
    "box": "mission_title",
    "jp": "カイオウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -723,8 +723,8 @@
    "group": 31,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}海中を泳ぐＱＥＸタイプ{nl}「カイオウ」の{nl}しゅつげんをかくにん{nl}大きな口に気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in the{nl}sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -733,8 +733,8 @@
    "group": 32,
    "box": "mission_title",
    "jp": "オンソク　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -743,8 +743,8 @@
    "group": 32,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オンソク」の{nl}しゅつげんをかくにん{nl}ＱＥＸのスピードに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Onsoku has been sighted.{nl}Beware of the QEX's speed.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -753,8 +753,8 @@
    "group": 33,
    "box": "mission_title",
    "jp": "ジゲンノリュウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Jigennoryu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,8 +763,8 @@
    "group": 33,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ジゲンノリュウ」の{nl}しゅつげんをかくにん{nl}今までつちかってきた{nl}力を使いきり{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Jigennoryu has been{nl}sighted. Use all the strength{nl}you have built up so far. Hunt it{nl}down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -773,8 +773,8 @@
    "group": 34,
    "box": "mission_title",
    "jp": "ダイオウアブ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Daioabu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "group": 34,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}ダイミョウアブが進化したＱＥＸ{nl}「ダイオウアブ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Daioabu has been sighted.{nl}It is a QEX evolved from Daimyoabu.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -793,8 +793,8 @@
    "group": 35,
    "box": "mission_title",
    "jp": "ニビノカミ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "group": 35,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}じょうたいいじょうを持つＱＥＸ{nl}「ニビノカミ」の{nl}しゅつげんをかくにん{nl}じょうたいいじょうに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Nibinokami has been sighted.{nl}It is a QEX that inflicts status{nl}effects. Beware of status effects.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -813,8 +813,8 @@
    "group": 36,
    "box": "mission_title",
    "jp": "サムライブカ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Samuraibuka Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -823,8 +823,8 @@
    "group": 36,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}ムシャブカが進化したＱＥＸ{nl}「サムライブカ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Samuraibuka has been sighted.{nl}It is a QEX evolved from Mushabuka.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -833,8 +833,8 @@
    "group": 37,
    "box": "mission_title",
    "jp": "フユノリュウジン　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,8 +843,8 @@
    "group": 37,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "group": 38,
    "box": "mission_title",
    "jp": "ギングウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -863,8 +863,8 @@
    "group": 38,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}ドングウから進化したＱＥＸ{nl}「ギングウ」の{nl}しゅつげんをかくにん{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Gingu has been sighted.{nl}It is a QEX evolved from Dongu.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -873,8 +873,8 @@
    "group": 39,
    "box": "mission_title",
    "jp": "ツチオニ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -883,8 +883,8 @@
    "group": 39,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ツチオニ」の{nl}しゅつげんをかくにん{nl}クロウを上手に使い{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Tsuchioni has been sighted.{nl}Make good use of your Claw.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,8 +893,8 @@
    "group": 40,
    "box": "mission_title",
    "jp": "ニビノカミ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -903,8 +903,8 @@
    "group": 40,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}じょうたいいじょうを持つＱＥＸ{nl}「ニビノカミ」の{nl}しゅつげんをかくにん{nl}じょうたいいじょうに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Nibinokami has been sighted.{nl}It is a QEX that inflicts status{nl}effects. Beware of status effects.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "group": 41,
    "box": "mission_title",
    "jp": "フユノリュウジン　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -923,8 +923,8 @@
    "group": 41,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -933,8 +933,8 @@
    "group": 42,
    "box": "mission_title",
    "jp": "オニヨロイ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -943,8 +943,8 @@
    "group": 42,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -953,8 +953,8 @@
    "group": 43,
    "box": "mission_title",
    "jp": "ツチオニ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -963,8 +963,8 @@
    "group": 43,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ツチオニ」の{nl}しゅつげんをかくにん{nl}クロウを上手に使い{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Tsuchioni has been sighted.{nl}Make good use of your Claw.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,8 +973,8 @@
    "group": 44,
    "box": "mission_title",
    "jp": "オンソク　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -983,8 +983,8 @@
    "group": 44,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オンソク」の{nl}しゅつげんをかくにん{nl}ＱＥＸのスピードに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Onsoku has been sighted.{nl}Beware of the QEX's speed.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -993,8 +993,8 @@
    "group": 45,
    "box": "mission_title",
    "jp": "オニヨロイ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1003,8 +1003,8 @@
    "group": 45,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1013,8 +1013,8 @@
    "group": 46,
    "box": "mission_title",
    "jp": "コケガミ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "group": 46,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}水中を泳ぐＱＥＸタイプ{nl}「コケガミ」の{nl}しゅつげんをかくにん{nl}ミズベに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Kokegami has been sighted.{nl}It is a type of QEX that swims{nl}underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1033,8 +1033,8 @@
    "group": 47,
    "box": "mission_title",
    "jp": "ダイミョウアブ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Daimyoabu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1043,8 +1043,8 @@
    "group": 47,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}空をとぶＱＥＸタイプ{nl}「ダイミョウアブ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Daimyoabu has been sighted.{nl}It is a type of QEX that flies.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1053,8 +1053,8 @@
    "group": 48,
    "box": "mission_title",
    "jp": "ギングウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1063,8 +1063,8 @@
    "group": 48,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}ドングウから進化したＱＥＸ{nl}「ギングウ」の{nl}しゅつげんをかくにん{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Gingu has been sighted.{nl}It is a QEX evolved from Dongu.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1073,8 +1073,8 @@
    "group": 49,
    "box": "mission_title",
    "jp": "エンユウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1083,8 +1083,8 @@
    "group": 49,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}地中を泳ぐＱＥＸタイプ{nl}「エンユウ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Enyu has been sighted.{nl}It is a type of QEX that swims through{nl}the ground.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1093,8 +1093,8 @@
    "group": 50,
    "box": "mission_title",
    "jp": "ミズガミ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Mizugami Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,8 +1103,8 @@
    "group": 50,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}水中を泳ぐＱＥＸタイプ{nl}「ミズガミ」の{nl}しゅつげんをかくにん{nl}ミズベに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Mizugami has been sighted.{nl}It is a type of QEX that swims{nl}underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1113,8 +1113,8 @@
    "group": 51,
    "box": "mission_title",
    "jp": "エンユウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1123,8 +1123,8 @@
    "group": 51,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}地中を泳ぐＱＥＸタイプ{nl}「エンユウ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Enyu has been sighted.{nl}It is a type of QEX that swims through{nl}the ground.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "group": 52,
    "box": "mission_title",
    "jp": "オオカゼノリュウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Okazenoryu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1143,8 +1143,8 @@
    "group": 52,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}空中を飛ぶＱＥＸタイプ{nl}「オオカゼノリュウ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Okazenoryu has been sighted.{nl}It is a type of QEX that flies.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1153,8 +1153,8 @@
    "group": 53,
    "box": "mission_title",
    "jp": "オンソク　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1163,8 +1163,8 @@
    "group": 53,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オンソク」の{nl}しゅつげんをかくにん{nl}ＱＥＸのスピードに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Onsoku has been sighted.{nl}Beware of the QEX's speed.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1173,8 +1173,8 @@
    "group": 54,
    "box": "mission_title",
    "jp": "ダイオウアブ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Daioabu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1183,8 +1183,8 @@
    "group": 54,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}空をとぶＱＥＸタイプ{nl}「ダイオウアブ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Daioabu has been sighted.{nl}It is a type of QEX that flies.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1193,8 +1193,8 @@
    "group": 55,
    "box": "mission_title",
    "jp": "フユノリュウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1203,8 +1203,8 @@
    "group": 55,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Find where you can attack it. Hunt it{nl}down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1213,8 +1213,8 @@
    "group": 56,
    "box": "mission_title",
    "jp": "カイオウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1223,8 +1223,8 @@
    "group": 56,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}海中を泳ぐＱＥＸタイプ{nl}「カイオウ」の{nl}しゅつげんをかくにん{nl}大きな口に気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in the{nl}sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "group": 57,
    "box": "mission_title",
    "jp": "サムライブカ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Samuraibuka Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "group": 57,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}ムシャブカが進化したＱＥＸ{nl}「サムライブカ」の{nl}しゅつげんをかくにん{nl}マップのかくにんをわすれずに{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Samuraibuka has been sighted.{nl}It is a QEX evolved from Mushabuka.{nl}Do not forget to check the map.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1253,8 +1253,8 @@
    "group": 58,
    "box": "mission_title",
    "jp": "ニビノカミ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1263,8 +1263,8 @@
    "group": 58,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}じょうたいいじょうを持つＱＥＸ{nl}「ニビノカミ」の{nl}しゅつげんをかくにん{nl}じょうたいいじょうに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Nibinokami has been sighted.{nl}It is a QEX that inflicts status{nl}effects. Beware of status effects.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1273,8 +1273,8 @@
    "group": 59,
    "box": "mission_title",
    "jp": "フユノリュウジン　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1283,8 +1283,8 @@
    "group": 59,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1293,8 +1293,8 @@
    "group": 60,
    "box": "mission_title",
    "jp": "ギングウ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1303,8 +1303,8 @@
    "group": 60,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}ドングウから進化したＱＥＸ{nl}「ギングウ」の{nl}しゅつげんをかくにん{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Gingu has been sighted.{nl}It is a QEX evolved from Dongu.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1313,8 +1313,8 @@
    "group": 61,
    "box": "mission_title",
    "jp": "ツチオニ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1323,8 +1323,8 @@
    "group": 61,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ツチオニ」の{nl}しゅつげんをかくにん{nl}クロウを上手に使い{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert!{nl}Tsuchioni has been sighted.{nl}Make good use of your Claw.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1333,8 +1333,8 @@
    "group": 62,
    "box": "mission_title",
    "jp": "ニビノカミ　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1343,8 +1343,8 @@
    "group": 62,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}じょうたいいじょうを持つＱＥＸ{nl}「ニビノカミ」の{nl}しゅつげんをかくにん{nl}じょうたいいじょうに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Nibinokami has been sighted.{nl}It is a QEX that inflicts status{nl}effects. Beware of status effects.{nl}Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,8 +1353,8 @@
    "group": 63,
    "box": "mission_title",
    "jp": "フユノリュウジン　トウバツ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin Hunt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,8 +1363,8 @@
    "group": 63,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "",
-   "status": "todo",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1373,8 +1373,8 @@
    "group": 64,
    "box": "mission_title",
    "jp": "オニヨロイ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1383,8 +1383,8 @@
    "group": 64,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1393,8 +1393,8 @@
    "group": 65,
    "box": "mission_title",
    "jp": "ツチオニ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1403,8 +1403,8 @@
    "group": 65,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1413,8 +1413,8 @@
    "group": 66,
    "box": "mission_title",
    "jp": "オンソク　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,8 +1423,8 @@
    "group": 66,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1433,8 +1433,8 @@
    "group": 67,
    "box": "mission_title",
    "jp": "コケガミ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1443,8 +1443,8 @@
    "group": 67,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1453,8 +1453,8 @@
    "group": 68,
    "box": "mission_title",
    "jp": "ギングウ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1463,8 +1463,8 @@
    "group": 68,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1473,8 +1473,8 @@
    "group": 69,
    "box": "mission_title",
    "jp": "エンユウ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1483,8 +1483,8 @@
    "group": 69,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1493,8 +1493,8 @@
    "group": 70,
    "box": "mission_title",
    "jp": "カイオウ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1503,8 +1503,8 @@
    "group": 70,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1513,8 +1513,8 @@
    "group": 71,
    "box": "mission_title",
    "jp": "ムシャブカ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Mushabuka Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1523,8 +1523,8 @@
    "group": 71,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1533,8 +1533,8 @@
    "group": 72,
    "box": "mission_title",
    "jp": "ニビノカミ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1543,8 +1543,8 @@
    "group": 72,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1553,8 +1553,8 @@
    "group": 73,
    "box": "mission_title",
    "jp": "フユノリュウジン　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1563,8 +1563,8 @@
    "group": 73,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "group": 74,
    "box": "mission_title",
    "jp": "オニヨロイ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1583,8 +1583,8 @@
    "group": 74,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1593,8 +1593,8 @@
    "group": 75,
    "box": "mission_title",
    "jp": "ツチオニ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1603,8 +1603,8 @@
    "group": 75,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1613,8 +1613,8 @@
    "group": 76,
    "box": "mission_title",
    "jp": "オンソク　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1623,8 +1623,8 @@
    "group": 76,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1633,8 +1633,8 @@
    "group": 77,
    "box": "mission_title",
    "jp": "コケガミ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1643,8 +1643,8 @@
    "group": 77,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1653,8 +1653,8 @@
    "group": 78,
    "box": "mission_title",
    "jp": "ギングウ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1663,8 +1663,8 @@
    "group": 78,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1673,8 +1673,8 @@
    "group": 79,
    "box": "mission_title",
    "jp": "エンユウ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1683,8 +1683,8 @@
    "group": 79,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1693,8 +1693,8 @@
    "group": 80,
    "box": "mission_title",
    "jp": "カイオウ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1703,8 +1703,8 @@
    "group": 80,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1713,8 +1713,8 @@
    "group": 81,
    "box": "mission_title",
    "jp": "ムシャブカ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Mushabuka Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1723,8 +1723,8 @@
    "group": 81,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1733,8 +1733,8 @@
    "group": 82,
    "box": "mission_title",
    "jp": "ニビノカミ　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1743,8 +1743,8 @@
    "group": 82,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,8 +1753,8 @@
    "group": 83,
    "box": "mission_title",
    "jp": "フユノリュウジン　トレーニング",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin Training",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1763,8 +1763,8 @@
    "group": 83,
    "box": "mission_desc",
    "jp": "ミッションコメントダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Mission comment dummy",
+   "status": "done",
    "notes": ""
   }
  ]

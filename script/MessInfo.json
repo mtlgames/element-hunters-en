@@ -21,8 +21,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "うちゅうで１番多い元素{nl}空気よりも軽いので{nl}昔は空へとばすために{nl}気球に入れられたりした{nl}もやしても水ができるだけなので{nl}クリーンなエネルギーとして{nl}今では注目されている",
-   "en": "",
-   "status": "todo",
+   "en": "The most common element in the{nl}universe. It's lighter than air, so it{nl}was once used in balloons to lift them{nl}into the sky. Burning it only makes{nl}water, so now it's getting attention as{nl}a clean energy source.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -31,8 +31,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "空気よりも軽い元素{nl}スイソよりも安全なので{nl}風船の中に入れたりする{nl}全ての元素の中で　ただひとつ{nl}こおらない元素でもある{nl}すいこむとアヒルのような{nl}声になる",
-   "en": "",
-   "status": "todo",
+   "en": "An element lighter than air. It's safer{nl}than hydrogen, so it's used to fill{nl}balloons. It's also the only element{nl}that never freezes. Breathe it in, and{nl}you'll sound like a duck.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -41,8 +41,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "１番軽い金ぞく元素{nl}電気をためやすくて軽いので{nl}けいたい電話の電池などに{nl}使われるようになった{nl}電気自動車にも使われる{nl}量（りょう）が少ないので{nl}世界中がほしがっている元素",
-   "en": "",
-   "status": "todo",
+   "en": "The lightest metal. It's light and{nl}stores electricity well, so it came{nl}to be used in cell phone{nl}batteries. Electric cars use it{nl}too. There isn't much of it, so the{nl}whole world wants it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -51,8 +51,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "とても軽くてがんじょうな元素{nl}バネなどのざいりょうになるが{nl}うちゅうを見るための{nl}ぼうえんきょうの一部にも{nl}使われていたりする{nl}ほうせきのエメラルドの中にも{nl}入っている",
-   "en": "",
-   "status": "todo",
+   "en": "A very light and sturdy element. It's{nl}used to make springs and other{nl}things, and even parts of the{nl}telescopes we use to look into space.{nl}It's also found in emeralds.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,8 +61,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ねつに強い元素{nl}ガラスにまぜることで{nl}ねつに強いガラスになる{nl}ねつに強いかべにふくまれる{nl}こともある{nl}世界一強い磁石（じしゃく）の{nl}原りょうにもなっている",
-   "en": "",
-   "status": "todo",
+   "en": "An element that stands up to heat.{nl}Mixed into glass, it makes{nl}heat-resistant glass. It's sometimes{nl}found in heat-resistant walls. It's also{nl}used to make the strongest magnets{nl}in the world.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -71,8 +71,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "人間をふくめたすべての生き物の{nl}キホンとなっている元素{nl}水分をのぞいた人の体の{nl}６０％ほどはタンソである{nl}石油や石炭などのしげんや{nl}えんぴつやダイヤモンドの{nl}原りょうでもある",
-   "en": "",
-   "status": "todo",
+   "en": "The basis of all living things, humans{nl}included. Leaving out the water,{nl}about 60% of the human body is{nl}carbon. It also makes up resources{nl}like oil and coal, as well as pencils{nl}and diamonds.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -81,8 +81,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "空気中に１番多くふくまれる元素{nl}人の体にもひつような元素だが{nl}空気からは取りこめない{nl}空気中のチッソをバクテリアが{nl}アンモニアにかえ　それを植物が{nl}取りこむことによって　やがて{nl}人が取りこむことができる",
-   "en": "",
-   "status": "todo",
+   "en": "The most common element in air. Our{nl}bodies need it, but can't take it in{nl}from the air. Bacteria turn the{nl}nitrogen in the air into ammonia, plants{nl}take that in, and in time it makes its{nl}way into people.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -91,8 +91,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "空気中に多くふくまれる元素{nl}人間が生きていくためには{nl}なくてはならないもので{nl}こきゅうによって体内に取りこむ{nl}ものをもやすのにもひつよう{nl}スイソとはんのうして水になる",
-   "en": "",
-   "status": "todo",
+   "en": "An element that makes up a lot of{nl}the air. People can't live without it,{nl}and take it into their bodies by{nl}breathing. It's also needed to burn{nl}things. It reacts with hydrogen to{nl}become water.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "はみがきこに入っている元素{nl}水をはじくフッソの化合物は{nl}フライパンなどの道具を{nl}守るために使われたりもする{nl}めずらしい使われ方では{nl}ロケットのねんりょうの中にも{nl}入っていたりする",
-   "en": "",
-   "status": "todo",
+   "en": "An element found in toothpaste.{nl}Water-repelling fluorine compounds{nl}are also used to protect things like{nl}frying pans. One of its more unusual{nl}uses is in rocket fuel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -111,8 +111,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "安定した元素で{nl}ガラスかんに入れて電気を流して{nl}赤いネオンサインに使われる{nl}ちなみにヘリウムやアルゴン{nl}クリプトンなどの安定したなかま{nl}の元素もネオンサインに使われ{nl}ちがう色で光る",
-   "en": "",
-   "status": "todo",
+   "en": "A stable element. Put in a glass tube{nl}with electricity running through it, it's{nl}used for red neon signs. Other stable{nl}elements like helium, argon and{nl}krypton are used in neon signs too,{nl}and glow in different colors.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "エンソとの化合物である{nl}塩化（えんか）ナトリウムが{nl}食塩（しょくえん）の主な{nl}せい分として有名{nl}ナトリウムそのものは{nl}金ぞくのなかまになる",
-   "en": "",
-   "status": "todo",
+   "en": "Famous for its compound with{nl}chlorine, sodium chloride, which is the{nl}main ingredient of table salt. Sodium{nl}itself is a kind of metal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "とても軽い元素で合金として{nl}ノートパソコンなどに使われる{nl}海水の中にも多くふくまれる{nl}とうふをかためるために{nl}使われる「にがり」は化合物の{nl}塩化（えんか）マグネシウムだ",
-   "en": "",
-   "status": "todo",
+   "en": "A very light element used in alloys for{nl}laptops and other things. There's a{nl}lot of it in seawater too. The \"nigari\"{nl}used to set tofu is one of its{nl}compounds, magnesium chloride.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -141,8 +141,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "軽くて細工しやすい元素{nl}アルミカンや１円玉の原りょう{nl}今では身近にある元素だが{nl}昔は化合物の{nl}さんかアルミニウムから{nl}取り出すことがむずかしく{nl}とてもきちょうだった",
-   "en": "",
-   "status": "todo",
+   "en": "A light element that's easy to shape.{nl}It's used for aluminum cans and 1-yen{nl}coins. It's all around us now, but it{nl}used to be hard to extract from its{nl}compound aluminum oxide, so it was{nl}very precious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -151,8 +151,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ガラスやシリコーンに{nl}ふくまれる元素{nl}半導体（はんどうたい）として{nl}パソコンなどの電子機器{nl}（でんしきき）に　広く{nl}使われている{nl}さん業のコメとよばれている",
-   "en": "",
-   "status": "todo",
+   "en": "An element found in glass and{nl}silicone. It's widely used as a{nl}semiconductor in computers and other{nl}electronic devices. It's known as the{nl}lifeblood of industry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -161,8 +161,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "もえやすいために{nl}マッチに使われる元素{nl}チッソとカリウムと合わせて{nl}肥料（ひりょう）の三大元素と{nl}されている{nl}生物にとってひつような元素",
-   "en": "",
-   "status": "todo",
+   "en": "An element used in matches because{nl}it burns easily. Along with nitrogen{nl}and potassium, it's one of the three{nl}main elements in fertilizer. Living{nl}things need it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -171,8 +171,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "火山などによくある元素で{nl}一部の温せんにふくまれている{nl}ことでも有名{nl}スイソとの化合物の{nl}硫化水素（りゅうかすいそ）は{nl}どくとくのにおいを持つが{nl}イオウ自体はにおわない",
-   "en": "",
-   "status": "todo",
+   "en": "An element often found around{nl}volcanoes. It's also famous for being{nl}in some hot springs. Its compound with{nl}hydrogen, hydrogen sulfide, has a{nl}distinctive smell, but sulfur itself{nl}doesn't smell.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -181,8 +181,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "水道の水にしょうどくのために{nl}ふくまれていることで有名{nl}ほかには　服などを白くする{nl}ひょうはくざいとしてせんざいに{nl}入っていることがある{nl}また　プラスチックにも{nl}ふくまれていることがある",
-   "en": "",
-   "status": "todo",
+   "en": "Famous for being in tap water to{nl}disinfect it. It can also be found in{nl}laundry detergent, as a bleach that{nl}whitens clothes. Some plastics{nl}contain it as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -191,8 +191,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "空気の中にもふくまれる{nl}安定した元素{nl}電球の中に入れられたりする{nl}また　食べ物のしんせんさを{nl}たもつために食べ物のふくろの{nl}中に空気のかわりに{nl}入れられたりする",
-   "en": "",
-   "status": "todo",
+   "en": "A stable element that's also found in{nl}air. It's used inside light bulbs. It's{nl}also put into food bags in place of air{nl}to keep the food fresh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -201,8 +201,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "チッソとリンと合わせて{nl}肥料（ひりょう）の三大元素と{nl}されている{nl}植物だけでなく人間にも{nl}大切なもののため{nl}食品に入れられることもある",
-   "en": "",
-   "status": "todo",
+   "en": "Along with nitrogen and phosphorus,{nl}it's one of the three main elements in{nl}fertilizer. It's important not just for{nl}plants but for people too, so it's{nl}sometimes added to food.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -211,8 +211,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "人などの動物の骨（ほね）に{nl}ふくまれる元素{nl}人の生活の中では{nl}セメントなどとして使われ{nl}大理石やサンゴにもふくまれる{nl}しょうにゅう石の中にも{nl}ふくまれている",
-   "en": "",
-   "status": "todo",
+   "en": "An element found in the bones of{nl}humans and other animals. In our daily{nl}lives, it's used in things like cement.{nl}It's also found in marble and coral,{nl}and in stalactites.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -221,8 +221,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "少ない元素で{nl}あまり人に使われることもない{nl}アルミニウムとの合金として{nl}使われたりすることもあるが{nl}少ないためにねだんが高く{nl}チタンなどのほうが{nl}よく使われる",
-   "en": "",
-   "status": "todo",
+   "en": "A scarce element that people don't{nl}use much. It's sometimes used in alloys{nl}with aluminum, but it's expensive{nl}because there's so little of it. Metals{nl}like titanium are used more often.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "海水などの水にも強く{nl}ねつにも強くてがんじょうな元素{nl}地球に多くある元素なのだが{nl}昔は取り出すのがむずかしかく{nl}あまり使われていなかったが{nl}さいきんでは　車やロケットなど{nl}多くのものに使われている",
-   "en": "",
-   "status": "todo",
+   "en": "A sturdy element that resists heat{nl}and water, even seawater. Earth has{nl}plenty of it, but it used to be hard to{nl}extract, so it wasn't used much.{nl}Lately it's used in many things, like{nl}cars and rockets.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -241,8 +241,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "はがねにくわえることで{nl}強くなったりさびにくくなったり{nl}する元素{nl}また　エビやカニ　パセリなどの{nl}食品にもふくまれており{nl}さらには石油や石炭にもふくまれ{nl}広くそんざいする元素",
-   "en": "",
-   "status": "todo",
+   "en": "Added to steel, this element makes it{nl}stronger and less likely to rust. It's{nl}also in foods like shrimp, crab and{nl}parsley, and even in oil and coal. It's{nl}found far and wide.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -251,8 +251,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "さびにくいというとくせいが{nl}あるため　テツのメッキなどに{nl}使われることがある{nl}色あざやかなため　昔は{nl}絵の具などに使われていた{nl}ルビーやエメラルドの色の{nl}元になっている元素でもある",
-   "en": "",
-   "status": "todo",
+   "en": "It doesn't rust easily, so it's used to{nl}plate things like iron. Its colors are{nl}vivid, so it was once used in paints.{nl}It's also the element that gives rubies{nl}and emeralds their color.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -261,8 +261,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "電池の原りょうとして{nl}使われていることで有名{nl}化合物の二サンカマンガンは{nl}カサンカスイソを水とサンソに{nl}ぶんかいする理科のじっけんに{nl}使われたりもする",
-   "en": "",
-   "status": "todo",
+   "en": "Famous for its use in batteries. Its{nl}compound manganese dioxide is also{nl}used in science experiments that{nl}break down hydrogen peroxide into{nl}water and oxygen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -271,8 +271,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "もっとも大量（たいりょう）に{nl}使われている金ぞくの元素{nl}車やたて物　きかいなどの{nl}ざいりょうであるだけでなく{nl}血えきの中にもふくまれて{nl}いるので　人にとっても{nl}とても大切な元素",
-   "en": "",
-   "status": "todo",
+   "en": "The most widely used metal of all. It's{nl}not only a material for cars, buildings{nl}and machines. It's also in our blood, so{nl}it's a very important element for{nl}people too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -281,8 +281,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "絵の具の原りょうにも{nl}使われている元素{nl}合金のざいりょうにもなり{nl}ジェットエンジンなどの{nl}パーツにもふくまれている{nl}少しの量（りょう）ではあるが{nl}人の体にもひつような元素",
-   "en": "",
-   "status": "todo",
+   "en": "An element used to make paints. It's{nl}also used in alloys, and is found in{nl}the parts of jet engines and other{nl}things. The human body needs it too,{nl}though only a little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -291,8 +291,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "さびにくいため{nl}よくメッキに使われる元素{nl}チタンと合金にすることで{nl}元の形をきおくして{nl}決まった温度になると{nl}その形にもどるせいしつを持つ{nl}けいじょうきおく合金の原りょう",
-   "en": "",
-   "status": "todo",
+   "en": "It doesn't rust easily, so it's often{nl}used for plating. Alloyed with titanium,{nl}it makes shape-memory alloy, which{nl}remembers its original shape and{nl}returns to it at a set temperature.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -301,8 +301,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ギンの次に電気をよく通す元素{nl}電線などに使われる{nl}１０円玉などのお金にも多く{nl}使われている{nl}オリンピックなどの大会では{nl}キン　ギンの次のメダルとして{nl}使われている",
-   "en": "",
-   "status": "todo",
+   "en": "It conducts electricity better than{nl}anything but silver. It's used in{nl}electrical wires, and in coins like the{nl}10-yen coin. At the Olympics and other{nl}contests, it's used for the medal{nl}after gold and silver.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -311,8 +311,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "古くからドウとの合金である{nl}しんちゅうとして使われてきた{nl}屋根などに使われるトタンは{nl}うすいテツの板にアエンでメッキ{nl}をしたもののことを言う{nl}他には　電池の中にも{nl}使われている",
-   "en": "",
-   "status": "todo",
+   "en": "Long used in brass, its alloy with{nl}copper. The galvanized iron used for{nl}things like roofs is a thin sheet of{nl}iron plated with zinc. It's also used in{nl}batteries.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "あるていどの高温でも{nl}じょうはつしないため{nl}温度計にも使われる元素{nl}人の手に乗せると　体温でとけ{nl}温度のひくい場所にうつすと{nl}また　かたまる",
-   "en": "",
-   "status": "todo",
+   "en": "It doesn't evaporate even at fairly{nl}high temperatures, so it's used in{nl}thermometers. Put it in your hand, and{nl}your body heat melts it. Move it{nl}somewhere cool, and it hardens again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -331,8 +331,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "トランジスタや発光ダイオードに{nl}使われる元素{nl}昔はとてもきちょうと{nl}されていたが{nl}同じ半導体（はんどうたい）{nl}でもケイソの方が{nl}今では注目されている",
-   "en": "",
-   "status": "todo",
+   "en": "An element used in transistors and{nl}light-emitting diodes. It was once{nl}considered very precious, but{nl}nowadays silicon, which is also a{nl}semiconductor, gets more attention.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "生物に対してのどくせいが強い{nl}そのせいしつをりようして{nl}農薬などに使われる{nl}また　古くはエジプトで{nl}アイシャドウの原りょうとして{nl}使われていたこともあるという{nl}れきしを持つ元素",
-   "en": "",
-   "status": "todo",
+   "en": "Highly poisonous to living things, which{nl}makes it useful for pesticides and{nl}such. It also has a long history: it's{nl}said that in ancient Egypt, it was used{nl}to make eye shadow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -351,8 +351,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "光を当てることで{nl}電気が流れるようになる{nl}光電導性（ひかりでんどうせい）{nl}を持った元素で　コピー機（き）{nl}などに使われている{nl}ギリシャ神話の月の女神である{nl}「セレネ」から名前がついた元素",
-   "en": "",
-   "status": "todo",
+   "en": "When light hits it, electricity can flow{nl}through it. This is called{nl}photoconductivity, and it's used in{nl}things like copiers. The element is{nl}named after Selene, the Greek{nl}goddess of the moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -361,8 +361,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ギリシャ語で悪臭（あくしゅう）{nl}の意味のブロモスから名がついた{nl}強いにおいを持つ元素だが{nl}海水中にもふくまれている{nl}そめものに使われたり{nl}ギンとの化合物が写真の{nl}フィルムにも使われたりしている",
-   "en": "",
-   "status": "todo",
+   "en": "Named after the Greek \"bromos\",{nl}meaning \"stench\". It has a strong{nl}smell, but it's also found in{nl}seawater. It's used in dyes, and its{nl}compound with silver is used in{nl}photographic film.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -371,8 +371,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ギリシャ語で「かくれたもの」の{nl}意味のクリプトスから{nl}名前がついた元素{nl}安定した元素のなかまで{nl}空気中にわずかにふくまれ{nl}写真をとる時のストロボや{nl}電球にも使われている",
-   "en": "",
-   "status": "todo",
+   "en": "Named after the Greek \"kryptos\",{nl}meaning \"hidden\". It's one of the{nl}stable elements, and there's a tiny{nl}amount of it in air. It's used in camera{nl}flashes and light bulbs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -381,8 +381,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ラテン語で「深紅（しんく）」{nl}という意味のルビディスから{nl}名前がついた元素{nl}ほうせきのルビーと{nl}名前の由来（ゆらい）は{nl}同じだが　ルビーにこの元素は{nl}ふくまれていない",
-   "en": "",
-   "status": "todo",
+   "en": "Named after the Latin \"rubidus\",{nl}meaning \"deep red\". Its name has the{nl}same origin as the gem ruby, but{nl}rubies don't contain this element.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -391,8 +391,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "花火の赤い色を作っている元素{nl}昔の時間を計るために使われる{nl}こともあり　これにより{nl}地球が生まれたのが４６おく年前{nl}だということなどが分かる{nl}名前は発見された場所の{nl}ストロンチアンにちなんでいる",
-   "en": "",
-   "status": "todo",
+   "en": "The element that makes the red in{nl}fireworks. It's also used to measure{nl}times long past, helping us learn{nl}things like how Earth was born 4.6{nl}billion years ago. It's named after{nl}Strontian, where it was found.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -401,8 +401,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "発見された場所　イッテルビーに{nl}ちなんで　名前がつけられた元素{nl}モナズ石などにふくまれる{nl}アルミニウムとの化合物が{nl}レーザーの発生に使われる{nl}テレビの赤色の光を出すために{nl}使われることもある",
-   "en": "",
-   "status": "todo",
+   "en": "Named after Ytterby, the place it{nl}was found. It's contained in{nl}monazite and other minerals. Its{nl}compound with aluminum is used to{nl}produce lasers. It's also used to{nl}make the red light in TVs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -411,8 +411,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ねつに強いため{nl}スペースシャトルの{nl}部品などに使われる元素{nl}もぞうダイヤモンドの原りょうと{nl}なることもある{nl}身近なところでは　はさみや{nl}ほうちょうにも使わている",
-   "en": "",
-   "status": "todo",
+   "en": "It stands up to heat, so it's used in{nl}things like parts for the Space{nl}Shuttle. It's sometimes used to make{nl}imitation diamonds. Closer to home, it's{nl}used in scissors and kitchen knives.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -421,8 +421,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ある温度で電気ていこうのない{nl}超伝導体（ちょうでんどうたい）{nl}になる元素{nl}むだなく電気を流せるので{nl}チタンとの合金は{nl}リニアモーターカーなどに{nl}使われている",
-   "en": "",
-   "status": "todo",
+   "en": "At a certain temperature, it{nl}becomes a superconductor, with no{nl}electrical resistance. It carries{nl}electricity without waste, so its{nl}alloy with titanium is used in things{nl}like maglev trains.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -431,8 +431,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "人体の酵素（こうそ）の{nl}中心となる必須（ひっす）元素{nl}名前のモリブデンは{nl}ギリシャ語で{nl}鉛（なまり）の意味がある{nl}ナマリとまちがいやすいために{nl}この名前になった",
-   "en": "",
-   "status": "todo",
+   "en": "An essential element at the heart of{nl}enzymes in the human body. The name{nl}molybdenum comes from the Greek for{nl}\"lead\". It got this name because it was{nl}easily mistaken for lead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -441,8 +441,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ギリシャ語で「人工」の{nl}意味を持つ元素{nl}この元素は自ぜんには{nl}ほとんどなく{nl}世界ではじめて人が作り出して{nl}発見された元素のため{nl}この名前がついた",
-   "en": "",
-   "status": "todo",
+   "en": "Its name means \"artificial\" in Greek. It{nl}hardly exists in nature, and it was the{nl}first element in the world that people{nl}discovered by making it themselves.{nl}That's how it got this name.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ロシアで発見されたために{nl}ラテン語で「ロシア」の意味の{nl}「ルテニア」から{nl}名づけられた元素{nl}パソコンのハードディスクの{nl}容量（ようりょう）をとても{nl}ふやすのに役立った",
-   "en": "",
-   "status": "todo",
+   "en": "It was discovered in Russia, so it was{nl}named after \"Ruthenia\", which is Latin{nl}for \"Russia\". It helped to greatly{nl}increase the capacity of computer{nl}hard disks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -461,8 +461,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ギリシャ語で「バラ色」の意味{nl}を持つ「ロディオス」から{nl}名前がついた元素{nl}その名前に負けず　今では{nl}自動車のはいきガスを{nl}きれいにするために使われている",
-   "en": "",
-   "status": "todo",
+   "en": "Named after the Greek \"rhodios\",{nl}meaning \"rose-colored\". Living up to{nl}that lovely name, it's now used to{nl}clean car exhaust gas.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -471,8 +471,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "この元素が発見される前の年に{nl}発見された小わく星の名前{nl}「パラス」にちなんで名前が{nl}つけられた元素{nl}スイソの精製（せいせい）にも{nl}使われる",
-   "en": "",
-   "status": "todo",
+   "en": "Named after Pallas, an asteroid{nl}discovered the year before this{nl}element was. It's also used to{nl}purify hydrogen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -481,8 +481,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "オリンピックで２番目のメダルに{nl}使われている金ぞくの元素{nl}光をよく反射（はんしゃ）する{nl}電気をもっともよく通す{nl}元素でもある{nl}さいきんをころす力もあるため{nl}病院などでもよく使われる",
-   "en": "",
-   "status": "todo",
+   "en": "The metal used for second-place{nl}medals at the Olympics. It reflects{nl}light well, and conducts electricity{nl}better than any other element. It also{nl}kills germs, so it's often used in{nl}places like hospitals.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -491,8 +491,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ニッケル・カドミウム電池に{nl}使われていることで有名{nl}黄色や赤色の顔料（がんりょう）{nl}の原りょうにもなる{nl}昔はメッキに{nl}よく使われていたが{nl}今はへっている",
-   "en": "",
-   "status": "todo",
+   "en": "Famous for its use in nickel-cadmium{nl}batteries. It's also used to make{nl}yellow and red pigments. It was once{nl}often used for plating, but that's{nl}become less common.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -501,8 +501,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "液晶（えきしょう）テレビなどの{nl}とうめいな電極（でんきょく）に{nl}使われる元素{nl}発光ダイオードにも使われる{nl}この元素は少ないが{nl}液晶が多く使われるようになって{nl}きちょうになってきている",
-   "en": "",
-   "status": "todo",
+   "en": "An element used in the transparent{nl}electrodes of things like LCD TVs. It's{nl}also used in light-emitting diodes.{nl}There isn't much of it, and it's{nl}becoming rare and valuable now that{nl}LCDs are so widely used.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "よく合金として使われる元素{nl}テツの板にスズをメッキした{nl}ブリキは一部のおもちゃや{nl}缶詰（かんづめ）に使われる{nl}寒さによってもろくなるが{nl}これを昔の人は　スズが病気に{nl}かかったと思っていた",
-   "en": "",
-   "status": "todo",
+   "en": "An element often used in alloys.{nl}Tinplate, a sheet of iron plated with{nl}tin, is used for some toys and cans.{nl}Tin turns brittle in the cold, but{nl}people long ago thought it had caught{nl}a disease.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -521,8 +521,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "紀元前（きげんぜん）{nl}４０００年のエジプトで{nl}すでに知られていた{nl}金ぞくの元素{nl}化合物がアイシャドウとして{nl}おけしょうに使われたと言われる",
-   "en": "",
-   "status": "todo",
+   "en": "A metal that was already known in{nl}Egypt in 4000 BC. It's said that its{nl}compounds were used in makeup as{nl}eye shadow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -531,8 +531,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ラテン語で「地球」の意味を持つ{nl}テルスから名前がついた元素{nl}他の元素と合わせて{nl}音のしずかなれいぞうこに{nl}使われたりする{nl}ＤＶＤディスクにも使われている",
-   "en": "",
-   "status": "todo",
+   "en": "Named after the Latin \"tellus\",{nl}meaning \"Earth\". Combined with other{nl}elements, it's used in things like quiet{nl}refrigerators. It's also used in DVDs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -541,8 +541,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "うがい薬や　しょうどく薬の{nl}元になる元素{nl}海草に多くふくまれている{nl}ヨウソの化合物を空にまくことで{nl}人工てきに雨をふらせるのに{nl}使われる",
-   "en": "",
-   "status": "todo",
+   "en": "The element that gargle medicine and{nl}disinfectants are made from. Seaweed{nl}contains a lot of it. Iodine compounds{nl}are scattered in the sky to make rain{nl}fall artificially.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -551,8 +551,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "少ないねんりょうで遠くまで{nl}とばすことのできる{nl}イオンエンジンのねんりょう{nl}キセノンランプは光の強い{nl}ヘッドライトに使われる{nl}フッソとだけ　はんのうする{nl}ことができる",
-   "en": "",
-   "status": "todo",
+   "en": "The fuel for ion engines, which can{nl}send things far on very little fuel.{nl}Xenon lamps are used for bright{nl}headlights. The only element it can{nl}react with is fluorine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "１秒の長さを決めている元素{nl}セシウムを使った原子時計では{nl}３０万年に１秒くらいのずれしか{nl}生まれない{nl}このセシウムの作る時間が{nl}テレビや電話などで時ほうとして{nl}流れている",
-   "en": "",
-   "status": "todo",
+   "en": "The element that sets the length of{nl}one second. An atomic clock using{nl}cesium is only off by about 1 second{nl}in 300,000 years. The time it keeps is{nl}given as the time signal on TV, by{nl}phone and so on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -571,8 +571,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "レントゲンのけんさで　使われる{nl}硫酸（りゅうさん）バリウムで{nl}有名な元素{nl}これを飲んでから{nl}Ｘ線さつえいをすると{nl}胃（い）や腸（ちょう）の形が{nl}はっきりとうつる",
-   "en": "",
-   "status": "todo",
+   "en": "An element famous for the barium{nl}sulfate used in X-ray exams. If you{nl}drink it before having an X-ray taken,{nl}the shape of your stomach and{nl}intestines shows up clearly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -581,8 +581,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる元素の{nl}なかまの中で１番はじめに{nl}見つかった元素{nl}化合物が高温超伝導{nl}（こうおんちょうでんどう）に{nl}なることが発見され{nl}超伝導フィーバーを起こした",
-   "en": "",
-   "status": "todo",
+   "en": "The first to be found of the{nl}elements called lanthanides. Its{nl}compounds were discovered to{nl}become high-temperature{nl}superconductors, which set off a{nl}superconductor craze.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -591,8 +591,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる元素の{nl}なかまの中で１番多い元素{nl}紫外線（しがいせん）をすい取る{nl}力が強いのでサングラスに{nl}使われている{nl}ディーゼル車のはいきガスを{nl}きれいにするためにも使われる",
-   "en": "",
-   "status": "todo",
+   "en": "The most common of the elements{nl}called lanthanides. It's very good{nl}at absorbing ultraviolet light, so{nl}it's used in sunglasses. It's also{nl}used to clean the exhaust gas{nl}from diesel cars.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -601,8 +601,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ひくい温度ではネオジムの磁石{nl}（じしゃく）より強い磁石になる{nl}やきものに使う黄緑色の{nl}上薬や　ゴーグルの色づけに{nl}使われている",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. At low temperatures, it{nl}makes a stronger magnet than{nl}neodymium does. It's used in{nl}yellow-green glazes for pottery and{nl}to tint goggles.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -611,8 +611,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ネオジムの磁石（じしゃく）は{nl}世界最強（せかいさいきょう）{nl}ギリシャ語で「新しい」という{nl}意味のネオスと「ふたご」の意味{nl}のジジモスから名前がついた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. Neodymium magnets are{nl}the strongest in the world. It's named{nl}after the Greek \"neos\", meaning{nl}\"new\", and \"didymos\", meaning \"twin\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -621,8 +621,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる元素の{nl}なかまの中でこの元素だけが{nl}人工で作られたもの{nl}ギリシャ神話の神で人間に火を{nl}あたえたためにはりつけに{nl}されたプロメテウス{nl}にちなんで名前がついた",
-   "en": "",
-   "status": "todo",
+   "en": "The only one of the elements called{nl}lanthanides that's made artificially.{nl}It's named after Prometheus, the god{nl}in Greek myth who was chained to a{nl}rock for giving fire to humans.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -631,8 +631,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}サマリウムの中には{nl}放射能（ほうしゃのう）を{nl}放ってネオジムになるまで{nl}１０００おく年かかるものがあり{nl}うちゅうの時間を調べるのに使う",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. Some samarium takes 100{nl}billion years to give off radiation and{nl}become neodymium. It's used to study{nl}the age of the universe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -641,8 +641,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ヨーロッパにちなんで{nl}名前がつけられた{nl}カラーテレビの赤い色の元が{nl}この元素で　けいこうとうにも{nl}使われている",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It's named after Europe.{nl}It's the source of the red in color{nl}TVs, and it's also used in{nl}fluorescent lights.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -651,8 +651,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}磁石（じしゃく）になるせいしつ{nl}が強いので　磁場（じば）を{nl}使った体の検査（けんさ）の{nl}せいのうアップに使われる",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It becomes a magnet very{nl}easily, so it's used to improve medical{nl}scans that use magnetic fields.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -661,8 +661,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}発見された場所　イッテルビーに{nl}ちなんで名前がつけられた{nl}プリンターの印字（いんじ）{nl}ヘッドに使われている",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It's named after Ytterby,{nl}the place it was found. It's used in the{nl}print heads of printers.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}蛍光塗料（けいこうとりょう）に{nl}使われている{nl}世界で１番強いネオジム磁石{nl}（じしゃく）の力をさらに{nl}上げるとして注目されている",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It's used in{nl}fluorescent paint. It's getting{nl}attention as a way to make{nl}neodymium magnets, the strongest{nl}in the world, even stronger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -681,8 +681,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}レーザーメスに使われる{nl}「ホルミウムヤグレーザー」は{nl}しゅじゅつで切ってもすぐに血を{nl}止めることができるので{nl}よく使われる",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It's used in laser{nl}scalpels. The \"holmium YAG laser\" is{nl}often used in surgery because it can{nl}stop the bleeding right after it cuts.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -691,8 +691,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}発見された土地の名前に{nl}ちなんで名づけられた{nl}光ファイバーの性能（せいのう）{nl}を上げたり　ガラスのピンクの{nl}着色に使われている",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It's named after the{nl}place it was found. It's used to{nl}improve the performance of optical{nl}fiber and to color glass pink.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}量（りょう）が少なく{nl}取り出すのに手間もかかるため{nl}値段（ねだん）はかなり高い{nl}光ファイバーやレーザーなどに{nl}使われる",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It's scarce and takes a{nl}lot of work to extract, so it's quite{nl}expensive. It's used in things like{nl}optical fiber and lasers.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,8 +711,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}発見された場所　イッテルビーに{nl}ちなんで名前がつけられた{nl}物を切るレーザーに使われている{nl}ガラスに色をつける薬にも{nl}使われることがある",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides. It's named after{nl}Ytterby, the place it was found. It's{nl}used in lasers that cut things. It's{nl}sometimes used in chemicals that{nl}color glass, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -721,8 +721,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ランタニドで１番重い元素{nl}量（りょう）が少なく{nl}取り出すのに手間もかかるため{nl}値段（ねだん）はかなり高い{nl}高すぎてほとんど使われない",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}lanthanides, and the heaviest of{nl}them. It's scarce and takes a lot of{nl}work to extract, so it's quite{nl}expensive. It's so expensive that it's{nl}hardly ever used.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -731,8 +731,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ジルコニウムとよくにた元素{nl}ジルコニウムの鉱石（こうせき）{nl}の中にあり　せいしつも{nl}にていたため　発見されるのが{nl}おくれてしまった{nl}天然（てんねん）元素で{nl}２番目に発見がおそかった",
-   "en": "",
-   "status": "todo",
+   "en": "An element much like zirconium.{nl}It's found in zirconium ore, and{nl}its properties are similar too, so{nl}it was discovered late. It was the{nl}second-to-last natural element{nl}to be found.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -741,8 +741,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "とてもじょうぶな元素で{nl}人の体にもなじむため{nl}人工の骨（ほね）や{nl}ボルトなどに使われている{nl}化合物では　ダイヤモンドよりも{nl}かたいものも作られている{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "A very tough element. It gets along{nl}well with the human body, so it's used{nl}for things like artificial bones and{nl}bolts. Some of its compounds are{nl}even harder than diamond.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -751,8 +751,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "金ぞくの中では　高いねつでも{nl}１番とけにくい元素{nl}そのため　長い時間{nl}電球の中で　光を発し高温になる{nl}フィラメントとよばれるものに{nl}使われるようになった",
-   "en": "",
-   "status": "todo",
+   "en": "Of all metals, this is the hardest to{nl}melt, even at high heat. That's why it{nl}came to be used for filaments, the{nl}parts in light bulbs that glow and stay{nl}very hot for a long time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -761,8 +761,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ライン川のラテン名である{nl}「レーヌス」から名前がついた{nl}天然（てんねん）元素でさいごに{nl}発見された元素{nl}日本人の小川博士（はかせ）が{nl}発見したが　みとめられなかった{nl}まぼろしのニッポニウム",
-   "en": "",
-   "status": "todo",
+   "en": "The last natural element to be found.{nl}Its name comes from \"Rhenus\", Latin{nl}for the Rhine River. A Japanese{nl}scientist, Dr. Ogawa, discovered it,{nl}but his finding wasn't recognized. It's{nl}the phantom \"nipponium\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -771,8 +771,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "化合物が　強いにおいを{nl}持っているので{nl}ギリシャ語で「におい」という{nl}意味のオスメから名前が{nl}つけられた元素{nl}いん石の年れいを計るのに{nl}使われたりもする",
-   "en": "",
-   "status": "todo",
+   "en": "Its compounds have a strong smell, so{nl}it was named after the Greek \"osme\",{nl}meaning \"smell\". It's also used to{nl}measure the age of meteorites.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ギリシャ語で「にじ」という{nl}意味であり　「にじの女神」の{nl}名前でもあるイリスから{nl}名前がつけられた元素{nl}万年筆のペン先に使われる{nl}ひ重が１番重い元素の座（ざ）を{nl}オスミウムとあらそっている",
-   "en": "",
-   "status": "todo",
+   "en": "Named after Iris, which is Greek for{nl}\"rainbow\" and also the name of the{nl}goddess of rainbows. It's used in{nl}the tips of fountain pens. It{nl}competes with osmium for the title{nl}of densest element.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -791,8 +791,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "スペイン語で「小さなギン」の{nl}意味を持つプラティナから{nl}名前がついた元素{nl}ハッキンはプラチナとして{nl}アクセサリー用に{nl}よく使われているが{nl}昔はあまり使われなかった",
-   "en": "",
-   "status": "todo",
+   "en": "Named after the Spanish \"platina\",{nl}meaning \"little silver\". Platinum is{nl}often used for jewelry now, but it{nl}wasn't used much in the past.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -801,8 +801,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "昔から有名な　金色に光る{nl}貴金属（ききんぞく）の元素{nl}とても美しく　さびたりもせず{nl}細工もしやすいため{nl}キンをもとめる人が海をわたり{nl}文明がはったつした",
-   "en": "",
-   "status": "todo",
+   "en": "A precious metal, famous since long{nl}ago for its golden shine. It's very{nl}beautiful, never rusts and is easy{nl}to shape, so people crossed the{nl}seas in search of gold, and{nl}civilization advanced.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -811,8 +811,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "金ぞくの中で{nl}スイギンだけがふつうの温度で{nl}水のようなじょうたいの{nl}液体（えきたい）になっている{nl}温度が上がるとふくらむので{nl}温度計や体温計に使われたり{nl}ボタン電池に使われる",
-   "en": "",
-   "status": "todo",
+   "en": "Mercury is the only metal that's a{nl}liquid, like water, at normal{nl}temperatures. It expands as it gets{nl}warmer, so it's used in thermometers{nl}for air and body temperature. It's{nl}also used in button batteries.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -821,8 +821,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "心ぞうしっかんの{nl}しんだんをするための薬の{nl}原りょうとして活用されている{nl}すいりしょうせつでは　どく薬{nl}として　この元素を使った薬が{nl}よく登場する",
-   "en": "",
-   "status": "todo",
+   "en": "It's used as an ingredient in medicine{nl}for diagnosing heart disease. In{nl}mystery novels, poisons made with{nl}this element often appear.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -831,8 +831,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "地球にたくさんある元素{nl}自動車のバッテリーや{nl}ハンダの原りょうに使われたり{nl}文ちんなどの重りとしても{nl}使われている{nl}生活の中でもいろいろな場所で{nl}活用されている元素",
-   "en": "",
-   "status": "todo",
+   "en": "Earth has plenty of this element. It's{nl}used to make car batteries and{nl}solder, and also as a weight in things{nl}like paperweights. It's put to use in all{nl}sorts of places in our daily lives.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -841,8 +841,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "いかいようの薬の{nl}原りょうとして使われた元素{nl}ナマリの代用品としても{nl}注目されている{nl}火さいほうちきにも使われており{nl}火事からみんなを守っている",
-   "en": "",
-   "status": "todo",
+   "en": "An element that was used to make{nl}medicine for stomach ulcers. It's also{nl}getting attention as a substitute for{nl}lead. It's used in fire alarms too,{nl}protecting everyone from fires.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -851,8 +851,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "キュリー夫人（ふじん）が{nl}夫（おっと）といっしょに{nl}発見した元素{nl}キュリー夫人の生まれた国の{nl}ポーランドにちなんで{nl}名前がつけられている{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered by Marie Curie{nl}together with her husband. It's{nl}named after Poland, the country{nl}where she was born.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -861,8 +861,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "すぐにこわれてしまうため{nl}不安定（ふあんてい）という{nl}意味のギリシャ語から名前が{nl}つけられた{nl}ウラン鉱石（こうせき）に{nl}わずかにふくまれている",
-   "en": "",
-   "status": "todo",
+   "en": "It falls apart very quickly, so it was{nl}named after a Greek word meaning{nl}\"unstable\". There are tiny amounts of{nl}it in uranium ore.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -871,8 +871,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ラジウムという元素が{nl}放射能（ほうしゃのう）を{nl}放ったときにこの元素になる{nl}地下水のラドンの量（りょう）を{nl}調べることによって　じしんの{nl}予知ができるかもしれない　と{nl}注目された",
-   "en": "",
-   "status": "todo",
+   "en": "When the element radium gives off{nl}radiation, it becomes this element. It{nl}drew attention because measuring the{nl}radon in groundwater might make it{nl}possible to predict earthquakes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -881,8 +881,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ヨーロッパのフランスにちなんで{nl}名前がつけられた元素{nl}アクチニウムという元素が{nl}放射能（ほうしゃのう）を{nl}失ってこの元素になる{nl}リチウムのなかまの金ぞくで{nl}１番重い元素",
-   "en": "",
-   "status": "todo",
+   "en": "Named after France, a country in{nl}Europe. When the element actinium{nl}loses radiation, it becomes this{nl}element. It's the heaviest of the{nl}metals in lithium's family.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "キュリー夫人（ふじん）が{nl}発見した放射能{nl}（ほうしゃのう）を持つ元素{nl}ちりょうきぐの原りょうとして{nl}使われガンのちりょうに{nl}役立っている{nl}これをラジウムりょうほうという",
-   "en": "",
-   "status": "todo",
+   "en": "A radioactive element discovered by{nl}Marie Curie. It's used to make medical{nl}equipment, and helps to treat cancer.{nl}This is called radium therapy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -901,8 +901,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}放射能（ほうしゃのう）が{nl}とても強いので　ギリシャ語で{nl}「光線」の意味を持つ{nl}アクチオスにちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's very strongly radioactive, so it{nl}was named after the Greek \"aktinos\",{nl}meaning \"ray\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -911,8 +911,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}他のアクチニド元素にくらべて{nl}地上にも多くそんざいしている{nl}トール石から見つかったので{nl}この名前がつけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}There's more of it on the Earth's{nl}surface than there is of the other{nl}actinides. It was found in the mineral{nl}thorite, which is how it got this name.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -921,8 +921,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}メンデレーエフがそんざいを{nl}予言していた元素{nl}ほうかいすると{nl}アクチニウムになるので{nl}この名前がつけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}Mendeleev predicted that it existed.{nl}When it decays, it becomes actinium,{nl}which is how it got this name.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -931,8 +931,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}同じころに発見された天王星に{nl}ちなんで名前がつけられた{nl}核分裂（かくぶんれつ）を{nl}させることで原子力エネルギーに{nl}利用（りよう）することができる",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's named after Uranus, a planet{nl}discovered around the same time.{nl}Through nuclear fission, it can be{nl}used for nuclear energy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -941,8 +941,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}超（ちょう）ウラン元素といわれ{nl}人工てきに作られた元素{nl}海王星にちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's known as a transuranium element,{nl}and was made artificially. It's named{nl}after Neptune.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -951,8 +951,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}冥王星（めいおうせい）に{nl}ちなんで名前がつけられた{nl}原子力エネルギーに{nl}利用（りよう）されており{nl}みんなの生活をささえている",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's named after Pluto. It's used for{nl}nuclear energy, and supports{nl}everyone's daily lives.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -961,8 +961,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}アメリカにちなんで名前が{nl}つけられた元素{nl}人工てきに作られて発見された{nl}作り出すことが　むずかしいため{nl}とても高価（こうか）である",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's named after America. It was first{nl}discovered by creating it artificially.{nl}It's hard to make, so it's very{nl}expensive.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -971,8 +971,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}キュリー夫妻（ふさい）に{nl}ちなんで名前がつけられている{nl}アクチノイドと同じで{nl}人工てきに作られて発見された",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's named after the Curies. Like other{nl}actinides, it was first discovered by{nl}creating it artificially.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -981,8 +981,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}発見された場所のバークレーに{nl}ちなんで名前がつけられた{nl}人工てきに作られて発見された",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's named after Berkeley, where it{nl}was found. It was first discovered by{nl}creating it artificially.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -991,8 +991,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}人工てきに作られた元素{nl}発見された場所の{nl}カリフォルニアにちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It was made artificially. It's named{nl}after California, the place it was{nl}discovered.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}発見されたことが　一時てきに{nl}ひみつにされていた{nl}名前の由来（ゆらい）は{nl}物理学者として有名な{nl}アインシュタインである",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}For a time, its discovery was kept{nl}secret. Its name comes from Einstein,{nl}the famous physicist.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1011,8 +1011,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}原子力エネルギー開発に{nl}こうけんした人物　フェルミに{nl}ちなんで名前がつけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It's named after Fermi, a man who{nl}contributed to the development of{nl}nuclear energy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1021,8 +1021,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}周期表（しゅうきひょう）を{nl}作ったとされている人物の{nl}メンデレーエフにちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called{nl}actinides. It's named after{nl}Mendeleev, the man said to have{nl}created the periodic table.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1031,8 +1031,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}イギリスとスウェーデンと{nl}アメリカの研究にて発見された{nl}ノーベル賞（しょう）を作った{nl}ノーベルにちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "One of the elements called actinides.{nl}It was discovered through research{nl}in Britain, Sweden and America. It's{nl}named after Nobel, who created the{nl}Nobel Prize.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1041,8 +1041,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる元素の{nl}さいごのなかま{nl}アメリカの物理学者である{nl}ローレンスにちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "The last of the elements called{nl}actinides. It's named after Lawrence,{nl}an American physicist.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1051,8 +1051,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "この元素は{nl}研究で２つの名前と記号が{nl}使われていたときがあったが{nl}１９９７年にこの名前に{nl}とういつされることになった{nl}原子かくを発見した{nl}ラザフォードにちなんだ名前",
-   "en": "",
-   "status": "todo",
+   "en": "There was a time when two names and{nl}symbols were used for this element in{nl}research. In 1997, this name was{nl}chosen as the only one. It comes from{nl}Rutherford, who discovered the{nl}atomic nucleus.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1061,8 +1061,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "同じ年に　ロシアの研究所と{nl}アメリカの研究所などによる{nl}研究で発見された元素{nl}２つともの発見はみとめられ{nl}研究所があるドゥブナに{nl}ちなんで名前がつけられた",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered in the same{nl}year through research at{nl}laboratories in Russia and America.{nl}Both discoveries were recognized,{nl}and it was named after Dubna, home to{nl}one of the laboratories.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1071,8 +1071,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "同じ時期にロシアとアメリカの{nl}研究所で発見された元素{nl}２つの発見はともにみとめられる{nl}アメリカの科学者シーボーグに{nl}ちなんで名前がつけられた{nl}生きている人の名前がつけられた{nl}ただ１つの元素",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered around the{nl}same time by laboratories in Russia{nl}and America. Both discoveries are{nl}recognized. It's named after the{nl}American scientist Seaborg, and is{nl}the only element named after a{nl}living person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1081,8 +1081,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ドイツのダルムシュタットにある{nl}ミュンツェンベルクのチームに{nl}発見された元素{nl}デンマークの理論物理学者{nl}（りろんぶつりがくしゃ）である{nl}ボーアにちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered by{nl}Munzenberg's team in Darmstadt,{nl}Germany. It's named after Bohr, a{nl}theoretical physicist from Denmark.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1091,8 +1091,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ドイツのダルムシュタットにある{nl}ミュンツェンベルクのチームに{nl}発見された元素{nl}研究所があるヘッセンに{nl}ちなんで名前がつけられた{nl}化合物が作られた１番大きな{nl}元素である",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered by{nl}Munzenberg's team in Darmstadt,{nl}Germany. It's named after Hesse,{nl}where the laboratory is. It's the{nl}largest element that a compound has{nl}been made from.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,8 +1101,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ドイツにある研究所の{nl}ミュンツェンベルクのチームに{nl}発見された元素{nl}スウェーデンの{nl}女せい物理学者である{nl}マイトナーにちなんで名前が{nl}つけられた",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered by{nl}Munzenberg's team at a laboratory in{nl}Germany. It's named after Meitner, a{nl}female physicist from Sweden.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ドイツにある研究所の{nl}ジクルト・ホフマンのチームに{nl}発見された元素{nl}その研究所があるドイツの都市{nl}ダルムシュタットにちなんで{nl}名前がつけられた",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered by Sigurd{nl}Hofmann's team at a laboratory in{nl}Germany. It's named after Darmstadt,{nl}the German city where the{nl}laboratory is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1121,8 +1121,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ドイツにある研究所の{nl}ジクルト・ホフマンのチームに{nl}発見された元素{nl}Ｘ線の発見者である　ドイツの{nl}物理学者レントゲンにちなんで{nl}名前がつけられた",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered by Sigurd{nl}Hofmann's team at a laboratory in{nl}Germany. It's named after{nl}Roentgen, the German physicist who{nl}discovered X-rays.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1131,8 +1131,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ドイツにあるの{nl}ジクルト・ホフマンのチームに{nl}発見された元素{nl}発見してから１３年後{nl}きわめて重たい化学元素として{nl}正式にみとめられたので{nl}新たな名前にかわる予定",
-   "en": "",
-   "status": "todo",
+   "en": "An element discovered by Sigurd{nl}Hofmann's team in Germany. 13 years{nl}after its discovery, it was officially{nl}recognized as an extremely heavy{nl}chemical element, so it's going to get{nl}a new name.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1141,8 +1141,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ロシアと日本で発見の{nl}ほうこくがされている{nl}そんざいする時間がとても短い{nl}人工てきに作られる元素{nl}日本で発見されたはじめての元素{nl}になるかもしれない{nl}ゆめを持った元素",
-   "en": "",
-   "status": "todo",
+   "en": "Its discovery has been reported in{nl}Russia and Japan. It's made{nl}artificially, and exists for only a very{nl}short time. It's an element full of{nl}promise that may become the first{nl}ever discovered in Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1151,8 +1151,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ロシアで発見のほうこくがある{nl}前にいるウンウントリウムと{nl}後にいるウンウンペンチウムに{nl}くらべて長くそんざいできるため{nl}「安定の島」とよばれる{nl}元素記号の中で「Ｑ」の文字が{nl}使われるただ１つの元素",
-   "en": "",
-   "status": "todo",
+   "en": "Its discovery has been reported in{nl}Russia. It lasts longer than{nl}ununtrium before it and ununpentium{nl}after it, so it's called the \"island of{nl}stability\". It's the only element with a{nl}\"Q\" in its symbol.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1161,8 +1161,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ロシアで発見のほうこくがある{nl}自ぜん界にはほとんどない{nl}人工てきに作られる元素{nl}１か月近くにわたる実けんで{nl}１秒よりも短い間しかそんざいを{nl}かくにんできなかった{nl}とてもそんざい時間の短い元素",
-   "en": "",
-   "status": "todo",
+   "en": "Its discovery has been reported in{nl}Russia. It's made artificially, and{nl}hardly exists in nature. In an{nl}experiment lasting nearly a month, it{nl}was only detected for less than a{nl}second. It's very short-lived.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1171,8 +1171,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "ロシアで発見のほうこくがある{nl}実けんで１秒よりも短い間だけの{nl}そんざいがほうこくされている{nl}発見がみとめられることによって{nl}名前がかわるかもしれない{nl}元素の１つであり{nl}正式な発見が待たれている",
-   "en": "",
-   "status": "todo",
+   "en": "Its discovery has been reported in{nl}Russia. In an experiment, it's reported{nl}to have existed for less than a{nl}second. It's one of the elements{nl}whose name may change once its{nl}discovery is recognized, and people{nl}are waiting for official confirmation.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1181,8 +1181,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "まだ発見されていない元素{nl}分かっていないことが多く{nl}発見が待たれている{nl}名前も一時てきなものであり{nl}発見された場合は発見者の名前が{nl}つくかもしれない{nl}ゆめのある元素",
-   "en": "",
-   "status": "todo",
+   "en": "An element yet to be discovered. Much{nl}about it is unknown, and people are{nl}waiting for it to be found. Even its{nl}name is temporary. If it's found, it may{nl}be named after its discoverer. It's an{nl}element full of promise.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1191,8 +1191,8 @@
    "group": 0,
    "box": "info_desc",
    "jp": "今のところ{nl}もっとも重い元素とされている{nl}自ぜん界にはほとんどない{nl}人工てきに作られる元素{nl}アメリカとロシアの共同研究{nl}（きょうどうけんきゅう）チーム{nl}が短時間だけ作り出したとされる",
-   "en": "",
-   "status": "todo",
+   "en": "For now, this is considered the{nl}heaviest element. It's made artificially,{nl}and hardly exists in nature. A joint{nl}research team from America and{nl}Russia is said to have made it for just{nl}a short time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1211,8 +1211,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "水{nl}　H2O （H・H・O）{nl}{nl}水酸化（すいさんか）ナトリウム{nl}　NaOH （Na・O・H）{nl}{nl}アンモニア{nl}　NH3 （N・H・H・H）{nl}{nl}水酸化（すいさんか）カリウム{nl}　KOH （K・O・H）{nl}{nl}シアン化スイソ{nl}　HCN （H・C・N）",
-   "en": "",
-   "status": "todo",
+   "en": "Water{nl}  H2O (H, H, O){nl}{nl}Sodium Hydroxide{nl}  NaOH (Na, O, H){nl}{nl}Ammonia{nl}  NH3 (N, H, H, H){nl}{nl}Potassium Hydroxide{nl}  KOH (K, O, H){nl}{nl}Hydrogen Cyanide{nl}  HCN (H, C, N)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1231,8 +1231,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）リチウム{nl}　LiCl （Li・Cl）{nl}{nl}フッ化リチウム{nl}　LiF （Li・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Lithium Chloride{nl}  LiCl (Li, Cl){nl}{nl}Lithium Fluoride{nl}  LiF (Li, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1241,8 +1241,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ベリリウム{nl}　BeO （Be・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Beryllium Oxide{nl}  BeO (Be, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1251,8 +1251,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二ホウ化チタン{nl}　TiB2 （Ti・B・B）",
-   "en": "",
-   "status": "todo",
+   "en": "Titanium Diboride{nl}  TiB2 (Ti, B, B)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1261,8 +1261,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二酸化（にさんか）タンソ{nl}　CO2 （C・O・O）{nl}{nl}シアン化スイソ{nl}　HCN （H・C・N）{nl}{nl}シアン化カリウム{nl}　KCN （K・C・N）{nl}{nl}二炭化（にたんか）プルトニウム{nl}　PuC2 （Pu・C・C）",
-   "en": "",
-   "status": "todo",
+   "en": "Carbon Dioxide{nl}  CO2 (C, O, O){nl}{nl}Hydrogen Cyanide{nl}  HCN (H, C, N){nl}{nl}Potassium Cyanide{nl}  KCN (K, C, N){nl}{nl}Plutonium Dicarbide{nl}  PuC2 (Pu, C, C)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1271,8 +1271,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "アンモニア{nl}　NH3 （N・H・H・H）{nl}{nl}シアン化スイソ{nl}　HCN （H・C・N）{nl}{nl}シアン化カリウム{nl}　KCN （K・C・N）",
-   "en": "",
-   "status": "todo",
+   "en": "Ammonia{nl}  NH3 (N, H, H, H){nl}{nl}Hydrogen Cyanide{nl}  HCN (H, C, N){nl}{nl}Potassium Cyanide{nl}  KCN (K, C, N)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1281,8 +1281,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二酸化炭素（にさんかたんそ）{nl}　CO2 （C・O・O）{nl}{nl}水{nl}　H2O （H・H・O）{nl}{nl}水酸化（すいさんか）ナトリウム{nl}　NaOH （Na・O・H）{nl}{nl}二酸化（にさんか）マンガン{nl}　MnO2 （Mn・O・O）{nl}{nl}水酸化（すいさんか）カリウム{nl}　KOH （K・O・H）",
-   "en": "",
-   "status": "todo",
+   "en": "Carbon Dioxide{nl}  CO2 (C, O, O){nl}{nl}Water{nl}  H2O (H, H, O){nl}{nl}Sodium Hydroxide{nl}  NaOH (Na, O, H){nl}{nl}Manganese Dioxide{nl}  MnO2 (Mn, O, O){nl}{nl}Potassium Hydroxide{nl}  KOH (K, O, H)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1291,8 +1291,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "フッ化リチウム{nl}　LiF （Li・F）{nl}{nl}二フッ化ラドン{nl}　RnF2 （Rn・F・F）{nl}{nl}二フッ化キセノン{nl}　XeF2 （Xe・F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Lithium Fluoride{nl}  LiF (Li, F){nl}{nl}Radon Difluoride{nl}  RnF2 (Rn, F, F){nl}{nl}Xenon Difluoride{nl}  XeF2 (Xe, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1311,8 +1311,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "水酸化（すいさんか）ナトリウム{nl}　NaOH （Na・O・H）{nl}{nl}次亜塩素酸（じあえんそさん）{nl}　ナトリウム{nl}　NaOCl （Na・O・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Sodium Hydroxide{nl}  NaOH (Na, O, H){nl}{nl}Sodium Hypochlorite{nl}  NaOCl (Na, O, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1321,8 +1321,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）マグネシウム{nl}　MgCl2 （Mg・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Magnesium Chloride{nl}  MgCl2 (Mg, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,8 +1331,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）アルミニウム{nl}　AlCl3 （Al・Cl・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Aluminum Chloride{nl}  AlCl3 (Al, Cl, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1341,8 +1341,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二ケイ化セリウム{nl}　CeSi2 （Ce・Si・Si）",
-   "en": "",
-   "status": "todo",
+   "en": "Cerium Disilicide{nl}  CeSi2 (Ce, Si, Si)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1351,8 +1351,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "リン化二コバルト{nl}　Co2P （Co・Co・P）",
-   "en": "",
-   "status": "todo",
+   "en": "Dicobalt Phosphide{nl}  Co2P (Co, Co, P)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1361,8 +1361,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "硫化（りゅうか）ギン{nl}　Ag2S （Ag・Ag・S）{nl}{nl}硫化（りゅうか）スイギン（Ｉ）{nl}　Hg2S （Hg・Hg・S）{nl}{nl}二硫化（にりゅうか）モリブデン{nl}　MoS2 （Mo・S・S）{nl}{nl}二硫化（にりゅうか）テツ{nl}　FeS2 （Fe・S・S）",
-   "en": "",
-   "status": "todo",
+   "en": "Silver Sulfide{nl}  Ag2S (Ag, Ag, S){nl}{nl}Mercury(I) Sulfide{nl}  Hg2S (Hg, Hg, S){nl}{nl}Molybdenum Disulfide{nl}  MoS2 (Mo, S, S){nl}{nl}Iron Disulfide{nl}  FeS2 (Fe, S, S)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1371,8 +1371,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）アルミニウム{nl}　AlCl3 （Al・Cl・Cl・Cl）{nl}{nl}塩化（えんか）コバルト（Ⅱ）{nl}　CoCl2 （Co・Cl・Cl）{nl}{nl}塩化（えんか）ラジウム{nl}　RaCl2 （Ra・Cl・Cl）{nl}{nl}次亜塩素酸（じあえんそさん）{nl}　ナトリウム{nl}　NaOCl （Na・O・Cl）{nl}{nl}塩化（えんか）マグネシウム{nl}　MgCl2 （Mg・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Aluminum Chloride{nl}  AlCl3 (Al, Cl, Cl, Cl){nl}{nl}Cobalt(II) Chloride{nl}  CoCl2 (Co, Cl, Cl){nl}{nl}Radium Chloride{nl}  RaCl2 (Ra, Cl, Cl){nl}{nl}Sodium Hypochlorite{nl}  NaOCl (Na, O, Cl){nl}{nl}Magnesium Chloride{nl}  MgCl2 (Mg, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1381,8 +1381,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "フッ化スイソ化アルゴン{nl}　HArF （H・Ar・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Argon Fluorohydride{nl}  HArF (H, Ar, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1391,8 +1391,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "テルル化カリウム{nl}　K2Te （K・K・Te）{nl}{nl}シアン化カリウム{nl}　KCN （K・C・N）",
-   "en": "",
-   "status": "todo",
+   "en": "Potassium Telluride{nl}  K2Te (K, K, Te){nl}{nl}Potassium Cyanide{nl}  KCN (K, C, N)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1401,8 +1401,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "硫化（りゅうか）カルシウム{nl}　CaS （Ca・S）{nl}{nl}酸化（さんか）カルシウム{nl}　CaO （Ca・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Calcium Sulfide{nl}  CaS (Ca, S){nl}{nl}Calcium Oxide{nl}  CaO (Ca, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1411,8 +1411,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）スカンジウム{nl}　Sc2O3 （Sc・Sc・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Scandium Oxide{nl}  Sc2O3 (Sc, Sc, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1421,8 +1421,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二ホウ化チタン{nl}　TiB2 （Ti・B・B）",
-   "en": "",
-   "status": "todo",
+   "en": "Titanium Diboride{nl}  TiB2 (Ti, B, B)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1431,8 +1431,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二セレン化バナジウム{nl}　VSe2 （V・Se・Se）",
-   "en": "",
-   "status": "todo",
+   "en": "Vanadium Diselenide{nl}  VSe2 (V, Se, Se)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,8 +1441,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）クロム（Ⅵ）{nl}　CrO3 （Cr・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Chromium(VI) Oxide{nl}  CrO3 (Cr, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1451,8 +1451,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二酸化（にさんか）マンガン{nl}　MnO2 （Mn・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Manganese Dioxide{nl}  MnO2 (Mn, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1461,8 +1461,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二硫化（にりゅうか）テツ{nl}　FeS2 （Fe・S・S）",
-   "en": "",
-   "status": "todo",
+   "en": "Iron Disulfide{nl}  FeS2 (Fe, S, S)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1471,8 +1471,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）コバルト（Ⅱ）{nl}　CoCl2 （Co・Cl・Cl）{nl}{nl}リン化二コバルト{nl}　Co2P （Co・Co・P）",
-   "en": "",
-   "status": "todo",
+   "en": "Cobalt(II) Chloride{nl}  CoCl2 (Co, Cl, Cl){nl}{nl}Dicobalt Phosphide{nl}  Co2P (Co, Co, P)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1481,8 +1481,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）ニッケル{nl}　NiCl2 （Ni・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Nickel Chloride{nl}  NiCl2 (Ni, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1491,8 +1491,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ドウ（Ⅱ）{nl}　CuO （Cu・O）{nl}{nl}塩化（えんか）ドウ（I）{nl}　CuCl （Cu・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Copper(II) Oxide{nl}  CuO (Cu, O){nl}{nl}Copper(I) Chloride{nl}  CuCl (Cu, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1501,8 +1501,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）アエン{nl}　ZnCl2 （Zn・Cl・Cl）{nl}{nl}硫化（りゅうか）アエン{nl}　ZnS （Zn・S）",
-   "en": "",
-   "status": "todo",
+   "en": "Zinc Chloride{nl}  ZnCl2 (Zn, Cl, Cl){nl}{nl}Zinc Sulfide{nl}  ZnS (Zn, S)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1511,8 +1511,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "窒化（チッカ）ガリウム{nl}　GaN （Ga・N）{nl}{nl}ヒ化ガリウム{nl}　GaAs （Ga・As）",
-   "en": "",
-   "status": "todo",
+   "en": "Gallium Nitride{nl}  GaN (Ga, N){nl}{nl}Gallium Arsenide{nl}  GaAs (Ga, As)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1521,8 +1521,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化ゲルマニウム（Ⅳ）{nl}（さんかゲルマニウム）{nl}　GeO2 （Ge・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Germanium(IV) Oxide{nl}  GeO2 (Ge, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1531,8 +1531,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "ヒ化ガリウム{nl}　GaAs （Ga・As）{nl}{nl}砒（ひ）ハッキン鉱（こう）{nl}　PtAs2 （Pt・As・As）",
-   "en": "",
-   "status": "todo",
+   "en": "Gallium Arsenide{nl}  GaAs (Ga, As){nl}{nl}Sperrylite{nl}  PtAs2 (Pt, As, As)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1541,8 +1541,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二セレン化バナジウム{nl}　VSe2 （V・Se・Se）{nl}{nl}セレン化スイソ{nl}　H2Se （H・H・Se）",
-   "en": "",
-   "status": "todo",
+   "en": "Vanadium Diselenide{nl}  VSe2 (V, Se, Se){nl}{nl}Hydrogen Selenide{nl}  H2Se (H, H, Se)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1551,8 +1551,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "臭化（しゅうか）スイソ{nl}　HBr （H・Br）{nl}{nl}臭化（しゅうか）スズ(Ⅱ){nl}　SnBr2 （Sn・Br・Br）{nl}{nl}臭化（しゅうか）ギン{nl}　AgBr （Ag・Br）",
-   "en": "",
-   "status": "todo",
+   "en": "Hydrogen Bromide{nl}  HBr (H, Br){nl}{nl}Tin(II) Bromide{nl}  SnBr2 (Sn, Br, Br){nl}{nl}Silver Bromide{nl}  AgBr (Ag, Br)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1561,8 +1561,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二フッ化クリプトン{nl}　KrF2 （Kr・F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Krypton Difluoride{nl}  KrF2 (Kr, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1571,8 +1571,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "水酸化（すいさんか）ルビジウム{nl}　RbOH （Rb・O・H）",
-   "en": "",
-   "status": "todo",
+   "en": "Rubidium Hydroxide{nl}  RbOH (Rb, O, H)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1581,8 +1581,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ストロンチウム{nl}　SrO （Sr・O）{nl}{nl}ヨウ化ストロンチウム{nl}　SrI2 （Sr・I・I）",
-   "en": "",
-   "status": "todo",
+   "en": "Strontium Oxide{nl}  SrO (Sr, O){nl}{nl}Strontium Iodide{nl}  SrI2 (Sr, I, I)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1591,8 +1591,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）イットリウム{nl}　Y2O3 （Y・Y・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Yttrium Oxide{nl}  Y2O3 (Y, Y, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1601,8 +1601,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化ジルコニウム(Ⅳ){nl}（さんかジルコニウム）{nl}　ZrO2 （Zr・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Zirconium(IV) Oxide{nl}  ZrO2 (Zr, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1611,8 +1611,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二セレン化ニオブ{nl}　NbSe2 （Nb・Se・Se）",
-   "en": "",
-   "status": "todo",
+   "en": "Niobium Diselenide{nl}  NbSe2 (Nb, Se, Se)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1621,8 +1621,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二硫化（にりゅうか）モリブデン{nl}　MoS2 （Mo・S・S）",
-   "en": "",
-   "status": "todo",
+   "en": "Molybdenum Disulfide{nl}  MoS2 (Mo, S, S)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1631,8 +1631,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）テクネチウム{nl}　TcO2 （Tc・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Technetium Oxide{nl}  TcO2 (Tc, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1641,8 +1641,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ルテニウム（Ⅷ）{nl}　RuO4 （Ru・O・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Ruthenium(VIII) Oxide{nl}  RuO4 (Ru, O, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1651,8 +1651,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）ロジウム{nl}　RhCl3 （Rh・Cl・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Rhodium Chloride{nl}  RhCl3 (Rh, Cl, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,8 +1661,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）パラジウム{nl}　PdCl2 （Pd・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Palladium Chloride{nl}  PdCl2 (Pd, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1671,8 +1671,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ギン{nl}　Ag2O （Ag・Ag・O）{nl}{nl}硫化（りゅうか）ギン{nl}　Ag2S （Ag・Ag・S）{nl}{nl}臭化（しゅうか）ギン{nl}　AgBr （Ag・Br）",
-   "en": "",
-   "status": "todo",
+   "en": "Silver Oxide{nl}  Ag2O (Ag, Ag, O){nl}{nl}Silver Sulfide{nl}  Ag2S (Ag, Ag, S){nl}{nl}Silver Bromide{nl}  AgBr (Ag, Br)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1681,8 +1681,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）カドミウム{nl}　CdO （Cd・O）{nl}{nl}硫化（りゅうか）カドミウム{nl}　CdS （Cd・S）",
-   "en": "",
-   "status": "todo",
+   "en": "Cadmium Oxide{nl}  CdO (Cd, O){nl}{nl}Cadmium Sulfide{nl}  CdS (Cd, S)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1691,8 +1691,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "リン化インジウム{nl}　InP （In・P）",
-   "en": "",
-   "status": "todo",
+   "en": "Indium Phosphide{nl}  InP (In, P)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1701,8 +1701,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）スズ(Ⅱ){nl}　SnO （Sn・O）{nl}{nl}硫化（りゅうか）スズ(Ⅱ){nl}　SnS （Sn・S）{nl}{nl}臭化（しゅうか）スズ(Ⅱ){nl}　SnBr2 （Sn・Br・Br）",
-   "en": "",
-   "status": "todo",
+   "en": "Tin(II) Oxide{nl}  SnO (Sn, O){nl}{nl}Tin(II) Sulfide{nl}  SnS (Sn, S){nl}{nl}Tin(II) Bromide{nl}  SnBr2 (Sn, Br, Br)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1711,8 +1711,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "硫化（りゅうか）アンチモン{nl}　Sb2S3 （Sb・Sb・S・S・S）{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Antimony Sulfide{nl}  Sb2S3 (Sb, Sb, S, S, S)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1721,8 +1721,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "テルル化カリウム {nl}　K2Te （K・K・Te）",
-   "en": "",
-   "status": "todo",
+   "en": "Potassium Telluride{nl}  K2Te (K, K, Te)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1731,8 +1731,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "ヨウ化ストロンチウム{nl}　SrI2 （Sr・I・I）{nl}{nl}ヨウ化サマリウム(Ⅱ){nl}　SmI2 （Sm・I・I）",
-   "en": "",
-   "status": "todo",
+   "en": "Strontium Iodide{nl}  SrI2 (Sr, I, I){nl}{nl}Samarium(II) Iodide{nl}  SmI2 (Sm, I, I)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1741,8 +1741,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二フッ化キセノン{nl}　XeF2 （Xe・F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Xenon Difluoride{nl}  XeF2 (Xe, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1751,8 +1751,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "水酸化（すいさんか）セシウム{nl}　CsOH （Cs・O・H）{nl}{nl}塩化（えんか）セシウム{nl}　CsCl （Cs・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Cesium Hydroxide{nl}  CsOH (Cs, O, H){nl}{nl}Cesium Chloride{nl}  CsCl (Cs, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1761,8 +1761,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）バリウム{nl}　BaO （Ba・O）{nl}{nl}炭酸（たんさん）バリウム{nl}　BaCO3 （Ba・C・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Barium Oxide{nl}  BaO (Ba, O){nl}{nl}Barium Carbonate{nl}  BaCO3 (Ba, C, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1771,8 +1771,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ランタン{nl}　La2O3 （La・La・O・O・O）{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Lanthanum Oxide{nl}  La2O3 (La, La, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1781,8 +1781,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）セリウム{nl}　CeO2 （Ce・O・O）{nl}{nl}二ケイ化セリウム{nl}　CeSi2 （Ce・Si・Si）",
-   "en": "",
-   "status": "todo",
+   "en": "Cerium Oxide{nl}  CeO2 (Ce, O, O){nl}{nl}Cerium Disilicide{nl}  CeSi2 (Ce, Si, Si)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1791,8 +1791,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）プラセオジム{nl}　Pr6O11 （Pr・Pr・Pr・Pr・Pr{nl}　　　　　・Pr・O・O・O・O・O{nl}　　　　　・O・O・O・O・O・O）　　",
-   "en": "",
-   "status": "todo",
+   "en": "Praseodymium Oxide{nl}  Pr6O11 (Pr, Pr, Pr, Pr, Pr,{nl}  Pr, O, O, O, O, O, O, O, O,{nl}  O, O, O) ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1801,8 +1801,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ネオジム{nl}　Nd2O3 （Nd・Nd・O・O・O）{nl}{nl}塩化（えんか）ネオジム{nl}　NdCl3 （Nd・Cl・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Neodymium Oxide{nl}  Nd2O3 (Nd, Nd, O, O, O){nl}{nl}Neodymium Chloride{nl}  NdCl3 (Nd, Cl, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1811,8 +1811,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "フッ化プロメチウム{nl}　PmF3 （Pm・F・F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Promethium Fluoride{nl}  PmF3 (Pm, F, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1821,8 +1821,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "塩化（えんか）サマリウム(Ⅱ){nl}　SmCl2 （Sm・Cl・Cl）{nl}{nl}ヨウ化サマリウム(Ⅱ){nl}　SmI2 （Sm・I・I）",
-   "en": "",
-   "status": "todo",
+   "en": "Samarium(II) Chloride{nl}  SmCl2 (Sm, Cl, Cl){nl}{nl}Samarium(II) Iodide{nl}  SmI2 (Sm, I, I)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1831,8 +1831,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化ユウロピウム(Ⅱ){nl}（さんかユウロビウム）{nl}　Eu2O3 （Eu・Eu・O・O・O）{nl}{nl}セレン化ユウロピウム(Ⅱ) {nl}　EuSe （Eu・Se）{nl}{nl}テルル化ユウロピウム{nl}　EuTe （Eu・Te）",
-   "en": "",
-   "status": "todo",
+   "en": "Europium(III) Oxide{nl}  Eu2O3 (Eu, Eu, O, O, O){nl}{nl}Europium(II) Selenide{nl}  EuSe (Eu, Se){nl}{nl}Europium Telluride{nl}  EuTe (Eu, Te)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1841,8 +1841,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ガドリニウム{nl}　Gd2O3 （Gd・Gd・O・O・O）{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Gadolinium Oxide{nl}  Gd2O3 (Gd, Gd, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1851,8 +1851,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）テルビウム{nl}　Tb2O3 （Tb・Tb・O・O・O）{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Terbium Oxide{nl}  Tb2O3 (Tb, Tb, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1861,8 +1861,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ジスプロシウム{nl}　Dy2O3 （Dy・Dy・O・O・O） ",
-   "en": "",
-   "status": "todo",
+   "en": "Dysprosium Oxide{nl}  Dy2O3 (Dy, Dy, O, O, O) ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1871,8 +1871,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ホルミウム{nl}　Ho2O3 （Ho・Ho・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Holmium Oxide{nl}  Ho2O3 (Ho, Ho, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1881,8 +1881,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）エルビウム{nl}　Er2O3 （Er・Er・O・O・O）  ",
-   "en": "",
-   "status": "todo",
+   "en": "Erbium Oxide{nl}  Er2O3 (Er, Er, O, O, O) ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1891,8 +1891,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ツリウム{nl}　Tm2O3 （Tm・Tm・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Thulium Oxide{nl}  Tm2O3 (Tm, Tm, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1901,8 +1901,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二塩化（えんか）イッテルビウム{nl}　YbCl2 （Yb・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Ytterbium Dichloride{nl}  YbCl2 (Yb, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1911,8 +1911,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": " 酸化（さんか）ルテチウム{nl}　Lu2O3 （Lu・Lu・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": " Lutetium Oxide{nl}  Lu2O3 (Lu, Lu, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1921,8 +1921,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ハフニウム(Ⅳ) {nl}　HfO2 （Hf・O・O）{nl}{nl}炭化（たんか）ハフニウム{nl}　HfC （Hf・C ）",
-   "en": "",
-   "status": "todo",
+   "en": "Hafnium(IV) Oxide{nl}  HfO2 (Hf, O, O){nl}{nl}Hafnium Carbide{nl}  HfC (Hf, C)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1931,8 +1931,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）タンタル(Ⅴ)  {nl}　Ta2O5 （Ta・Ta・O・O・O・{nl}　　　　　O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Tantalum(V) Oxide{nl}  Ta2O5 (Ta, Ta, O, O, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1941,8 +1941,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化タングステン(Ⅵ){nl}（さんかタングステン）{nl}　WO3 （W・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Tungsten(VI) Oxide{nl}  WO3 (W, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1951,8 +1951,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二ホウ化レニウム{nl}　ReB2 （Re・B・B）{nl}{nl}過（か）レニウム酸（さん）{nl}　HReO4 （H・Re・O・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Rhenium Diboride{nl}  ReB2 (Re, B, B){nl}{nl}Perrhenic Acid{nl}  HReO4 (H, Re, O, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1961,8 +1961,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）オスミウム(Ⅷ)  {nl}　OsO4 （Os・O・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Osmium(VIII) Oxide{nl}  OsO4 (Os, O, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1971,8 +1971,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）イリジウム(Ⅲ){nl}　Ir2O3 （Ir・Ir・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Iridium(III) Oxide{nl}  Ir2O3 (Ir, Ir, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1981,8 +1981,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ハッキン(Ⅳ){nl}　PtO2 （Pt・O・O）{nl}{nl}砒（ひ）ハッキン鉱（こう）{nl}　PtAs2 （Pt・As・As）",
-   "en": "",
-   "status": "todo",
+   "en": "Platinum(IV) Oxide{nl}  PtO2 (Pt, O, O){nl}{nl}Sperrylite{nl}  PtAs2 (Pt, As, As)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1991,8 +1991,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": " 塩化（えんか）キン(Ⅰ){nl}　AuCl （Au・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": " Gold(I) Chloride{nl}  AuCl (Au, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2001,8 +2001,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "硫化（りゅうか）スイギン（Ｉ）{nl}　Hg2S （Hg・Hg・S）{nl}{nl}酸化（さんか）スイギン（Ⅱ）{nl}　HgO （Hg・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Mercury(I) Sulfide{nl}  Hg2S (Hg, Hg, S){nl}{nl}Mercury(II) Oxide{nl}  HgO (Hg, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2011,8 +2011,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）タリウム(Ⅰ){nl}　Tl2O （Tl・Tl・O）{nl}{nl}水酸化タリウム(Ⅰ)  {nl}（すいさんかタリウム）{nl}　TlOH （Tl・OH）{nl}{nl}塩化（えんか）タリウム(Ⅰ){nl}　TlCl （Tl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Thallium(I) Oxide{nl}  Tl2O (Tl, Tl, O){nl}{nl}Thallium(I) Hydroxide{nl}  TlOH (Tl, O, H){nl}{nl}Thallium(I) Chloride{nl}  TlCl (Tl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2021,8 +2021,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ナマリ(Ⅳ){nl}　PbO2 （Pb・O・O）{nl}{nl}クロム酸鉛（さんなまり）(Ⅱ)  {nl}　PbCrO4 （Pb・Cr・O・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Lead(IV) Oxide{nl}  PbO2 (Pb, O, O){nl}{nl}Lead(II) Chromate{nl}  PbCrO4 (Pb, Cr, O, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2031,8 +2031,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "オキシ塩化ビスマス(Ⅲ) {nl}（オキシえんかビスマス）{nl}　BiOCl （Bi・O・Cl） ",
-   "en": "",
-   "status": "todo",
+   "en": "Bismuth(III) Oxychloride{nl}  BiOCl (Bi, O, Cl) ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2041,8 +2041,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ポロニウム(Ⅳ){nl}　PoO2 （Po・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Polonium(IV) Oxide{nl}  PoO2 (Po, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2051,8 +2051,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "アスタチン化スイソ{nl}　Hat （H・At）",
-   "en": "",
-   "status": "todo",
+   "en": "Hydrogen Astatide{nl}  HAt (H, At)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2061,8 +2061,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二フッ化ラドン{nl}　RnF2 （Rn+ F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Radon Difluoride{nl}  RnF2 (Rn, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2081,8 +2081,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）ラジウム{nl}　RaO （Ra・O）{nl}{nl}塩化（えんか）ラジウム{nl}　RaCl2 （Ra・Cl・Cl）",
-   "en": "",
-   "status": "todo",
+   "en": "Radium Oxide{nl}  RaO (Ra, O){nl}{nl}Radium Chloride{nl}  RaCl2 (Ra, Cl, Cl)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2091,8 +2091,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）アクチニウム{nl}　Ac2O3 （Ac・Ac・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Actinium Oxide{nl}  Ac2O3 (Ac, Ac, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2101,8 +2101,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）トリウム(Ⅳ){nl}　ThO2 （Th・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Thorium(IV) Oxide{nl}  ThO2 (Th, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2111,8 +2111,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化プロトアクチ二ウム(Ⅳ)  {nl}（さんかプロトアクチニウム）{nl}　PaO2 （Pa・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Protactinium(IV) Oxide{nl}  PaO2 (Pa, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2121,8 +2121,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "二酸化（にさんか）ウラン{nl}　UO2 （U・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Uranium Dioxide{nl}  UO2 (U, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2131,8 +2131,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化ネプツニウム(Ⅳ){nl}（さんかネプツニウム）{nl}　NpO2 （Np・O・O） {nl}{nl}フッ化ネプツニウム(Ⅲ)  {nl}　NpF3 （Np・F・F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Neptunium(IV) Oxide{nl}  NpO2 (Np, O, O){nl}{nl}Neptunium(III) Fluoride{nl}  NpF3 (Np, F, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2141,8 +2141,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化プルトニウム(Ⅳ){nl}（さんかプルトニウム）{nl}　PuO2 （Pu・O・O）{nl}{nl}二炭化（たんか）プルトニウム{nl}　PuC2 （Pu・C・C）",
-   "en": "",
-   "status": "todo",
+   "en": "Plutonium(IV) Oxide{nl}  PuO2 (Pu, O, O){nl}{nl}Plutonium Dicarbide{nl}  PuC2 (Pu, C, C)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2151,8 +2151,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "フッ化アメリシウム(Ⅲ)  {nl}　AmF3 （Am・F・F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Americium(III) Fluoride{nl}  AmF3 (Am, F, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2161,8 +2161,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化（さんか）キュリウム(Ⅳ)  {nl}　CmO2 （Cm・O・O）{nl}{nl}フッ化キュリウム(Ⅲ)  {nl}　CmF3 （Cm・F・F・F）",
-   "en": "",
-   "status": "todo",
+   "en": "Curium(IV) Oxide{nl}  CmO2 (Cm, O, O){nl}{nl}Curium(III) Fluoride{nl}  CmF3 (Cm, F, F, F)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2171,8 +2171,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化バークリウム(Ⅲ) {nl}（さんかバークリウム）{nl}　Bk2O3 （Bk・Bk・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Berkelium(III) Oxide{nl}  Bk2O3 (Bk, Bk, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2181,8 +2181,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化カリホルニウム(Ⅲ)  {nl}（さんかカリホルニウム）{nl}　Cf2O3 （Cf・Cf・O・O・O）",
-   "en": "",
-   "status": "todo",
+   "en": "Californium(III) Oxide{nl}  Cf2O3 (Cf, Cf, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2191,8 +2191,8 @@
    "group": 1,
    "box": "info_formula",
    "jp": "酸化アインスタイニウム(Ⅲ){nl}（さんかアインスタイニウム）{nl}　Es2O3 （Es・Es・O・O・O）{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Einsteinium(III) Oxide{nl}  Es2O3 (Es, Es, O, O, O)",
+   "status": "done",
    "notes": ""
   },
   {

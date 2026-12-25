@@ -53,7 +53,8 @@ def test_extract_covers_all_containers_and_roundtrips():
         for idx, (entry, raw_str) in enumerate(zip(entries, strings)):
             assert entry["id"] == f"{name}:{idx}"
             assert entry["idx"] == idx
-            assert entry["status"] in ("todo", "data")
+            assert entry["status"] in ("todo", "done", "data")
+            assert (entry["status"] == "done") == bool(entry["en"]), entry["id"]
             jp = entry["jp"]
             assert mess.decode(raw_str) == jp
             assert mess.encode(jp) == raw_str, f"roundtrip failed at {entry['id']}"
@@ -98,11 +99,11 @@ def test_spaces_and_punctuation_preserved():
                 if units[-1] in (0x0020, 0x3000):
                     assert e["jp"][-1] == chr(units[-1]), f"lost trailing space in {e['id']}"
                 assert e["jp"] != "", f"non-empty raw decoded to empty in {e['id']}"
-    # Spot-check punctuation-only lines stay todo, not marked data.
+    # Spot-check punctuation-only lines count as text, not data.
     talk = json.loads((SCRIPT / "MessTalk.json").read_text(encoding="utf-8"))["entries"]
-    assert talk[46]["jp"] == "…………" and talk[46]["status"] == "todo"
+    assert talk[46]["jp"] == "…………" and talk[46]["status"] != "data"
     scen = json.loads((SCRIPT / "MessScenario.json").read_text(encoding="utf-8"))["entries"]
-    assert scen[0]["jp"] == "？？？" and scen[0]["status"] == "todo"
+    assert scen[0]["jp"] == "？？？" and scen[0]["status"] != "data"
 
 
 def test_codec_edge_cases():

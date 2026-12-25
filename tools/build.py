@@ -54,8 +54,10 @@ def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
     if texts is not None:
         import code_patches
         import fonts
+        import gfx
         fonts.patch(rom)
         code_patches.patch(rom)
+        gfx.patch(rom)
     data = ndsrom.save(rom, orig)
     out = Path(out_path)
     out.parent.mkdir(parents=True, exist_ok=True)

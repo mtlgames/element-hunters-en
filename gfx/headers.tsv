@@ -1,0 +1,48 @@
+# Pilot group: top-screen headers. Columns: tools/gfx.py
+# The words sit on their own objects (x from 40, y 8-23) over the pill: fill "top" clears them and the pill shows.
+upscreen_indexOBJ	0	40,8,120,16	Solo Mission	lc12b	10	-	top	l
+upscreen_indexOBJ	1	40,8,136,16	Team Mission	lc12b	10	-	top	l
+upscreen_indexOBJ	2	40,8,136,16	Command Menu	lc12b	10	-	top	l
+upscreen_indexOBJ	3	40,8,136,16	My Profile	lc12b	10	-	top	l
+upscreen_indexOBJ	4	40,8,160,16	Element Viewer	lc12b	10	-	top	l
+upscreen_indexOBJ	5	40,8,88,16	Options	lc12b	10	-	top	l
+upscreen_indexOBJ	6	40,8,120,16	Key Config	lc12b	10	-	top	l
+upscreen_indexOBJ	7	40,8,120,16	Show Guide	lc12b	10	-	top	l
+upscreen_indexOBJ	8	40,8,168,16	Abort Mission	lc12b	10	-	top	l
+upscreen_indexOBJ	9	40,8,40,16	Lab	lc12b	10	-	top	l
+upscreen_indexOBJ	10	40,8,152,16	Create Arms	lc12b	10	-	top	l
+upscreen_indexOBJ	11	40,8,152,16	Arms Storage	lc12b	10	-	top	l
+upscreen_indexOBJ	12	40,8,136,16	Element Bank	lc12b	10	-	top	l
+upscreen_indexOBJ	13	40,8,152,16	Mission Report	lc12b	10	-	top	l
+upscreen_indexOBJ	14	40,8,96,16	My Mailbox	lc12b	10	-	top	l
+upscreen_indexOBJ	15	40,8,120,16	Friend Mailbox	lc12b	10	-	top	l
+upscreen_indexOBJ	18	40,8,136,16	Element Code	lc12b	10	-	top	l
+upscreen_indexOBJ	19	40,8,120,16	Name Entry	lc12b	10	-	top	l
+upscreen_indexOBJ	20	40,8,136,16	Character Maker	lc12b	10	-	top	l
+upscreen_indexOBJ	21	40,8,96,16	Save Data	lc12b	10	-	top	l
+upscreen_indexOBJ	16	13,4,48,10	Text ON	lc8	12	-	row	c
+upscreen_indexOBJ	17	13,4,48,10	Text OFF	lc8	12	-	row	c
+# The same headers for screens that share memory with a 3D view.
+upscreen_indexOBJ64k	0	40,8,120,16	Solo Mission	lc12b	10	-	top	l
+upscreen_indexOBJ64k	1	40,8,136,16	Team Mission	lc12b	10	-	top	l
+upscreen_indexOBJ64k	2	40,8,136,16	Command Menu	lc12b	10	-	top	l
+upscreen_indexOBJ64k	3	40,8,136,16	My Profile	lc12b	10	-	top	l
+upscreen_indexOBJ64k	4	40,8,160,16	Element Viewer	lc12b	10	-	top	l
+upscreen_indexOBJ64k	5	40,8,88,16	Options	lc12b	10	-	top	l
+upscreen_indexOBJ64k	6	40,8,120,16	Key Config	lc12b	10	-	top	l
+upscreen_indexOBJ64k	7	40,8,120,16	Show Guide	lc12b	10	-	top	l
+upscreen_indexOBJ64k	8	40,8,168,16	Abort Mission	lc12b	10	-	top	l
+upscreen_indexOBJ64k	9	40,8,40,16	Lab	lc12b	10	-	top	l
+upscreen_indexOBJ64k	10	40,8,96,16	My Mailbox	lc12b	10	-	top	l
+upscreen_indexOBJ64k	11	40,8,120,16	Friend Mailbox	lc12b	10	-	top	l
+upscreen_indexOBJ64k	12	40,8,120,16	Name Entry	lc12b	10	-	top	l
+upscreen_indexOBJ64k	13	40,8,136,16	Character Maker	lc12b	10	-	top	l
+upscreen_indexOBJ64k	14	40,8,96,16	Save Data	lc12b	10	-	top	l
+# Room tabs, flat dark ground. The Japanese is grey with a white outline; at this letter size only plain white reads well.
+upscreen_colony_indexOBJ	0	8,2,49,18	Lobby	lc12b	15	-	2	l
+upscreen_colony_indexOBJ	1	8,2,132,18	Mission Room	lc12b	15	-	2	l
+upscreen_colony_indexOBJ	2	8,2,84,18	My Room	lc12b	15	-	2	l
+upscreen_colony_indexOBJ	3	8,2,34,18	Lab	lc12b	15	-	2	l
+upscreen_colony_indexOBJ	4	8,2,116,18	Portal Room	lc12b	15	-	2	l
+upscreen_colony_indexOBJ	5	4,2,94,18		lc12b	15	-	2	l
+upscreen_colony_indexOBJ	5	4,2,99,16	Strategy Room	lc12b	15	-	keep	l

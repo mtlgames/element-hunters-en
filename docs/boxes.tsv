@@ -14,7 +14,7 @@ body	px	188	docs/re/boxes/box_wireless.png	lines=6 gap=-1 panel text, clipped at
 info_desc	px	190	docs/re/boxes/box_spec.png	lines=7 gap=-1 scrolling text boxes: element, arms and ability descriptions
 info_formula	px	190	docs/re/boxes/box_formula.png	lines=15 gap=-1 compound examples, same box, scrolls
 arms_name	px	116	docs/re/boxes/box_make.png	lines=1 gap=-1 room up to the count at the right edge
-count	px	28	docs/re/boxes/box_make.png	lines=1 gap=-1 right-aligned count beside the arms name
+count	px	40	docs/re/boxes/box_make.png	lines=1 gap=-1 right-aligned count beside the arms name; the Japanese is 12 px wider than this
 storage_label	px	124	docs/re/boxes/box_make.png	lines=1 gap=-1 drawn on the arms name line when no arms is chosen
 ability_name	px	170	docs/re/boxes/box_ability.png	lines=1 gap=-1 after the ability icon
 element_name	px	72	docs/re/boxes/box_bank.png	lines=1 font=LC8.NFTR between the atomic number and the grams

@@ -93,8 +93,8 @@
    "group": 0,
    "box": "event_prompt",
    "jp": "ポータルを起動して{nl}ミッションを開始しますか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Activate the portal and start{nl}the mission?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -103,8 +103,8 @@
    "group": 0,
    "box": "event_prompt",
    "jp": "ポータルを起動して{nl}ミッションを開始します",
-   "en": "",
-   "status": "todo",
+   "en": "The portal will activate and the{nl}mission will start.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -113,8 +113,8 @@
    "group": 0,
    "box": "event_prompt",
    "jp": "ミッションを開始しますか？{nl}（メンバーが集まると{nl}　リーダーが決定できます）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Start the mission? (The leader can{nl}decide once the members have{nl}gathered.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -123,8 +123,8 @@
    "group": 1,
    "box": "event_prompt",
    "jp": "ミッションを開始します{nl}（メンバーが集まると{nl}　リーダーが決定できます）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "The mission will start. (The leader{nl}can decide once the members have{nl}gathered.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -133,8 +133,8 @@
    "group": 2,
    "box": "event_prompt",
    "jp": "ミッションを受けないと{nl}ポータルルームには　はいれません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't enter the Portal Room{nl}without accepting a mission.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "group": 3,
    "box": "event_prompt",
    "jp": "ポータルを起動します{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "The portal will activate.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "group": 4,
    "box": "event_prompt",
    "jp": "コロニーにもどります{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You will return to the Colony.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -163,8 +163,8 @@
    "group": 5,
    "box": "event_prompt",
    "jp": "コロニーにもどりますか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Return to the Colony?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -173,8 +173,8 @@
    "group": 6,
    "box": "event_prompt",
    "jp": "コロニーにもどります{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You will return to the Colony.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -183,8 +183,8 @@
    "group": 7,
    "box": "event_prompt",
    "jp": "コロニーにもどります{nl}（リーダーが決定中です）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You will return to the Colony. (The{nl}leader is deciding.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,8 +193,8 @@
    "group": 8,
    "box": "event_prompt",
    "jp": "ポータルルームへもどります",
-   "en": "",
-   "status": "todo",
+   "en": "You will return to the Portal Room.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -203,8 +203,8 @@
    "group": 9,
    "box": "event_prompt",
    "jp": "ポータルポイントへもどりますか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Return to the Portal Point?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -213,8 +213,8 @@
    "group": 10,
    "box": "event_prompt",
    "jp": "ポータルポイントへもどりますか？{nl}（リーダーが決定中です）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Return to the Portal Point? (The{nl}leader is deciding.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "group": 11,
    "box": "event_prompt",
    "jp": "ポータルルームへ入りますか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Enter the Portal Room?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -233,8 +233,8 @@
    "group": 12,
    "box": "event_prompt",
    "jp": "チームミッションでは{nl}つうしんでつないでメンバーと{nl}いっしょにミッションが行なえます",
-   "en": "",
-   "status": "todo",
+   "en": "In a Team Mission, you connect{nl}with other members and play{nl}missions together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -243,8 +243,8 @@
    "group": 12,
    "box": "event_prompt",
    "jp": "あなたがリーダーとなり{nl}チームメイトといっしょに{nl}ミッションを受けることができます",
-   "en": "",
-   "status": "todo",
+   "en": "You can become the leader and{nl}accept a mission together with your{nl}teammates.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "group": 12,
    "box": "event_prompt",
    "jp": "つうしんエラーが発生したり{nl}スリープモードやでんげんを切ると{nl}つうしん中のデータは失われます",
-   "en": "",
-   "status": "todo",
+   "en": "If a connection error occurs, or you{nl}enter Sleep Mode or turn off the{nl}power, data in transfer is lost.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -263,8 +263,8 @@
    "group": 12,
    "box": "event_prompt",
    "jp": "ＤＳワイヤレスつうしんを開始します{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "DS Wireless will start. Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -273,8 +273,8 @@
    "group": 13,
    "box": "event_prompt",
    "jp": "あなたは今ミッションを{nl}受けていません",
-   "en": "",
-   "status": "todo",
+   "en": "You don't have a mission right now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "group": 13,
    "box": "event_prompt",
    "jp": "リーダーのところへ行き{nl}チームメイトとして{nl}ミッションにさんかします",
-   "en": "",
-   "status": "todo",
+   "en": "Connect to the leader and join the{nl}mission as a teammate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -293,8 +293,8 @@
    "group": 13,
    "box": "event_prompt",
    "jp": "つうしんエラーが発生したり{nl}スリープモードやでんげんを切ると{nl}つうしん中のデータは失われます",
-   "en": "",
-   "status": "todo",
+   "en": "If a connection error occurs, or you{nl}enter Sleep Mode or turn off the{nl}power, data in transfer is lost.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -303,8 +303,8 @@
    "group": 13,
    "box": "event_prompt",
    "jp": "ＤＳワイヤレスつうしんを開始します{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "DS Wireless will start. Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -313,8 +313,8 @@
    "group": 13,
    "box": "event_prompt",
    "jp": "ＤＳワイヤレスつうしんを{nl}開始する前にセーブを行います{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Your game will be saved before DS{nl}Wireless starts. Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -323,8 +323,8 @@
    "group": 14,
    "box": "event_prompt",
    "jp": "３回ダウンしたため{nl}ポータルポイントへもどります{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You went down 3 times, so you will{nl}return to the Portal Point.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -333,8 +333,8 @@
    "group": 15,
    "box": "event_prompt",
    "jp": "１Ｐが３回ダウンしたため{nl}コロニーにもどります{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "1P went down 3 times, so you will{nl}return to the Colony.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -343,8 +343,8 @@
    "group": 16,
    "box": "event_prompt",
    "jp": "２Ｐが３回ダウンしたため{nl}コロニーにもどります{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "2P went down 3 times, so you will{nl}return to the Colony.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -353,8 +353,8 @@
    "group": 17,
    "box": "event_prompt",
    "jp": "３Ｐが３回ダウンしたため{nl}コロニーにもどります{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "3P went down 3 times, so you will{nl}return to the Colony.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "group": 18,
    "box": "event_prompt",
    "jp": "１Ｐが３回ダウンしたため{nl}コロニーにもどります{nl}（リーダーが決定中です）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "1P went down 3 times, so you will{nl}return to the Colony. (The leader is{nl}deciding.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,8 +373,8 @@
    "group": 19,
    "box": "event_prompt",
    "jp": "２Ｐが３回ダウンしたため{nl}コロニーにもどります{nl}（リーダーが決定中です）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "2P went down 3 times, so you will{nl}return to the Colony. (The leader is{nl}deciding.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -383,8 +383,8 @@
    "group": 20,
    "box": "event_prompt",
    "jp": "３Ｐが３回ダウンしたため{nl}コロニーにもどります{nl}（リーダーが決定中です）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "3P went down 3 times, so you will{nl}return to the Colony. (The leader is{nl}deciding.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -393,8 +393,8 @@
    "group": 21,
    "box": "event_prompt",
    "jp": "ミッションルームへもどりますか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Return to the Mission Room?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -403,8 +403,8 @@
    "group": 22,
    "box": "event_prompt",
    "jp": "ＤＳワイヤレスつうしんを{nl}せつだんして{nl}ミッションルームへもどります",
-   "en": "",
-   "status": "todo",
+   "en": "DS Wireless will disconnect and you{nl}will return to the Mission Room.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -413,8 +413,8 @@
    "group": 22,
    "box": "event_prompt",
    "jp": "ミッションルームへもどりますか？{nl}（メンバーが集まると{nl}　リーダーが決定できます）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Return to the Mission Room? (The{nl}leader can decide once the members{nl}have gathered.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -423,8 +423,8 @@
    "group": 23,
    "box": "event_prompt",
    "jp": "ＤＳワイヤレスつうしんを{nl}せつだんして{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "DS Wireless will disconnect.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "group": 23,
    "box": "event_prompt",
    "jp": "ミッションルームへもどります{nl}（メンバーが集まると{nl}　リーダーが決定できます）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You will return to the Mission Room.{nl}(The leader can decide once the{nl}members have gathered.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -443,8 +443,8 @@
    "group": 24,
    "box": "event_prompt",
    "jp": "？",
-   "en": "",
-   "status": "todo",
+   "en": "?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -453,8 +453,8 @@
    "group": 25,
    "box": "event_prompt",
    "jp": "見たいじょうほうをえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the information you{nl}want to see.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -463,8 +463,8 @@
    "group": 26,
    "box": "event_prompt",
    "jp": "エレメントバンクにある元素を{nl}ひょうじします{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Shows the elements in your{nl}Element Bank.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "group": 27,
    "box": "event_prompt",
    "jp": "元素のじょうほうをひょうじします{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Shows information about elements.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -483,8 +483,8 @@
    "group": 28,
    "box": "event_prompt",
    "jp": "アームズのじょうほうをひょうじします{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Shows information about Arms.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -493,8 +493,8 @@
    "group": 29,
    "box": "event_prompt",
    "jp": "オプションでなにを行うかえらんで{nl}ください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose what to do in Options.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -503,8 +503,8 @@
    "group": 30,
    "box": "event_prompt",
    "jp": "アクションボタンをセレクトして{nl}ボタンのわりふりをしてください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Select an action and assign a{nl}button to it.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -513,8 +513,8 @@
    "group": 31,
    "box": "event_prompt",
    "jp": "ガイドをオン/オフするパネルを{nl}えらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose a panel to toggle its guide{nl}on or off.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -523,8 +523,8 @@
    "group": 32,
    "box": "event_prompt",
    "jp": "活動しているミッションを{nl}ちゅうだんします{nl}よろしいですか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "This will abort the mission in{nl}progress. Is that OK?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -543,8 +543,8 @@
    "group": 34,
    "box": "event_label",
    "jp": "フリー",
-   "en": "",
-   "status": "todo",
+   "en": "Free",
+   "status": "done",
    "notes": ""
   },
   {
@@ -553,8 +553,8 @@
    "group": 34,
    "box": "event_label",
    "jp": "シナリオ",
-   "en": "",
-   "status": "todo",
+   "en": "Story",
+   "status": "done",
    "notes": ""
   },
   {
@@ -563,8 +563,8 @@
    "group": 35,
    "box": "event_label",
    "jp": "ミッションもくてきダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy Goal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -573,8 +573,8 @@
    "group": 36,
    "box": "event_label",
    "jp": "BQEX「",
-   "en": "",
-   "status": "todo",
+   "en": "BQEX \"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "group": 36,
    "box": "event_label",
    "jp": "」",
-   "en": "",
-   "status": "todo",
+   "en": "\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -593,8 +593,8 @@
    "group": 36,
    "box": "event_label",
    "jp": "メイン元素「",
-   "en": "",
-   "status": "todo",
+   "en": "Main Element \"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -603,8 +603,8 @@
    "group": 36,
    "box": "event_label",
    "jp": "」",
-   "en": "",
-   "status": "todo",
+   "en": "\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -623,8 +623,8 @@
    "group": 37,
    "box": "event_label",
    "jp": "「",
-   "en": "",
-   "status": "todo",
+   "en": "\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -633,8 +633,8 @@
    "group": 37,
    "box": "event_label",
    "jp": "」×",
-   "en": "",
-   "status": "todo",
+   "en": "\"×",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "group": 38,
    "box": "event_label",
    "jp": "×　g",
-   "en": "",
-   "status": "todo",
+   "en": "×　g",
+   "status": "done",
    "notes": ""
   },
   {
@@ -653,8 +653,8 @@
    "group": 39,
    "box": "event_label",
    "jp": "「",
-   "en": "",
-   "status": "todo",
+   "en": "\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "group": 39,
    "box": "event_label",
    "jp": "」元素",
-   "en": "",
-   "status": "todo",
+   "en": "\" Element",
+   "status": "done",
    "notes": ""
   },
   {
@@ -673,8 +673,8 @@
    "group": 39,
    "box": "event_label",
    "jp": "×　g",
-   "en": "",
-   "status": "todo",
+   "en": "×　g",
+   "status": "done",
    "notes": ""
   },
   {
@@ -713,8 +713,8 @@
    "group": 41,
    "box": "event_prompt",
    "jp": "ポータルルームのポストは{nl}ＤＳワイヤレスつうしん中でないと{nl}使うことができません",
-   "en": "",
-   "status": "todo",
+   "en": "The Mailbox in the Portal Room can{nl}only be used over DS Wireless.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -723,8 +723,8 @@
    "group": 42,
    "box": "event_prompt",
    "jp": "マイポストに{nl}元素やアームズをセットします{nl}ストック先をえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Set elements or Arms in My Mailbox.{nl}Choose where to stock them.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -733,8 +733,8 @@
    "group": 43,
    "box": "event_prompt",
    "jp": "フレンドポストで受け取りたい{nl}元素やアームズをえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the elements or Arms{nl}you want to receive from the{nl}Friend Mailbox.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -743,8 +743,8 @@
    "group": 44,
    "box": "event_prompt",
    "jp": "これをセットしますか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Set this?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -753,8 +753,8 @@
    "group": 45,
    "box": "event_prompt",
    "jp": "これを受け取りますか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Receive this?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,8 +763,8 @@
    "group": 46,
    "box": "event_prompt",
    "jp": "元素とアームズどちらを{nl}セットするかえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose whether to set{nl}elements or Arms.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -773,8 +773,8 @@
    "group": 47,
    "box": "event_prompt",
    "jp": "セットする元素をえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the element to set.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -783,8 +783,8 @@
    "group": 48,
    "box": "event_prompt",
    "jp": "セットする元素をえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the element to set.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -793,8 +793,8 @@
    "group": 49,
    "box": "event_prompt",
    "jp": "セットするアームズが入っている{nl}ストレージをえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the storage that holds the{nl}Arms you want to set.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "group": 50,
    "box": "event_prompt",
    "jp": "セットするアームズをえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to set.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -813,8 +813,8 @@
    "group": 51,
    "box": "event_prompt",
    "jp": "ほかのプレイヤーがアクセス中です{nl}しばらくおまちください",
-   "en": "",
-   "status": "todo",
+   "en": "Another player is accessing this.{nl}Please wait a moment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -823,8 +823,8 @@
    "group": 52,
    "box": "event_prompt",
    "jp": "あいているストックからは{nl}はずせません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You can't remove anything from an{nl}empty stock slot.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -833,8 +833,8 @@
    "group": 53,
    "box": "event_prompt",
    "jp": "空のストレージはえらべません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You can't choose empty storage.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -843,8 +843,8 @@
    "group": 54,
    "box": "event_prompt",
    "jp": "そこにアームズが入っていません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "There are no Arms there.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "group": 55,
    "box": "event_prompt",
    "jp": "そうび中のアームズはえらべません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You can't choose Arms you{nl}have equipped.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -863,8 +863,8 @@
    "group": 56,
    "box": "event_prompt",
    "jp": "すでにストックされているアームズは{nl}えらべません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You can't choose Arms that are{nl}already stocked.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -873,8 +873,8 @@
    "group": 57,
    "box": "event_prompt",
    "jp": "ストックできる元素のりょうが{nl}たりません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You don't have enough of the element{nl}to stock it.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -883,8 +883,8 @@
    "group": 58,
    "box": "event_prompt",
    "jp": "そのストックには{nl}なにもはいっていません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "There is nothing in that stock slot.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,8 +893,8 @@
    "group": 59,
    "box": "event_prompt",
    "jp": "この元素を取りだすには{nl}ハンターランクがたりません{nl}（今のランクは{rank}です）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Your Hunter Rank is too low to take{nl}out this element. (Your current{nl}rank is {rank}.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -903,8 +903,8 @@
    "group": 59,
    "box": "event_prompt",
    "jp": "このアームズを取りだすには{nl}ハンターランクがたりません{nl}（今のランクは{rank}です）{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Your Hunter Rank is too low to{nl}take out these Arms. (Your{nl}current rank is {rank}.){prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "group": 60,
    "box": "event_prompt",
    "jp": "アームズストレージに空きがないため{nl}このアームズをうけとれません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You can't receive these Arms{nl}because there is no space in your{nl}Arms Storage.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -923,8 +923,8 @@
    "group": 61,
    "box": "event_prompt",
    "jp": "この元素はこれいじょう{nl}うけとることができません{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "You can't receive any more of{nl}this element.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -933,8 +933,8 @@
    "group": 62,
    "box": "event_prompt",
    "jp": "このデータをセーブします{nl}よろしいですか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "This data will be saved. Is that OK?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -943,8 +943,8 @@
    "group": 63,
    "box": "event_prompt",
    "jp": "なにを行うかえらんでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Choose what to do.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -953,8 +953,8 @@
    "group": 64,
    "box": "event_prompt",
    "jp": "あなたのハンターデータをロードして{nl}活動をさいかいします{nl}よろしいですか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Your hunter data will be loaded so you can{nl}resume your progress. Is that OK?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -963,8 +963,8 @@
    "group": 65,
    "box": "event_prompt",
    "jp": "データをロードしています{nl}でんげんを切ったり　カードをぬいたり{nl}しないでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Loading data. Do not turn off the power or{nl}remove the Game Card.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,8 +973,8 @@
    "group": 66,
    "box": "event_prompt",
    "jp": "データをロードしました{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "The data has been loaded.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -983,8 +983,8 @@
    "group": 67,
    "box": "event_prompt",
    "jp": "これまでの活動ないようや{nl}かいきんしたエレメントコードの{nl}じょうほうをさくじょします{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Your progress so far and your unlocked{nl}Element Code data will be deleted.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -993,8 +993,8 @@
    "group": 68,
    "box": "event_prompt",
    "jp": "消したデータは元にもどりませんが{nl}よろしいですか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Deleted data can't be restored. Is that OK?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1003,8 +1003,8 @@
    "group": 69,
    "box": "event_prompt",
    "jp": "データをさくじょしています{nl}でんげんを切ったり　カードをぬいたり{nl}しないでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Deleting data. Do not turn off the power or{nl}remove the Game Card.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1013,8 +1013,8 @@
    "group": 70,
    "box": "event_prompt",
    "jp": "データをさくじょしました{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "The data has been deleted.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "group": 71,
    "box": "event_prompt",
    "jp": "あなたのハンターデータを新しく{nl}さくせいします{nl}よろしいですか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "New hunter data will be created. Is that OK?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1033,8 +1033,8 @@
    "group": 72,
    "box": "event_prompt",
    "jp": "あなたのこれまでの活動をセーブします{nl}よろしいですか？{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Your progress so far will be saved.{nl}Is that OK?{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1043,8 +1043,8 @@
    "group": 73,
    "box": "event_prompt",
    "jp": "データをセーブしています{nl}でんげんを切ったり　カードをぬいたり{nl}しないでください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "Saving data. Do not turn off the power or{nl}remove the Game Card.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1053,8 +1053,8 @@
    "group": 74,
    "box": "event_prompt",
    "jp": "データをセーブしました{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "The data has been saved.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1063,8 +1063,8 @@
    "group": 75,
    "box": "event_prompt",
    "jp": "：",
-   "en": "",
-   "status": "todo",
+   "en": ":",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1073,8 +1073,8 @@
    "group": 76,
    "box": "event_prompt",
    "jp": "％",
-   "en": "",
-   "status": "todo",
+   "en": "%",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1083,8 +1083,8 @@
    "group": 77,
    "box": "event_prompt",
    "jp": "データをロードできませんでした{nl}でんげんを切って{nl}カードをさしこみなおしてください",
-   "en": "",
-   "status": "todo",
+   "en": "The data could not be loaded. Turn off the{nl}power and reinsert the Game Card.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1093,8 +1093,8 @@
    "group": 78,
    "box": "event_prompt",
    "jp": "セーブデータがこわれています{nl}はじめからゲームをかいしするには{nl}ＡボタンかＳＴＡＲＴボタンを{nl}おしてください",
-   "en": "",
-   "status": "todo",
+   "en": "The save data is corrupted. To start the{nl}game from the beginning, press the A{nl}Button or START.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1103,8 +1103,8 @@
    "group": 79,
    "box": "event_prompt",
    "jp": "データをセーブできませんでした{nl}でんげんを切って{nl}カードをさしこみなおしてください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "The data could not be saved. Turn off the{nl}power and reinsert the Game Card.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1113,8 +1113,8 @@
    "group": 80,
    "box": "event_prompt",
    "jp": "データをさくじょできませんでした{nl}でんげんを切って{nl}カードをさしこみなおしてください{prompt}",
-   "en": "",
-   "status": "todo",
+   "en": "The data could not be deleted. Turn off the{nl}power and reinsert the Game Card.{prompt}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1123,8 +1123,8 @@
    "group": 81,
    "box": "event_prompt",
    "jp": "データをしょきかできませんでした{nl}でんげんを切って{nl}カードをさしこみなおしてください",
-   "en": "",
-   "status": "todo",
+   "en": "The data could not be initialized. Turn off the{nl}power and reinsert the Game Card.",
+   "status": "done",
    "notes": ""
   }
  ]

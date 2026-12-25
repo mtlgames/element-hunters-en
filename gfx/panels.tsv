@@ -1,0 +1,54 @@
+# Bottom-screen panels: labels on tabs, drawn by screen maps. Columns: tools/gfx.py
+# A tab is a left edge, one 8 px tile per kana from x, and a slanted end; "copy" rows move the end right for longer English.
+command_menu_downBG	command_menu_downBG01	97,26,32,8	Name	lc8	14	-	row	l
+command_menu_downBG	command_menu_downBG01	98,60,57,8	Hunter Rank	lc8	13	-	row	r
+savelord_upBG	savelord_upBG02	112,30,32,8	Name	lc8	14	-	row	l
+savelord_upBG	savelord_upBG02	138,77,57,8	Hunter Rank	lc8	13	-	row	r
+command_menu_downBG	profile_info	32,8,51,8	Play Time	lc8	11	-	15	l
+command_menu_downBG	profile_info	32,40,35,8	Results	lc8	11	-	15	l
+command_menu_downBG	keyconfig	32,8,59,8	Key Config	lc8	11	-	15	l
+command_menu_downBG	guidemessage	104,0,8,16	96,0,8,16	copy	0	-	keep	l
+command_menu_downBG	guidemessage	96,0,8,16	32,0,8,16	copy	0	-	keep	l
+command_menu_downBG	guidemessage	32,8,75,8	Guide Messages	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	32,8,35,8	Arms	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	32,56,27,8	Rank	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	88,56,67,8	Resolve Points	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	32,88,43,8	Status	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	120,88,43,8	Ability	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	120,152,43,8	Combine	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	32,192,51,8	Recipe List	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_arms	32,272,67,8	Arms Used	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element	144,8,8,16	120,8,8,16	copy	0	-	keep	l
+labo_down_bg	labo_down_bg02_element	120,8,24,16	104,8,8,16	copy	0	-	keep	l
+labo_down_bg	labo_down_bg02_element	104,16,43,8	Element	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element	168,40,8,16	136,40,8,16	copy	0	-	keep	l
+labo_down_bg	labo_down_bg02_element	136,40,32,16	104,40,8,16	copy	0	-	keep	l
+labo_down_bg	labo_down_bg02_element	104,48,67,8	Element Level	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element	32,80,27,8	Rank	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element	88,80,67,8	Resolve Points	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element	32,112,35,8	Specs	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element	32,192,83,8	Default Ability	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element2	88,0,8,16	80,0,8,16	copy	0	-	keep	l
+labo_down_bg	labo_down_bg02_element2	80,0,8,16	32,0,8,16	copy	0	-	keep	l
+labo_down_bg	labo_down_bg02_element2	32,8,59,8	Element Info	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_element2	32,136,51,8	Compounds	lc8	11	-	15	l
+labo_down_bg	labo_down_bg02_storage	32,8,59,8	Arms List	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_infoBG02_01	32,48,43,8	Target	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_infoBG02_01	32,128,67,8	Portal Point	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_infoBG02_01	32,160,35,8	Limit	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_infoBG02_01	32,192,67,8	Extra QEX	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_infoBG02_01	32,272,35,8	Comment	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_infoBG02_01	32,384,35,8	Record	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_infoBG02_02	128,0,8,16	88,0,8,16	copy	0	-	keep	l
+mission_counter_infoBG	mission_counter_infoBG02_02	88,0,40,16	32,0,8,16	copy	0	-	keep	l
+mission_counter_infoBG	mission_counter_infoBG02_02	32,8,99,8	Available Elements	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_traininginfoBG	32,48,43,8	Target	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_traininginfoBG	32,128,67,8	Portal Point	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_traininginfoBG	32,160,35,8	Limit	lc8	11	-	15	l
+mission_counter_infoBG	mission_counter_traininginfoBG	32,192,35,8	Record	lc8	11	-	15	l
+mission_counter_infoBG	mission_reportBG01	32,32,51,8	Clear Time	lc8	11	-	15	l
+mission_counter_infoBG	mission_reportBG01	32,64,75,8	Boss QEX Breaks	lc8	11	-	15	l
+mission_counter_infoBG	mission_reportBG01	32,112,75,8	Hunter Actions	lc8	11	-	15	l
+mission_counter_infoBG	mission_reportBG02	104,0,8,16	80,0,8,16	copy	0	-	keep	l
+mission_counter_infoBG	mission_reportBG02	80,0,24,16	32,0,8,16	copy	0	-	keep	l
+mission_counter_infoBG	mission_reportBG02	32,8,75,8	Elements Found	lc8	11	-	15	l

@@ -30,8 +30,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レイピア",
-   "en": "",
-   "status": "todo",
+   "en": "Rapier",
+   "status": "done",
    "notes": ""
   },
   {
@@ -40,8 +40,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レイピア改",
-   "en": "",
-   "status": "todo",
+   "en": "Rapier II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -50,8 +50,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "エストック",
-   "en": "",
-   "status": "todo",
+   "en": "Estoc",
+   "status": "done",
    "notes": ""
   },
   {
@@ -60,8 +60,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハイドロレイピア",
-   "en": "",
-   "status": "todo",
+   "en": "Hydro Rapier",
+   "status": "done",
    "notes": ""
   },
   {
@@ -70,8 +70,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ゲルトガン",
-   "en": "",
-   "status": "todo",
+   "en": "Geld Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,8 +80,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バイソンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Bison Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -90,8 +90,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヘリガン",
-   "en": "",
-   "status": "todo",
+   "en": "Heli Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -100,8 +100,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アストロガン",
-   "en": "",
-   "status": "todo",
+   "en": "Astro Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クレイモア",
-   "en": "",
-   "status": "todo",
+   "en": "Claymore",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,8 +120,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クレイモア改",
-   "en": "",
-   "status": "todo",
+   "en": "Claymore II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -130,8 +130,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "リチウムエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Lithium Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハイランダー",
-   "en": "",
-   "status": "todo",
+   "en": "Highlander",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アギ",
-   "en": "",
-   "status": "todo",
+   "en": "Agi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -160,8 +160,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アギラ",
-   "en": "",
-   "status": "todo",
+   "en": "Agila",
+   "status": "done",
    "notes": ""
   },
   {
@@ -170,8 +170,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アグ",
-   "en": "",
-   "status": "todo",
+   "en": "Ag",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,8 +180,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アンカ",
-   "en": "",
-   "status": "todo",
+   "en": "Anka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -190,8 +190,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シーベル",
-   "en": "",
-   "status": "todo",
+   "en": "Sievert",
+   "status": "done",
    "notes": ""
   },
   {
@@ -200,8 +200,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シーベル改",
-   "en": "",
-   "status": "todo",
+   "en": "Sievert II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ツルギ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsurugi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ボロンシーベル",
-   "en": "",
-   "status": "todo",
+   "en": "Boron Sievert",
+   "status": "done",
    "notes": ""
   },
   {
@@ -230,8 +230,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロア",
-   "en": "",
-   "status": "todo",
+   "en": "Roa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -240,8 +240,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロアラ",
-   "en": "",
-   "status": "todo",
+   "en": "Roara",
+   "status": "done",
    "notes": ""
   },
   {
@@ -250,8 +250,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Roy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -260,8 +260,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロアガ",
-   "en": "",
-   "status": "todo",
+   "en": "Roaga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -270,8 +270,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウバ",
-   "en": "",
-   "status": "todo",
+   "en": "Crowbar",
+   "status": "done",
    "notes": ""
   },
   {
@@ -280,8 +280,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウバランス",
-   "en": "",
-   "status": "todo",
+   "en": "Crow Balance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -290,8 +290,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ニトロランス",
-   "en": "",
-   "status": "todo",
+   "en": "Nitro Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -300,8 +300,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サザン・クロス",
-   "en": "",
-   "status": "todo",
+   "en": "Southern Cross",
+   "status": "done",
    "notes": ""
   },
   {
@@ -310,8 +310,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ティス",
-   "en": "",
-   "status": "todo",
+   "en": "Tis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -320,8 +320,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ティロス",
-   "en": "",
-   "status": "todo",
+   "en": "Tyros",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "オキシィ",
-   "en": "",
-   "status": "todo",
+   "en": "Oxy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ティシェス",
-   "en": "",
-   "status": "todo",
+   "en": "Tisches",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パルスカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Pulse Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,8 +360,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パルスカノンＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Pulse Cannon R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -370,8 +370,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フロウカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Flow Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -380,8 +380,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ＰＬＳバズーカ",
-   "en": "",
-   "status": "todo",
+   "en": "PLS Bazooka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -390,8 +390,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ネオンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Neon Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -400,8 +400,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ネオスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Neos Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -410,8 +410,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フォトンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Photon Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ニュートリノガン",
-   "en": "",
-   "status": "todo",
+   "en": "Neutrino Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -430,8 +430,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ライトエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Light Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ライトエッジ改",
-   "en": "",
-   "status": "todo",
+   "en": "Light Edge II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -450,8 +450,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソーディアム",
-   "en": "",
-   "status": "todo",
+   "en": "Swordium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -460,8 +460,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヘイムダル",
-   "en": "",
-   "status": "todo",
+   "en": "Heimdall",
+   "status": "done",
    "notes": ""
   },
   {
@@ -470,8 +470,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マア",
-   "en": "",
-   "status": "todo",
+   "en": "Maa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -480,8 +480,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マアク",
-   "en": "",
-   "status": "todo",
+   "en": "Maaku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -490,8 +490,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マアウ",
-   "en": "",
-   "status": "todo",
+   "en": "Maau",
+   "status": "done",
    "notes": ""
   },
   {
@@ -500,8 +500,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マアズ",
-   "en": "",
-   "status": "todo",
+   "en": "Maaz",
+   "status": "done",
    "notes": ""
   },
   {
@@ -510,8 +510,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アルマイト",
-   "en": "",
-   "status": "todo",
+   "en": "Alumite",
+   "status": "done",
    "notes": ""
   },
   {
@@ -520,8 +520,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アルマイト改",
-   "en": "",
-   "status": "todo",
+   "en": "Alumite II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロキソード",
-   "en": "",
-   "status": "todo",
+   "en": "Roxord",
+   "status": "done",
    "notes": ""
   },
   {
@@ -540,8 +540,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ファウルバティ",
-   "en": "",
-   "status": "todo",
+   "en": "Foul Bati",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gau",
+   "status": "done",
    "notes": ""
   },
   {
@@ -560,8 +560,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガウル",
-   "en": "",
-   "status": "todo",
+   "en": "Gauru",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,8 +570,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガオ",
-   "en": "",
-   "status": "todo",
+   "en": "Gao",
+   "status": "done",
    "notes": ""
   },
   {
@@ -580,8 +580,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガウガ",
-   "en": "",
-   "status": "todo",
+   "en": "Gauga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -590,8 +590,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ペスカトウレ",
-   "en": "",
-   "status": "todo",
+   "en": "Pescatore",
+   "status": "done",
    "notes": ""
   },
   {
@@ -600,8 +600,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ピスカトウル",
-   "en": "",
-   "status": "todo",
+   "en": "Piscatore",
+   "status": "done",
    "notes": ""
   },
   {
@@ -610,8 +610,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フォスランス",
-   "en": "",
-   "status": "todo",
+   "en": "Phos Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -620,8 +620,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハープーン",
-   "en": "",
-   "status": "todo",
+   "en": "Harpoon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウォミィ",
-   "en": "",
-   "status": "todo",
+   "en": "Wommy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -640,8 +640,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウォディン",
-   "en": "",
-   "status": "todo",
+   "en": "Wodin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -650,8 +650,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サルファ",
-   "en": "",
-   "status": "todo",
+   "en": "Sulfa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウォーハンマー",
-   "en": "",
-   "status": "todo",
+   "en": "Warhammer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -670,8 +670,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スクードカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Scudo Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -680,8 +680,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スクードカノンＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Scudo Cannon R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -690,8 +690,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソルティ",
-   "en": "",
-   "status": "todo",
+   "en": "Salty",
+   "status": "done",
    "notes": ""
   },
   {
@@ -700,8 +700,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソルティッシュ",
-   "en": "",
-   "status": "todo",
+   "en": "Saltish",
+   "status": "done",
    "notes": ""
   },
   {
@@ -710,8 +710,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "エンテガン",
-   "en": "",
-   "status": "todo",
+   "en": "Ente Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "メーヴェガン",
-   "en": "",
-   "status": "todo",
+   "en": "Moewe Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -730,8 +730,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Ar Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -740,8 +740,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アイビスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Ibis Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,8 +750,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グラディウス",
-   "en": "",
-   "status": "todo",
+   "en": "Gladius",
+   "status": "done",
    "notes": ""
   },
   {
@@ -760,8 +760,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グラディウス改",
-   "en": "",
-   "status": "todo",
+   "en": "Gladius II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カリスソード",
-   "en": "",
-   "status": "todo",
+   "en": "Kalis Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -780,8 +780,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グラディエーター",
-   "en": "",
-   "status": "todo",
+   "en": "Gladiator",
+   "status": "done",
    "notes": ""
   },
   {
@@ -790,8 +790,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マカ",
-   "en": "",
-   "status": "todo",
+   "en": "Maka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -800,8 +800,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マカラ",
-   "en": "",
-   "status": "todo",
+   "en": "Makara",
+   "status": "done",
    "notes": ""
   },
   {
@@ -810,8 +810,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マカル",
-   "en": "",
-   "status": "todo",
+   "en": "Makal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -820,8 +820,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マカンガ",
-   "en": "",
-   "status": "todo",
+   "en": "Makanga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -830,8 +830,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ユニコルネ",
-   "en": "",
-   "status": "todo",
+   "en": "Unicorne",
+   "status": "done",
    "notes": ""
   },
   {
@@ -840,8 +840,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ユニファング",
-   "en": "",
-   "status": "todo",
+   "en": "Unifang",
+   "status": "done",
    "notes": ""
   },
   {
@@ -850,8 +850,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スカンジランス",
-   "en": "",
-   "status": "todo",
+   "en": "Scandi Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -860,8 +860,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グリューブルム",
-   "en": "",
-   "status": "todo",
+   "en": "Gruen Blume",
+   "status": "done",
    "notes": ""
   },
   {
@@ -870,8 +870,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ティッシバ",
-   "en": "",
-   "status": "todo",
+   "en": "Tisshiba",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ティッシャ",
-   "en": "",
-   "status": "todo",
+   "en": "Tissha",
+   "status": "done",
    "notes": ""
   },
   {
@@ -890,8 +890,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ティタン",
-   "en": "",
-   "status": "todo",
+   "en": "Titan",
+   "status": "done",
    "notes": ""
   },
   {
@@ -900,8 +900,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バルディッシュ",
-   "en": "",
-   "status": "todo",
+   "en": "Bardiche",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シルトバズーカ",
-   "en": "",
-   "status": "todo",
+   "en": "Silt Bazooka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -920,8 +920,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シルトバズーカＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Silt Bazooka R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -930,8 +930,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バナジス",
-   "en": "",
-   "status": "todo",
+   "en": "Vanadis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -940,8 +940,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バナピエーダ",
-   "en": "",
-   "status": "todo",
+   "en": "Vanapieda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -950,8 +950,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "リカーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Lycar Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,8 +960,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "リカオンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Lycaon Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -970,8 +970,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロムガン",
-   "en": "",
-   "status": "todo",
+   "en": "Chrome Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -980,8 +980,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "チェイサーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Chaser Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ククリ",
-   "en": "",
-   "status": "todo",
+   "en": "Kukri",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1000,8 +1000,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ククリ改",
-   "en": "",
-   "status": "todo",
+   "en": "Kukri II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1010,8 +1010,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カーリーエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Kali Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1020,8 +1020,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パールバティ",
-   "en": "",
-   "status": "todo",
+   "en": "Parvati",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1030,8 +1030,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アム",
-   "en": "",
-   "status": "todo",
+   "en": "Am",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1040,8 +1040,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アミ",
-   "en": "",
-   "status": "todo",
+   "en": "Ami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1050,8 +1050,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アムン",
-   "en": "",
-   "status": "todo",
+   "en": "Amun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1060,8 +1060,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アムド",
-   "en": "",
-   "status": "todo",
+   "en": "Amudo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1070,8 +1070,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フシイル",
-   "en": "",
-   "status": "todo",
+   "en": "Fusil",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1080,8 +1080,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジラフパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Giraffe Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1090,8 +1090,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "コバルトパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Cobalt Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "トロウルパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Troll Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1110,8 +1110,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シィッキィ",
-   "en": "",
-   "status": "todo",
+   "en": "Sickey",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1120,8 +1120,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シィッケル",
-   "en": "",
-   "status": "todo",
+   "en": "Sickle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1130,8 +1130,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ニィルキィ",
-   "en": "",
-   "status": "todo",
+   "en": "Nilky",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1140,8 +1140,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ギャロウズ",
-   "en": "",
-   "status": "todo",
+   "en": "Gallows",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1150,8 +1150,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハイパーカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Hyper Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1160,8 +1160,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハイパーカノンＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Hyper Cannon R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1170,8 +1170,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "キプロスカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Cypros Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1180,8 +1180,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブロンズバズーカ",
-   "en": "",
-   "status": "todo",
+   "en": "Bronze Bazooka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1190,8 +1190,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ショットガン",
-   "en": "",
-   "status": "todo",
+   "en": "Shotgun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1200,8 +1200,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ネオショットガン",
-   "en": "",
-   "status": "todo",
+   "en": "Neo Shotgun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1210,8 +1210,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジンクガン",
-   "en": "",
-   "status": "todo",
+   "en": "Zinc Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1220,8 +1220,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "キュプロスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Cupros Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1230,8 +1230,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パイルス",
-   "en": "",
-   "status": "todo",
+   "en": "Pyrus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1240,8 +1240,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パイルス改",
-   "en": "",
-   "status": "todo",
+   "en": "Pyrus II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1250,8 +1250,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガリアン",
-   "en": "",
-   "status": "todo",
+   "en": "Gallian",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1260,8 +1260,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パイレーツソード",
-   "en": "",
-   "status": "todo",
+   "en": "Pirate Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1270,8 +1270,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハリ",
-   "en": "",
-   "status": "todo",
+   "en": "Hari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1280,8 +1280,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハリル",
-   "en": "",
-   "status": "todo",
+   "en": "Halil",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1290,8 +1290,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハレイ",
-   "en": "",
-   "status": "todo",
+   "en": "Harei",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1300,8 +1300,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハリス",
-   "en": "",
-   "status": "todo",
+   "en": "Harris",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1310,8 +1310,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "トライデント",
-   "en": "",
-   "status": "todo",
+   "en": "Trident",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ゴウトパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Goat Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1330,8 +1330,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アーセパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Arsen Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1340,8 +1340,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カプリコンパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Capricorn Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,8 +1350,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ニィムン",
-   "en": "",
-   "status": "todo",
+   "en": "Nimun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1360,8 +1360,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ニィムル",
-   "en": "",
-   "status": "todo",
+   "en": "Nimuru",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1370,8 +1370,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "セレェン",
-   "en": "",
-   "status": "todo",
+   "en": "Selen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1380,8 +1380,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ルミナリィサイス",
-   "en": "",
-   "status": "todo",
+   "en": "Luminary Scythe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1390,8 +1390,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブロモス",
-   "en": "",
-   "status": "todo",
+   "en": "Bromos",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1400,8 +1400,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブロモスＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Bromos R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1410,8 +1410,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シーラカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Coela Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1420,8 +1420,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サラマンドラ",
-   "en": "",
-   "status": "todo",
+   "en": "Salamandra",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レーザーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Laser Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1440,8 +1440,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ネオレーザーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Neo Laser Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1450,8 +1450,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クリプトンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Krypton Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1460,8 +1460,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ベノムガン",
-   "en": "",
-   "status": "todo",
+   "en": "Venom Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1470,8 +1470,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スティレット",
-   "en": "",
-   "status": "todo",
+   "en": "Stiletto",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,8 +1480,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スティレット改",
-   "en": "",
-   "status": "todo",
+   "en": "Stiletto II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1490,8 +1490,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マインゴーシュ",
-   "en": "",
-   "status": "todo",
+   "en": "Main Gauche",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1500,8 +1500,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソードブレイカー",
-   "en": "",
-   "status": "todo",
+   "en": "Swordbreaker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1510,8 +1510,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スタ",
-   "en": "",
-   "status": "todo",
+   "en": "Sta",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1520,8 +1520,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スチ",
-   "en": "",
-   "status": "todo",
+   "en": "Sti",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1530,8 +1530,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スタロウ",
-   "en": "",
-   "status": "todo",
+   "en": "Starow",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ストロン",
-   "en": "",
-   "status": "todo",
+   "en": "Stron",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1550,8 +1550,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ツインランス",
-   "en": "",
-   "status": "todo",
+   "en": "Twin Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1560,8 +1560,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "デュオパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Duo Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1570,8 +1570,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "イットリムパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Yttrium Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1580,8 +1580,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スプリガンホーン",
-   "en": "",
-   "status": "todo",
+   "en": "Spriggan Horn",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1590,8 +1590,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サァイス",
-   "en": "",
-   "status": "todo",
+   "en": "Scyce",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1600,8 +1600,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スライサァ",
-   "en": "",
-   "status": "todo",
+   "en": "Slicer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1610,8 +1610,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジィルケス",
-   "en": "",
-   "status": "todo",
+   "en": "Zirkes",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1620,8 +1620,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "デュラハン",
-   "en": "",
-   "status": "todo",
+   "en": "Dullahan",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1630,8 +1630,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハイバズーカ",
-   "en": "",
-   "status": "todo",
+   "en": "High Bazooka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1640,8 +1640,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハイバズーカＲ",
-   "en": "",
-   "status": "todo",
+   "en": "High Bazooka R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1650,8 +1650,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パイロン",
-   "en": "",
-   "status": "todo",
+   "en": "Pylon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1660,8 +1660,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "メガパイロン",
-   "en": "",
-   "status": "todo",
+   "en": "Mega Pylon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1670,8 +1670,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビエントガン",
-   "en": "",
-   "status": "todo",
+   "en": "Viento Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1680,8 +1680,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブランダーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Blunder Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1690,8 +1690,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "モリブドガン",
-   "en": "",
-   "status": "todo",
+   "en": "Molybd Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1700,8 +1700,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "オルガノンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Organon Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1710,8 +1710,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヴィクトル",
-   "en": "",
-   "status": "todo",
+   "en": "Viktor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1720,8 +1720,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヴィクトル改",
-   "en": "",
-   "status": "todo",
+   "en": "Viktor II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1730,8 +1730,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "テクネセイバー",
-   "en": "",
-   "status": "todo",
+   "en": "Techne Saber",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,8 +1740,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヴィクトルエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Viktor Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1750,8 +1750,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラプ",
-   "en": "",
-   "status": "todo",
+   "en": "Rap",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1760,8 +1760,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラピイ",
-   "en": "",
-   "status": "todo",
+   "en": "Rapii",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1770,8 +1770,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラプル",
-   "en": "",
-   "status": "todo",
+   "en": "Rapuru",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1780,8 +1780,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラプトン",
-   "en": "",
-   "status": "todo",
+   "en": "Raptor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1790,8 +1790,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ショベルパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Shovel Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1800,8 +1800,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソイルパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Soil Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1810,8 +1810,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロジウムパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Rhodium Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1820,8 +1820,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タルタロスパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Tartarus Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1830,8 +1830,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハルビィ",
-   "en": "",
-   "status": "todo",
+   "en": "Halby",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1840,8 +1840,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハルヴィン",
-   "en": "",
-   "status": "todo",
+   "en": "Halvin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1850,8 +1850,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パルヴィード",
-   "en": "",
-   "status": "todo",
+   "en": "Palveed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1860,8 +1860,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハートブレイカー",
-   "en": "",
-   "status": "todo",
+   "en": "Heartbreaker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,8 +1870,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レールカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Rail Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1880,8 +1880,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レールカノンＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Rail Cannon R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1890,8 +1890,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プラズマカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Plasma Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1900,8 +1900,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アルジェカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Argent Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1910,8 +1910,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "コンバットガン",
-   "en": "",
-   "status": "todo",
+   "en": "Combat Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1920,8 +1920,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソルダートガン",
-   "en": "",
-   "status": "todo",
+   "en": "Soldat Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1930,8 +1930,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カドミーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Cadmy Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1940,8 +1940,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フォックスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Fox Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1950,8 +1950,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノーマリー",
-   "en": "",
-   "status": "todo",
+   "en": "Normaly",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1960,8 +1960,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノーマリー改",
-   "en": "",
-   "status": "todo",
+   "en": "Normaly II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1970,8 +1970,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "インジア",
-   "en": "",
-   "status": "todo",
+   "en": "Indium Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1980,8 +1980,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カリバーン",
-   "en": "",
-   "status": "todo",
+   "en": "Caliburn",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1990,8 +1990,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スパ",
-   "en": "",
-   "status": "todo",
+   "en": "Spa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2000,8 +2000,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スパガ",
-   "en": "",
-   "status": "todo",
+   "en": "Spaga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2010,8 +2010,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スパルガ",
-   "en": "",
-   "status": "todo",
+   "en": "Sparga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2020,8 +2020,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Spike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2030,8 +2030,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グレートランス",
-   "en": "",
-   "status": "todo",
+   "en": "Great Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2040,8 +2040,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アンチモンランス",
-   "en": "",
-   "status": "todo",
+   "en": "Antimony Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2050,8 +2050,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スチビウムランス",
-   "en": "",
-   "status": "todo",
+   "en": "Stibium Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2060,8 +2060,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マーヴェランス",
-   "en": "",
-   "status": "todo",
+   "en": "Marvel Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2070,8 +2070,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スパスィ",
-   "en": "",
-   "status": "todo",
+   "en": "Spasi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2080,8 +2080,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スペスィド",
-   "en": "",
-   "status": "todo",
+   "en": "Spesid",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2090,8 +2090,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "テルルーサ",
-   "en": "",
-   "status": "todo",
+   "en": "Tellusa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2100,8 +2100,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スペードエース",
-   "en": "",
-   "status": "todo",
+   "en": "Ace of Spades",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2110,8 +2110,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラルゴカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Largo Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2120,8 +2120,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラルゴカノンＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Largo Cannon R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2130,8 +2130,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "イオダイン",
-   "en": "",
-   "status": "todo",
+   "en": "Iodine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2140,8 +2140,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "イオンバズーカ",
-   "en": "",
-   "status": "todo",
+   "en": "Ion Bazooka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2150,8 +2150,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソードガン",
-   "en": "",
-   "status": "todo",
+   "en": "Sword Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2160,8 +2160,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スパーダガン",
-   "en": "",
-   "status": "todo",
+   "en": "Spada Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2170,8 +2170,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "キセノンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Xenon Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2180,8 +2180,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "トラバースガン",
-   "en": "",
-   "status": "todo",
+   "en": "Traverse Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2190,8 +2190,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "十手",
-   "en": "",
-   "status": "todo",
+   "en": "Jitte",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2200,8 +2200,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "十手改",
-   "en": "",
-   "status": "todo",
+   "en": "Jitte II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2210,8 +2210,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "十手ソード",
-   "en": "",
-   "status": "todo",
+   "en": "Jitte Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2220,8 +2220,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "十手セイバー",
-   "en": "",
-   "status": "todo",
+   "en": "Jitte Saber",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2230,8 +2230,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タガ",
-   "en": "",
-   "status": "todo",
+   "en": "Taga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2240,8 +2240,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タイガ",
-   "en": "",
-   "status": "todo",
+   "en": "Tiger",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2250,8 +2250,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バイガル",
-   "en": "",
-   "status": "todo",
+   "en": "Baigar",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2260,8 +2260,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バリンガ",
-   "en": "",
-   "status": "todo",
+   "en": "Balinga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2270,8 +2270,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サンダーエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Thunder Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2280,8 +2280,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブリッツファング",
-   "en": "",
-   "status": "todo",
+   "en": "Blitz Fang",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2290,8 +2290,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ランタエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Lantha Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2300,8 +2300,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ランタンファング",
-   "en": "",
-   "status": "todo",
+   "en": "Lanthan Fang",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,8 +2310,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハツゥル",
-   "en": "",
-   "status": "todo",
+   "en": "Hatsur",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2320,8 +2320,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハッシェル",
-   "en": "",
-   "status": "todo",
+   "en": "Hassel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2330,8 +2330,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "セリド",
-   "en": "",
-   "status": "todo",
+   "en": "Cerid",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2340,8 +2340,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "セリュウド",
-   "en": "",
-   "status": "todo",
+   "en": "Ceryud",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2350,8 +2350,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウイングカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Wing Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2360,8 +2360,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウイングカノンＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Wing Cannon R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2370,8 +2370,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ティーガ",
-   "en": "",
-   "status": "todo",
+   "en": "Tiiga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2380,8 +2380,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プラセオティーガ",
-   "en": "",
-   "status": "todo",
+   "en": "Praseo Tiiga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2390,8 +2390,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノマルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Normal Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2400,8 +2400,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノモエルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Nomoel Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2410,8 +2410,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スパローガン",
-   "en": "",
-   "status": "todo",
+   "en": "Sparrow Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2420,8 +2420,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ネオジムガン",
-   "en": "",
-   "status": "todo",
+   "en": "Neodym Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2430,8 +2430,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ダイアン",
-   "en": "",
-   "status": "todo",
+   "en": "Dian",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2440,8 +2440,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ダイアン改",
-   "en": "",
-   "status": "todo",
+   "en": "Dian II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2450,8 +2450,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プロメテエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Promethe Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2460,8 +2460,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "デウカリオーン",
-   "en": "",
-   "status": "todo",
+   "en": "Deucalion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2470,8 +2470,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビイ",
-   "en": "",
-   "status": "todo",
+   "en": "Bii",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2480,8 +2480,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ベイ",
-   "en": "",
-   "status": "todo",
+   "en": "Bay",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2490,8 +2490,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビイト",
-   "en": "",
-   "status": "todo",
+   "en": "Beet",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2500,8 +2500,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビイトル",
-   "en": "",
-   "status": "todo",
+   "en": "Beetle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2510,8 +2510,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ドライエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Dry Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2520,8 +2520,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "キャロットランス",
-   "en": "",
-   "status": "todo",
+   "en": "Carrot Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2530,8 +2530,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ユーロランス",
-   "en": "",
-   "status": "todo",
+   "en": "Euro Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2540,8 +2540,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヴァジュラ",
-   "en": "",
-   "status": "todo",
+   "en": "Vajra",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2550,8 +2550,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ホゥル",
-   "en": "",
-   "status": "todo",
+   "en": "Hoel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2560,8 +2560,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ホゥレス",
-   "en": "",
-   "status": "todo",
+   "en": "Holles",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2570,8 +2570,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガドリィス",
-   "en": "",
-   "status": "todo",
+   "en": "Gadolis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2580,8 +2580,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アースブレイカー",
-   "en": "",
-   "status": "todo",
+   "en": "Earthbreaker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2590,8 +2590,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "オオヅツ",
-   "en": "",
-   "status": "todo",
+   "en": "Ozutsu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2600,8 +2600,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "オオヅツ真",
-   "en": "",
-   "status": "todo",
+   "en": "True Ozutsu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2610,8 +2610,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "オオヅツ石火",
-   "en": "",
-   "status": "todo",
+   "en": "Ozutsu Flint",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2620,8 +2620,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "オオヅツ雷火",
-   "en": "",
-   "status": "todo",
+   "en": "Ozutsu Thunder",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2630,8 +2630,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ケミカルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Chemical Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2640,8 +2640,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブラストガン",
-   "en": "",
-   "status": "todo",
+   "en": "Blast Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2650,8 +2650,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジスプロガン",
-   "en": "",
-   "status": "todo",
+   "en": "Dyspro Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2660,8 +2660,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スコーピオガン",
-   "en": "",
-   "status": "todo",
+   "en": "Scorpio Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2670,8 +2670,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クルターナ",
-   "en": "",
-   "status": "todo",
+   "en": "Curtana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2680,8 +2680,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クルターナ改",
-   "en": "",
-   "status": "todo",
+   "en": "Curtana II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2690,8 +2690,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プリオン",
-   "en": "",
-   "status": "todo",
+   "en": "Prion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2700,8 +2700,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ホルミターナ",
-   "en": "",
-   "status": "todo",
+   "en": "Holmitana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2710,8 +2710,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "エル",
-   "en": "",
-   "status": "todo",
+   "en": "Eru",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2720,8 +2720,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "エルガ",
-   "en": "",
-   "status": "todo",
+   "en": "Eruga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2730,8 +2730,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "エントマ",
-   "en": "",
-   "status": "todo",
+   "en": "Entoma",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2740,8 +2740,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "インセクト",
-   "en": "",
-   "status": "todo",
+   "en": "Insect",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2750,8 +2750,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "トーチパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Torch Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2760,8 +2760,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "コメットパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Comet Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2770,8 +2770,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ツリウムパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Thulium Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2780,8 +2780,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スターパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Star Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2790,8 +2790,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アックス",
-   "en": "",
-   "status": "todo",
+   "en": "Ax",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2800,8 +2800,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アクシィ",
-   "en": "",
-   "status": "todo",
+   "en": "Axy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2810,8 +2810,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "テルファング",
-   "en": "",
-   "status": "todo",
+   "en": "Ter Fang",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2820,8 +2820,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヘル・ハチェット",
-   "en": "",
-   "status": "todo",
+   "en": "Hell Hatchet",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2830,8 +2830,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タイホウ",
-   "en": "",
-   "status": "todo",
+   "en": "Taiho",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2840,8 +2840,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タイホウ真",
-   "en": "",
-   "status": "todo",
+   "en": "True Taiho",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2850,8 +2850,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タイホウ真雷",
-   "en": "",
-   "status": "todo",
+   "en": "True Taiho Thunder",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2860,8 +2860,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タイホウツヅミ",
-   "en": "",
-   "status": "todo",
+   "en": "Taiho Drum",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2870,8 +2870,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フリューガ",
-   "en": "",
-   "status": "todo",
+   "en": "Fluga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2880,8 +2880,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フリューゲル",
-   "en": "",
-   "status": "todo",
+   "en": "Fluegel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2890,8 +2890,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハフニィル",
-   "en": "",
-   "status": "todo",
+   "en": "Hafnil",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2900,8 +2900,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハルシィオン",
-   "en": "",
-   "status": "todo",
+   "en": "Halcyon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2910,8 +2910,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クラシカ",
-   "en": "",
-   "status": "todo",
+   "en": "Classica",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2920,8 +2920,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クラシカＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Classica R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2930,8 +2930,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タンタルウルフ",
-   "en": "",
-   "status": "todo",
+   "en": "Tantalum Wolf",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2940,8 +2940,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "オルカカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Orca Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2950,8 +2950,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ボウガン",
-   "en": "",
-   "status": "todo",
+   "en": "Bow Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2960,8 +2960,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロスボウ",
-   "en": "",
-   "status": "todo",
+   "en": "Crossbow",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2970,8 +2970,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タングストガン",
-   "en": "",
-   "status": "todo",
+   "en": "Tungst Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2980,8 +2980,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガストラフェテス",
-   "en": "",
-   "status": "todo",
+   "en": "Gastraphetes",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2990,8 +2990,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ファルシオン",
-   "en": "",
-   "status": "todo",
+   "en": "Falchion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3000,8 +3000,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ファルシオン改",
-   "en": "",
-   "status": "todo",
+   "en": "Falchion II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3010,8 +3010,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レナス",
-   "en": "",
-   "status": "todo",
+   "en": "Rhenas",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3020,8 +3020,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レナスソード",
-   "en": "",
-   "status": "todo",
+   "en": "Rhenas Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3030,8 +3030,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カマ",
-   "en": "",
-   "status": "todo",
+   "en": "Kama",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3040,8 +3040,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カム",
-   "en": "",
-   "status": "todo",
+   "en": "Kamu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3050,8 +3050,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カマリ",
-   "en": "",
-   "status": "todo",
+   "en": "Kamari",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3060,8 +3060,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カムザン",
-   "en": "",
-   "status": "todo",
+   "en": "Kamuzan",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3070,8 +3070,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カオスエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Chaos Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3080,8 +3080,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ケイオスパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Chaos Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3090,8 +3090,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "イリーパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Iri Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3100,8 +3100,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "イリジムエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Iridium Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3110,8 +3110,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラティン",
-   "en": "",
-   "status": "todo",
+   "en": "Latin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3120,8 +3120,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラティス",
-   "en": "",
-   "status": "todo",
+   "en": "Lattice",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3130,8 +3130,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プラティナム",
-   "en": "",
-   "status": "todo",
+   "en": "Platinum",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3140,8 +3140,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プロヴィデンス",
-   "en": "",
-   "status": "todo",
+   "en": "Providence",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3150,8 +3150,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パンツァー",
-   "en": "",
-   "status": "todo",
+   "en": "Panzer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3160,8 +3160,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "パンツァーＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Panzer R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3170,8 +3170,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アウルムカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Aurum Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3180,8 +3180,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ゴルドパンツァー",
-   "en": "",
-   "status": "todo",
+   "en": "Gold Panzer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3190,8 +3190,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クリスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Kris Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3200,8 +3200,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クリスタルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Crystal Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3210,8 +3210,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "メルキュールガン",
-   "en": "",
-   "status": "todo",
+   "en": "Mercure Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3220,8 +3220,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マーキュリガン",
-   "en": "",
-   "status": "todo",
+   "en": "Mercury Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3230,8 +3230,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ツァイン",
-   "en": "",
-   "status": "todo",
+   "en": "Zwein",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3240,8 +3240,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ツァイン改",
-   "en": "",
-   "status": "todo",
+   "en": "Zwein II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3250,8 +3250,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タリウムエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Thallium Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3260,8 +3260,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タリムスパーダ",
-   "en": "",
-   "status": "todo",
+   "en": "Thallium Spada",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3270,8 +3270,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガン",
-   "en": "",
-   "status": "todo",
+   "en": "Gan",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3280,8 +3280,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ゲン",
-   "en": "",
-   "status": "todo",
+   "en": "Gen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3290,8 +3290,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガンド",
-   "en": "",
-   "status": "todo",
+   "en": "Gand",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3300,8 +3300,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガンダル",
-   "en": "",
-   "status": "todo",
+   "en": "Gandal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3310,8 +3310,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スネイクランス",
-   "en": "",
-   "status": "todo",
+   "en": "Snake Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3320,8 +3320,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "リザードファング",
-   "en": "",
-   "status": "todo",
+   "en": "Lizard Fang",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3330,8 +3330,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビスマスファング",
-   "en": "",
-   "status": "todo",
+   "en": "Bismuth Fang",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3340,8 +3340,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ピュトーンランス",
-   "en": "",
-   "status": "todo",
+   "en": "Python Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3350,8 +3350,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アウィス",
-   "en": "",
-   "status": "todo",
+   "en": "Avis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3360,8 +3360,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アウィセル",
-   "en": "",
-   "status": "todo",
+   "en": "Avicel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3370,8 +3370,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ポロニィス",
-   "en": "",
-   "status": "todo",
+   "en": "Polonis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3380,8 +3380,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アウィスゥル",
-   "en": "",
-   "status": "todo",
+   "en": "Avisul",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3390,8 +3390,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジラフ",
-   "en": "",
-   "status": "todo",
+   "en": "Giraffe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3400,8 +3400,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジラフＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Giraffe R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3410,8 +3410,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アスタトロン",
-   "en": "",
-   "status": "todo",
+   "en": "Astatron",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3420,8 +3420,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヴァイパー",
-   "en": "",
-   "status": "todo",
+   "en": "Viper",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3430,8 +3430,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラットガン",
-   "en": "",
-   "status": "todo",
+   "en": "Rat Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3440,8 +3440,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラビットガン",
-   "en": "",
-   "status": "todo",
+   "en": "Rabbit Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3450,8 +3450,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラドンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Radon Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3460,8 +3460,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レプスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Lepus Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3470,8 +3470,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グレートソード",
-   "en": "",
-   "status": "todo",
+   "en": "Great Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3480,8 +3480,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グレートソード改",
-   "en": "",
-   "status": "todo",
+   "en": "Great Sword II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3490,8 +3490,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フランシール",
-   "en": "",
-   "status": "todo",
+   "en": "Francille",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3500,8 +3500,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ツヴァイハンダー",
-   "en": "",
-   "status": "todo",
+   "en": "Zweihander",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3510,8 +3510,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シェル",
-   "en": "",
-   "status": "todo",
+   "en": "Shell",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3520,8 +3520,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シェラ",
-   "en": "",
-   "status": "todo",
+   "en": "Shella",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3530,8 +3530,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シェルガ",
-   "en": "",
-   "status": "todo",
+   "en": "Shellga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3540,8 +3540,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シェルガト",
-   "en": "",
-   "status": "todo",
+   "en": "Shellgato",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3550,8 +3550,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブランチパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Branch Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3560,8 +3560,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブランシュエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Blanche Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3570,8 +3570,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アクチエッジ",
-   "en": "",
-   "status": "todo",
+   "en": "Acti Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3580,8 +3580,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アクチノパイク",
-   "en": "",
-   "status": "todo",
+   "en": "Actino Pike",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3590,8 +3590,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タァナア",
-   "en": "",
-   "status": "todo",
+   "en": "Tana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3600,8 +3600,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "タァニス",
-   "en": "",
-   "status": "todo",
+   "en": "Tanis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3610,8 +3610,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "トリニタァナ",
-   "en": "",
-   "status": "todo",
+   "en": "Trinitana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3620,8 +3620,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヘルブレイド",
-   "en": "",
-   "status": "todo",
+   "en": "Hell Blade",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3630,8 +3630,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "メガランチャー",
-   "en": "",
-   "status": "todo",
+   "en": "Mega Launcher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3640,8 +3640,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ギガランチャー",
-   "en": "",
-   "status": "todo",
+   "en": "Giga Launcher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3650,8 +3650,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プロトアクター",
-   "en": "",
-   "status": "todo",
+   "en": "Protactor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3660,8 +3660,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "テラランチャー",
-   "en": "",
-   "status": "todo",
+   "en": "Tera Launcher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3670,8 +3670,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "リボルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Revol Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3680,8 +3680,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "リボルバーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Revolver Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3690,8 +3690,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウランガン",
-   "en": "",
-   "status": "todo",
+   "en": "Uranium Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3700,8 +3700,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウラノスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Uranos Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3710,8 +3710,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バスター",
-   "en": "",
-   "status": "todo",
+   "en": "Buster",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3720,8 +3720,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バスター改",
-   "en": "",
-   "status": "todo",
+   "en": "Buster II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3730,8 +3730,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガイオス",
-   "en": "",
-   "status": "todo",
+   "en": "Gaios",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3740,8 +3740,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バスタードソード",
-   "en": "",
-   "status": "todo",
+   "en": "Bastard Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3750,8 +3750,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノコ",
-   "en": "",
-   "status": "todo",
+   "en": "Noko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3760,8 +3760,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノッカ",
-   "en": "",
-   "status": "todo",
+   "en": "Nokka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3770,8 +3770,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プリオ",
-   "en": "",
-   "status": "todo",
+   "en": "Prio",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3780,8 +3780,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プルトン",
-   "en": "",
-   "status": "todo",
+   "en": "Pluton",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3790,8 +3790,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビッグランス",
-   "en": "",
-   "status": "todo",
+   "en": "Big Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3800,8 +3800,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "メガランス",
-   "en": "",
-   "status": "todo",
+   "en": "Mega Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3810,8 +3810,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アメリランス",
-   "en": "",
-   "status": "todo",
+   "en": "Ameri Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3820,8 +3820,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ゴッドランス",
-   "en": "",
-   "status": "todo",
+   "en": "God Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3830,8 +3830,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "モーニィ",
-   "en": "",
-   "status": "todo",
+   "en": "Morny",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3840,8 +3840,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "モーニィス",
-   "en": "",
-   "status": "todo",
+   "en": "Mornis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3850,8 +3850,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "キュリウス",
-   "en": "",
-   "status": "todo",
+   "en": "Curius",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3860,8 +3860,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レェクイエム",
-   "en": "",
-   "status": "todo",
+   "en": "Requiem",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3870,8 +3870,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グレネド",
-   "en": "",
-   "status": "todo",
+   "en": "Grened",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3880,8 +3880,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グレネドＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Grened R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3890,8 +3890,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "バークレー",
-   "en": "",
-   "status": "todo",
+   "en": "Berkeley",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3900,8 +3900,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グレネードカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Grenade Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3910,8 +3910,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アビーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Abi Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3920,8 +3920,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アビオンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Abion Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3930,8 +3930,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カリホルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Califor Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3940,8 +3940,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スワロウガン",
-   "en": "",
-   "status": "todo",
+   "en": "Swallow Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3950,8 +3950,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "野太刀",
-   "en": "",
-   "status": "todo",
+   "en": "Nodachi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3960,8 +3960,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "野太刀改",
-   "en": "",
-   "status": "todo",
+   "en": "Nodachi II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3970,8 +3970,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ナガマキ",
-   "en": "",
-   "status": "todo",
+   "en": "Nagamaki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3980,8 +3980,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ナガマキ真",
-   "en": "",
-   "status": "todo",
+   "en": "True Nagamaki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3990,8 +3990,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "デク",
-   "en": "",
-   "status": "todo",
+   "en": "Deku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4000,8 +4000,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "フェデク",
-   "en": "",
-   "status": "todo",
+   "en": "Fedeku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4010,8 +4010,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ディック",
-   "en": "",
-   "status": "todo",
+   "en": "Dikku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4020,8 +4020,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ギガース",
-   "en": "",
-   "status": "todo",
+   "en": "Gigas",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4030,8 +4030,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノクターン",
-   "en": "",
-   "status": "todo",
+   "en": "Nocturne",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4040,8 +4040,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "プレリュード",
-   "en": "",
-   "status": "todo",
+   "en": "Prelude",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4050,8 +4050,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "メンデランス",
-   "en": "",
-   "status": "todo",
+   "en": "Mende Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4060,8 +4060,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シンフォニー",
-   "en": "",
-   "status": "todo",
+   "en": "Symphony",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4070,8 +4070,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヒプノス",
-   "en": "",
-   "status": "todo",
+   "en": "Hypnos",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4080,8 +4080,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "エレバス",
-   "en": "",
-   "status": "todo",
+   "en": "Erebus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4090,8 +4090,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ノーベサイス",
-   "en": "",
-   "status": "todo",
+   "en": "Nobe Scythe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4100,8 +4100,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ナイトメア",
-   "en": "",
-   "status": "todo",
+   "en": "Nightmare",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4110,8 +4110,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "イェーガー",
-   "en": "",
-   "status": "todo",
+   "en": "Jaeger",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4120,8 +4120,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "イェーガーＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Jaeger R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4130,8 +4130,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロレンサー",
-   "en": "",
-   "status": "todo",
+   "en": "Lawrencer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4140,8 +4140,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ファルコン",
-   "en": "",
-   "status": "todo",
+   "en": "Falcon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4150,8 +4150,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハァンマ",
-   "en": "",
-   "status": "todo",
+   "en": "Hanma",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4160,8 +4160,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "デスハァンマ",
-   "en": "",
-   "status": "todo",
+   "en": "Death Hanma",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4170,8 +4170,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スレッジハンマー",
-   "en": "",
-   "status": "todo",
+   "en": "Sledgehammer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4180,8 +4180,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ダイナスト",
-   "en": "",
-   "status": "todo",
+   "en": "Dynast",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4190,8 +4190,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カノンポッド",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon Pod",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4200,8 +4200,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カノンポッドＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon Pod R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4210,8 +4210,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ドブナカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Dubna Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4220,8 +4220,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラキエータカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Raketa Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4230,8 +4230,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "スターガン",
-   "en": "",
-   "status": "todo",
+   "en": "Star Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4240,8 +4240,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ギャラクシーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Galaxy Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4250,8 +4250,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シーボルガン",
-   "en": "",
-   "status": "todo",
+   "en": "Seaborg Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4260,8 +4260,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アルバトロスガン",
-   "en": "",
-   "status": "todo",
+   "en": "Albatross Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4270,8 +4270,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "へクトル",
-   "en": "",
-   "status": "todo",
+   "en": "Hector",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4280,8 +4280,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "へクトル改",
-   "en": "",
-   "status": "todo",
+   "en": "Hector II",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4290,8 +4290,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "デュランダル",
-   "en": "",
-   "status": "todo",
+   "en": "Durandal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4300,8 +4300,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レーヴァティン",
-   "en": "",
-   "status": "todo",
+   "en": "Laevatein",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4310,8 +4310,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビタ",
-   "en": "",
-   "status": "todo",
+   "en": "Bita",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4320,8 +4320,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビス",
-   "en": "",
-   "status": "todo",
+   "en": "Bis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4330,8 +4330,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビイガ",
-   "en": "",
-   "status": "todo",
+   "en": "Biiga",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4340,8 +4340,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ビタス",
-   "en": "",
-   "status": "todo",
+   "en": "Bitas",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4350,8 +4350,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ダイノランス",
-   "en": "",
-   "status": "todo",
+   "en": "Dino Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4360,8 +4360,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "マムートタスク",
-   "en": "",
-   "status": "todo",
+   "en": "Mammoth Tusk",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4370,8 +4370,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブレイブランス",
-   "en": "",
-   "status": "todo",
+   "en": "Brave Lance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4380,8 +4380,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "グングニイル",
-   "en": "",
-   "status": "todo",
+   "en": "Gungnir",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4390,8 +4390,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブランチェ",
-   "en": "",
-   "status": "todo",
+   "en": "Branche",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4400,8 +4400,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブランチェスカ",
-   "en": "",
-   "status": "todo",
+   "en": "Branchesca",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4410,8 +4410,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ダルムファング",
-   "en": "",
-   "status": "todo",
+   "en": "Darm Fang",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4420,8 +4420,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ヴォルテックス",
-   "en": "",
-   "status": "todo",
+   "en": "Vortex",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4430,8 +4430,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジェットカノン",
-   "en": "",
-   "status": "todo",
+   "en": "Jet Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4440,8 +4440,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ジェットカノンＲ",
-   "en": "",
-   "status": "todo",
+   "en": "Jet Cannon R",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4450,8 +4450,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レントガノン",
-   "en": "",
-   "status": "todo",
+   "en": "Roentga Cannon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4460,8 +4460,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レントヴァレリ",
-   "en": "",
-   "status": "todo",
+   "en": "Roentga Valkyrie",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4470,8 +4470,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "モールガン",
-   "en": "",
-   "status": "todo",
+   "en": "Maul Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4480,8 +4480,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "モラ・モラガン",
-   "en": "",
-   "status": "todo",
+   "en": "Mora Mora Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4490,8 +4490,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ウンビーガン",
-   "en": "",
-   "status": "todo",
+   "en": "Unbi Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4500,8 +4500,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アグライアガン",
-   "en": "",
-   "status": "todo",
+   "en": "Aglaia Gun",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4510,8 +4510,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソードエッヂ",
-   "en": "",
-   "status": "todo",
+   "en": "Sword Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4520,8 +4520,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソードエッヂα",
-   "en": "",
-   "status": "todo",
+   "en": "Sword Edge α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4530,8 +4530,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソードエッヂβ",
-   "en": "",
-   "status": "todo",
+   "en": "Sword Edge β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4540,8 +4540,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ソードエッヂγ",
-   "en": "",
-   "status": "todo",
+   "en": "Sword Edge γ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4550,8 +4550,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウエッヂ",
-   "en": "",
-   "status": "todo",
+   "en": "Claw Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4560,8 +4560,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウエッヂα",
-   "en": "",
-   "status": "todo",
+   "en": "Claw Edge α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4570,8 +4570,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウエッヂβ",
-   "en": "",
-   "status": "todo",
+   "en": "Claw Edge β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4580,8 +4580,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウエッヂγ",
-   "en": "",
-   "status": "todo",
+   "en": "Claw Edge γ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4590,8 +4590,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ランスエッヂ",
-   "en": "",
-   "status": "todo",
+   "en": "Lance Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4600,8 +4600,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ランスエッヂα",
-   "en": "",
-   "status": "todo",
+   "en": "Lance Edge α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4610,8 +4610,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ランスエッヂβ",
-   "en": "",
-   "status": "todo",
+   "en": "Lance Edge β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4620,8 +4620,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ランスエッヂγ",
-   "en": "",
-   "status": "todo",
+   "en": "Lance Edge γ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4630,8 +4630,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サイスエッヂ",
-   "en": "",
-   "status": "todo",
+   "en": "Scythe Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4640,8 +4640,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サイスエッヂα",
-   "en": "",
-   "status": "todo",
+   "en": "Scythe Edge α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4650,8 +4650,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サイスエッヂβ",
-   "en": "",
-   "status": "todo",
+   "en": "Scythe Edge β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4660,8 +4660,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サイスエッヂγ",
-   "en": "",
-   "status": "todo",
+   "en": "Scythe Edge γ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4670,8 +4670,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カノンエッヂ",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4680,8 +4680,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カノンエッヂα",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon Edge α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4690,8 +4690,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カノンエッヂβ",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon Edge β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4700,8 +4700,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "カノンエッヂγ",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon Edge γ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4710,8 +4710,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガンエッヂ",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Edge",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4720,8 +4720,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガンエッヂα",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Edge α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4730,8 +4730,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガンエッヂβ",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Edge β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4740,8 +4740,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ガンエッヂγ",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Edge γ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4750,8 +4750,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "剣テスト",
-   "en": "",
-   "status": "todo",
+   "en": "Sword Test",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4760,8 +4760,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウテスト",
-   "en": "",
-   "status": "todo",
+   "en": "Claw Test",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4770,8 +4770,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ランステスト",
-   "en": "",
-   "status": "todo",
+   "en": "Lance Test",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4780,8 +4780,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "サイステスト",
-   "en": "",
-   "status": "todo",
+   "en": "Scythe Test",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4790,8 +4790,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ブーメランテスト",
-   "en": "",
-   "status": "todo",
+   "en": "Boomerang Test",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4800,8 +4800,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "キャノンテスト",
-   "en": "",
-   "status": "todo",
+   "en": "Cannon Test",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4810,8 +4810,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "銃テスト",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Test",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4820,8 +4820,8 @@
    "group": 0,
    "box": "arms_name",
    "jp": "一撃剣",
-   "en": "",
-   "status": "todo",
+   "en": "One-Hit Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4830,8 +4830,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "制服",
-   "en": "",
-   "status": "todo",
+   "en": "Uniform",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4840,8 +4840,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "アベレージＡ",
-   "en": "",
-   "status": "todo",
+   "en": "Average A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4850,8 +4850,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "アベレージＡα",
-   "en": "",
-   "status": "todo",
+   "en": "Average A α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4860,8 +4860,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "アベレージＡβ",
-   "en": "",
-   "status": "todo",
+   "en": "Average A β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4870,8 +4870,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "アベレージＢ",
-   "en": "",
-   "status": "todo",
+   "en": "Average B",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4880,8 +4880,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "アベレージＢα",
-   "en": "",
-   "status": "todo",
+   "en": "Average B α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4890,8 +4890,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "アベレージＢβ",
-   "en": "",
-   "status": "todo",
+   "en": "Average B β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4900,8 +4900,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "スピード",
-   "en": "",
-   "status": "todo",
+   "en": "Speed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4910,8 +4910,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "スピードγ",
-   "en": "",
-   "status": "todo",
+   "en": "Speed γ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4920,8 +4920,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "ヘヴィ",
-   "en": "",
-   "status": "todo",
+   "en": "Heavy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4930,8 +4930,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "ヘヴィα",
-   "en": "",
-   "status": "todo",
+   "en": "Heavy α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4940,8 +4940,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "ヘヴィβ",
-   "en": "",
-   "status": "todo",
+   "en": "Heavy β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4950,8 +4950,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "フライ",
-   "en": "",
-   "status": "todo",
+   "en": "Fly",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4960,8 +4960,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "フライα",
-   "en": "",
-   "status": "todo",
+   "en": "Fly α",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4970,8 +4970,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "フライβ",
-   "en": "",
-   "status": "todo",
+   "en": "Fly β",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4980,8 +4980,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "ストーン",
-   "en": "",
-   "status": "todo",
+   "en": "Stone",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4990,8 +4990,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "ガス",
-   "en": "",
-   "status": "todo",
+   "en": "Gas",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5000,8 +5000,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "リキッド",
-   "en": "",
-   "status": "todo",
+   "en": "Liquid",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5010,8 +5010,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "メタル",
-   "en": "",
-   "status": "todo",
+   "en": "Metal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5020,8 +5020,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "レアメタル",
-   "en": "",
-   "status": "todo",
+   "en": "Rare Metal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5030,8 +5030,8 @@
    "group": 1,
    "box": "armor_name",
    "jp": "ウラン",
-   "en": "",
-   "status": "todo",
+   "en": "Uranium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5040,8 +5040,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "なし",
-   "en": "",
-   "status": "todo",
+   "en": "None",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5050,8 +5050,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "スイソ",
-   "en": "",
-   "status": "todo",
+   "en": "Hydrogen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5060,8 +5060,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ヘリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Helium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5070,8 +5070,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "リチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Lithium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5080,8 +5080,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ベリリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Beryllium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5090,8 +5090,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ホウソ",
-   "en": "",
-   "status": "todo",
+   "en": "Boron",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5100,8 +5100,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "タンソ",
-   "en": "",
-   "status": "todo",
+   "en": "Carbon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5110,8 +5110,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "チッソ",
-   "en": "",
-   "status": "todo",
+   "en": "Nitrogen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5120,8 +5120,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "サンソ",
-   "en": "",
-   "status": "todo",
+   "en": "Oxygen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5130,8 +5130,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "フッソ",
-   "en": "",
-   "status": "todo",
+   "en": "Fluorine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5140,8 +5140,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ネオン",
-   "en": "",
-   "status": "todo",
+   "en": "Neon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5150,8 +5150,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ナトリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Sodium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5160,8 +5160,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "マグネシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Magnesium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5170,8 +5170,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アルミニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Aluminum",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5180,8 +5180,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ケイソ",
-   "en": "",
-   "status": "todo",
+   "en": "Silicon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5190,8 +5190,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "リン",
-   "en": "",
-   "status": "todo",
+   "en": "Phosphorus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5200,8 +5200,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "イオウ",
-   "en": "",
-   "status": "todo",
+   "en": "Sulfur",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5210,8 +5210,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "エンソ",
-   "en": "",
-   "status": "todo",
+   "en": "Chlorine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5220,8 +5220,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アルゴン",
-   "en": "",
-   "status": "todo",
+   "en": "Argon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5230,8 +5230,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "カリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Potassium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5240,8 +5240,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "カルシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Calcium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5250,8 +5250,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "スカンジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Scandium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5260,8 +5260,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "チタン",
-   "en": "",
-   "status": "todo",
+   "en": "Titanium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5270,8 +5270,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "バナジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Vanadium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5280,8 +5280,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "クロム",
-   "en": "",
-   "status": "todo",
+   "en": "Chromium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5290,8 +5290,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "マンガン",
-   "en": "",
-   "status": "todo",
+   "en": "Manganese",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5300,8 +5300,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "テツ",
-   "en": "",
-   "status": "todo",
+   "en": "Iron",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5310,8 +5310,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "コバルト",
-   "en": "",
-   "status": "todo",
+   "en": "Cobalt",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5320,8 +5320,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ニッケル",
-   "en": "",
-   "status": "todo",
+   "en": "Nickel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5330,8 +5330,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ドウ",
-   "en": "",
-   "status": "todo",
+   "en": "Copper",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5340,8 +5340,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アエン",
-   "en": "",
-   "status": "todo",
+   "en": "Zinc",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5350,8 +5350,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ガリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Gallium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5360,8 +5360,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ゲルマニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Germanium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5370,8 +5370,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ヒソ",
-   "en": "",
-   "status": "todo",
+   "en": "Arsenic",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5380,8 +5380,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "セレン",
-   "en": "",
-   "status": "todo",
+   "en": "Selenium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5390,8 +5390,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "シュウソ",
-   "en": "",
-   "status": "todo",
+   "en": "Bromine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5400,8 +5400,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "クリプトン",
-   "en": "",
-   "status": "todo",
+   "en": "Krypton",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5410,8 +5410,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ルビジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Rubidium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5420,8 +5420,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ストロンチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Strontium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5430,8 +5430,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "イットリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Yttrium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5440,8 +5440,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ジルコニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Zirconium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5450,8 +5450,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ニオブ",
-   "en": "",
-   "status": "todo",
+   "en": "Niobium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5460,8 +5460,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "モリブデン",
-   "en": "",
-   "status": "todo",
+   "en": "Molybdenum",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5470,8 +5470,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "テクネチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Technetium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5480,8 +5480,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ルテニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ruthenium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5490,8 +5490,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ロジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Rhodium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5500,8 +5500,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "パラジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Palladium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5510,8 +5510,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ギン",
-   "en": "",
-   "status": "todo",
+   "en": "Silver",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5520,8 +5520,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "カドミウム",
-   "en": "",
-   "status": "todo",
+   "en": "Cadmium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5530,8 +5530,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "インジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Indium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5540,8 +5540,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "スズ",
-   "en": "",
-   "status": "todo",
+   "en": "Tin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5550,8 +5550,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アンチモン",
-   "en": "",
-   "status": "todo",
+   "en": "Antimony",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5560,8 +5560,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "テルル",
-   "en": "",
-   "status": "todo",
+   "en": "Tellurium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5570,8 +5570,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ヨウソ",
-   "en": "",
-   "status": "todo",
+   "en": "Iodine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5580,8 +5580,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "キセノン",
-   "en": "",
-   "status": "todo",
+   "en": "Xenon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5590,8 +5590,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "セシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Cesium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5600,8 +5600,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "バリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Barium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5610,8 +5610,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ランタン",
-   "en": "",
-   "status": "todo",
+   "en": "Lanthanum",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5620,8 +5620,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "セリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Cerium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5630,8 +5630,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "プラセオジム",
-   "en": "",
-   "status": "todo",
+   "en": "Praseodymium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5640,8 +5640,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ネオジム",
-   "en": "",
-   "status": "todo",
+   "en": "Neodymium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5650,8 +5650,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "プロメチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Promethium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5660,8 +5660,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "サマリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Samarium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5670,8 +5670,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ユウロピウム",
-   "en": "",
-   "status": "todo",
+   "en": "Europium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5680,8 +5680,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ガドリニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Gadolinium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5690,8 +5690,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "テルビウム",
-   "en": "",
-   "status": "todo",
+   "en": "Terbium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5700,8 +5700,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ジスプロシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Dysprosium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5710,8 +5710,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ホルミウム",
-   "en": "",
-   "status": "todo",
+   "en": "Holmium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5720,8 +5720,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "エルビウム",
-   "en": "",
-   "status": "todo",
+   "en": "Erbium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5730,8 +5730,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ツリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Thulium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5740,8 +5740,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "イッテルビウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ytterbium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5750,8 +5750,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ルテチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Lutetium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5760,8 +5760,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ハフニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Hafnium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5770,8 +5770,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "タンタル",
-   "en": "",
-   "status": "todo",
+   "en": "Tantalum",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5780,8 +5780,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "タングステン",
-   "en": "",
-   "status": "todo",
+   "en": "Tungsten",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5790,8 +5790,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "レニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Rhenium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5800,8 +5800,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "オスミウム",
-   "en": "",
-   "status": "todo",
+   "en": "Osmium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5810,8 +5810,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "イリジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Iridium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5820,8 +5820,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ハッキン",
-   "en": "",
-   "status": "todo",
+   "en": "Platinum",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5830,8 +5830,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "キン",
-   "en": "",
-   "status": "todo",
+   "en": "Gold",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5840,8 +5840,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "スイギン",
-   "en": "",
-   "status": "todo",
+   "en": "Mercury",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5850,8 +5850,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "タリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Thallium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5860,8 +5860,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ナマリ",
-   "en": "",
-   "status": "todo",
+   "en": "Lead",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5870,8 +5870,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ビスマス",
-   "en": "",
-   "status": "todo",
+   "en": "Bismuth",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5880,8 +5880,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ポロニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Polonium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5890,8 +5890,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アスタチン",
-   "en": "",
-   "status": "todo",
+   "en": "Astatine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5900,8 +5900,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ラドン",
-   "en": "",
-   "status": "todo",
+   "en": "Radon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5910,8 +5910,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "フランシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Francium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5920,8 +5920,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ラジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Radium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5930,8 +5930,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アクチニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Actinium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5940,8 +5940,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "トリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Thorium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5950,8 +5950,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "プロトアクチニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Protactinium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5960,8 +5960,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウラン",
-   "en": "",
-   "status": "todo",
+   "en": "Uranium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5970,8 +5970,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ネプツニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Neptunium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5980,8 +5980,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "プルトニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Plutonium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5990,8 +5990,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アメリシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Americium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6000,8 +6000,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "キュリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Curium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6010,8 +6010,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "バークリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Berkelium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6020,8 +6020,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "カリホルニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Californium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6030,8 +6030,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "アインスタイニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Einsteinium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6040,8 +6040,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "フェルミウム",
-   "en": "",
-   "status": "todo",
+   "en": "Fermium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6050,8 +6050,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "メンデレビウム",
-   "en": "",
-   "status": "todo",
+   "en": "Mendelevium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6060,8 +6060,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ノーベリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Nobelium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6070,8 +6070,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ローレンシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Lawrencium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6080,8 +6080,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ラザホージウム",
-   "en": "",
-   "status": "todo",
+   "en": "Rutherfordium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6090,8 +6090,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ドブニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Dubnium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6100,8 +6100,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "シーボーギウム",
-   "en": "",
-   "status": "todo",
+   "en": "Seaborgium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6110,8 +6110,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ボーリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Bohrium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6120,8 +6120,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ハッシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Hassium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6130,8 +6130,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "マイトネリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Meitnerium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6140,8 +6140,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ダームスタチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Darmstadtium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6150,8 +6150,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "レントゲニウム",
-   "en": "",
-   "status": "todo",
+   "en": "Roentgenium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6160,8 +6160,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウンウンビウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ununbium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6170,8 +6170,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウンウントリウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ununtrium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6180,8 +6180,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウンウンクアジウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ununquadium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6190,8 +6190,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウンウンペンチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ununpentium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6200,8 +6200,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウンウンヘキシウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ununhexium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6210,8 +6210,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウンウンセプチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ununseptium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6220,8 +6220,8 @@
    "group": 2,
    "box": "element_name",
    "jp": "ウンウンオクチウム",
-   "en": "",
-   "status": "todo",
+   "en": "Ununoctium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6230,8 +6230,8 @@
    "group": 3,
    "box": "element_symbol",
    "jp": "なし",
-   "en": "",
-   "status": "todo",
+   "en": "None",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7430,8 +7430,8 @@
    "group": 4,
    "box": "element_state",
    "jp": "ガス",
-   "en": "",
-   "status": "todo",
+   "en": "Gas",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7440,8 +7440,8 @@
    "group": 4,
    "box": "element_state",
    "jp": "リキッド",
-   "en": "",
-   "status": "todo",
+   "en": "Liquid",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7450,8 +7450,8 @@
    "group": 4,
    "box": "element_state",
    "jp": "メタル",
-   "en": "",
-   "status": "todo",
+   "en": "Metal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7460,8 +7460,8 @@
    "group": 4,
    "box": "element_state",
    "jp": "レアメタル",
-   "en": "",
-   "status": "todo",
+   "en": "Rare Metal",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7470,8 +7470,8 @@
    "group": 4,
    "box": "element_state",
    "jp": "ストーン",
-   "en": "",
-   "status": "todo",
+   "en": "Stone",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7480,8 +7480,8 @@
    "group": 4,
    "box": "element_state",
    "jp": "ウラン",
-   "en": "",
-   "status": "todo",
+   "en": "Uranium",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7490,8 +7490,8 @@
    "group": 5,
    "box": "element_rank",
    "jp": "Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7500,8 +7500,8 @@
    "group": 5,
    "box": "element_rank",
    "jp": "Ｃ＋",
-   "en": "",
-   "status": "todo",
+   "en": "C+",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7510,8 +7510,8 @@
    "group": 5,
    "box": "element_rank",
    "jp": "Ｂ",
-   "en": "",
-   "status": "todo",
+   "en": "B",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7520,8 +7520,8 @@
    "group": 5,
    "box": "element_rank",
    "jp": "Ｂ＋",
-   "en": "",
-   "status": "todo",
+   "en": "B+",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7530,8 +7530,8 @@
    "group": 5,
    "box": "element_rank",
    "jp": "Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7540,8 +7540,8 @@
    "group": 5,
    "box": "element_rank",
    "jp": "Ｓ",
-   "en": "",
-   "status": "todo",
+   "en": "S",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7560,8 +7560,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "ジャンプ力アップ",
-   "en": "",
-   "status": "todo",
+   "en": "Jump Power Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7570,8 +7570,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "マヒこうかアップ",
-   "en": "",
-   "status": "todo",
+   "en": "Paralysis Effect Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7580,8 +7580,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "カジュウこうかアップ",
-   "en": "",
-   "status": "todo",
+   "en": "Weight Effect Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7590,8 +7590,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "ドク・ヤケドたいせいアップ",
-   "en": "",
-   "status": "todo",
+   "en": "Poison & Burn Resistance Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7600,8 +7600,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "マヒ・カジュウたいせいアップ",
-   "en": "",
-   "status": "todo",
+   "en": "Paralysis & Weight Resistance Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7610,8 +7610,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "オセンたいせいアップ",
-   "en": "",
-   "status": "todo",
+   "en": "Contamination Resistance Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7620,8 +7620,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "ＡＴアップ",
-   "en": "",
-   "status": "todo",
+   "en": "AT Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7630,8 +7630,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "ＤＦアップ",
-   "en": "",
-   "status": "todo",
+   "en": "DF Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7640,8 +7640,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "かいふく力アップ",
-   "en": "",
-   "status": "todo",
+   "en": "Recovery Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7650,8 +7650,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "メディカルボタン＋",
-   "en": "",
-   "status": "todo",
+   "en": "Medical Button +",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7660,8 +7660,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "じょうたいいじょう時間アップ",
-   "en": "",
-   "status": "todo",
+   "en": "Status Effect Time Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7670,8 +7670,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "カガク変化アップ",
-   "en": "",
-   "status": "todo",
+   "en": "Chemical Change Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7680,8 +7680,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "元素ドロップアップ",
-   "en": "",
-   "status": "todo",
+   "en": "Element Drop Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7690,8 +7690,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "ＡＴアップ＋",
-   "en": "",
-   "status": "todo",
+   "en": "AT Up +",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7700,8 +7700,8 @@
    "group": 6,
    "box": "ability_name",
    "jp": "ＤＦアップ＋",
-   "en": "",
-   "status": "todo",
+   "en": "DF Up +",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7730,8 +7730,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "高くジャンプすることが{nl}できるようになる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Lets you jump high.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7740,8 +7740,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸに　こうげきすると{nl}マヒを　起こしやすくなる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Makes your attacks more likely to{nl}paralyze QEX.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7750,8 +7750,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸに　こうげきすると{nl}カジュウを　起こしやすくなる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Makes your attacks more likely to{nl}inflict Weight on QEX.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7760,8 +7760,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸからこうげきを受けたとき{nl}ドクやヤケドに　かかりにくくなる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Makes you less likely to suffer{nl}Poison or Burn when a QEX{nl}attacks you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7770,8 +7770,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸからこうげきを受けたとき{nl}マヒやカジュウに{nl}かかりにくくなる",
-   "en": "",
-   "status": "todo",
+   "en": "Makes you less likely to suffer{nl}Paralysis or Weight when a QEX{nl}attacks you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7780,8 +7780,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸからこうげきを受けたとき{nl}オセンに　かかりにくくなる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Makes you less likely to suffer{nl}Contamination when a QEX{nl}attacks you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7790,8 +7790,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸへこうげきしたときの{nl}ダメージが多くなる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Increases the damage you deal when{nl}you attack QEX.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7800,8 +7800,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸから受けた{nl}ダメージが少なくなる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Reduces the damage you{nl}take from QEX.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7810,8 +7810,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＨＰボールの　せいめいりょくが{nl}なおりやすくなる{nl}チームメイトもなおりやすくなる",
-   "en": "",
-   "status": "todo",
+   "en": "Makes it easier to recover life with HP{nl}Balls. Your teammates recover more{nl}easily too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7820,8 +7820,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "すべての　じょうたいいじょうを{nl}なおすことができる{nl}チームメイトもなおせる",
-   "en": "",
-   "status": "todo",
+   "en": "Lets you cure every status effect.{nl}You can cure your teammates too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7830,8 +7830,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸにあたえる{nl}じょうたいいじょうの時間が{nl}長くなる",
-   "en": "",
-   "status": "todo",
+   "en": "Makes the status effects you inflict{nl}on QEX last longer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7840,8 +7840,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "カガク変化が起こりやすくなったり{nl}かかる時間が長くなる{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Makes Chemical Changes more likely to{nl}happen and makes them last longer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7850,8 +7850,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸが元素を落としやすくなる{nl}きちょうな元素を落とすこともある{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Makes QEX more likely to drop{nl}elements. They may even drop{nl}rare ones.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7860,8 +7860,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸへこうげきしたときの{nl}ダメージがとても多くなるが{nl}受けるダメージがふえる",
-   "en": "",
-   "status": "todo",
+   "en": "Greatly increases the damage you{nl}deal when you attack QEX, but you{nl}take more damage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7870,8 +7870,8 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＱＥＸから受けた{nl}ダメージがとても少なくなるが{nl}あたえるダメージがへる",
-   "en": "",
-   "status": "todo",
+   "en": "Greatly reduces the damage you take{nl}from QEX, but you deal less damage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7890,8 +7890,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "カムリ",
-   "en": "",
-   "status": "todo",
+   "en": "Kamuri",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7900,8 +7900,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "ニソク",
-   "en": "",
-   "status": "todo",
+   "en": "Nisoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7910,8 +7910,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "フタバ",
-   "en": "",
-   "status": "todo",
+   "en": "Futaba",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7920,8 +7920,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "ハジシ",
-   "en": "",
-   "status": "todo",
+   "en": "Hajishi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7930,8 +7930,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "シダレ",
-   "en": "",
-   "status": "todo",
+   "en": "Shidare",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7940,8 +7940,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "フウモン",
-   "en": "",
-   "status": "todo",
+   "en": "Fumon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7950,8 +7950,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "モウシン",
-   "en": "",
-   "status": "todo",
+   "en": "Moshin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7960,8 +7960,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "ココリ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokori",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7970,8 +7970,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "ミズニシキ",
-   "en": "",
-   "status": "todo",
+   "en": "Mizunishiki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7980,8 +7980,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "ドクタマ",
-   "en": "",
-   "status": "todo",
+   "en": "Dokutama",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7990,8 +7990,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "カマイリメ",
-   "en": "",
-   "status": "todo",
+   "en": "Kamairime",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8000,8 +8000,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "オニメ",
-   "en": "",
-   "status": "todo",
+   "en": "Onime",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8010,8 +8010,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "コセキリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Kosekiryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8020,8 +8020,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "ムレバチ",
-   "en": "",
-   "status": "todo",
+   "en": "Murebachi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8030,8 +8030,8 @@
    "group": 8,
    "box": "qex_name",
    "jp": "トット",
-   "en": "",
-   "status": "todo",
+   "en": "Totto",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8050,8 +8050,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オニヨロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8060,8 +8060,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オニヨロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8070,8 +8070,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オニヨロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8080,8 +8080,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オニヨロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8090,8 +8090,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オニヨロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8100,8 +8100,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オニヨロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8110,8 +8110,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オニヨロイ",
-   "en": "",
-   "status": "todo",
+   "en": "Oniyoroi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8120,8 +8120,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "コケガミ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8130,8 +8130,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "コケガミ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8140,8 +8140,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "コケガミ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8150,8 +8150,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "コケガミ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8160,8 +8160,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "コケガミ",
-   "en": "",
-   "status": "todo",
+   "en": "Kokegami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8170,8 +8170,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ミズガミ",
-   "en": "",
-   "status": "todo",
+   "en": "Mizugami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8180,8 +8180,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ミズガミ",
-   "en": "",
-   "status": "todo",
+   "en": "Mizugami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8190,8 +8190,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ドングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Dongu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8200,8 +8200,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ギングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8210,8 +8210,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ギングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8220,8 +8220,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ギングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8230,8 +8230,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ギングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8240,8 +8240,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ギングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8250,8 +8250,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ギングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8260,8 +8260,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ギングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Gingu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8270,8 +8270,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ダイミョウアブ",
-   "en": "",
-   "status": "todo",
+   "en": "Daimyoabu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8280,8 +8280,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ダイミョウアブ",
-   "en": "",
-   "status": "todo",
+   "en": "Daimyoabu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8290,8 +8290,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ダイオウアブ",
-   "en": "",
-   "status": "todo",
+   "en": "Daioabu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8300,8 +8300,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ダイオウアブ",
-   "en": "",
-   "status": "todo",
+   "en": "Daioabu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8310,8 +8310,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オンソク",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8320,8 +8320,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オンソク",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8330,8 +8330,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オンソク",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8340,8 +8340,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オンソク",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8350,8 +8350,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オンソク",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8360,8 +8360,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オンソク",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8370,8 +8370,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オンソク",
-   "en": "",
-   "status": "todo",
+   "en": "Onsoku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8380,8 +8380,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ニビノカミ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8390,8 +8390,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ニビノカミ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8400,8 +8400,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ニビノカミ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8410,8 +8410,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ニビノカミ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8420,8 +8420,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ニビノカミ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8430,8 +8430,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ニビノカミ",
-   "en": "",
-   "status": "todo",
+   "en": "Nibinokami",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8440,8 +8440,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8450,8 +8450,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8460,8 +8460,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウジン",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8470,8 +8470,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8480,8 +8480,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウジン",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8490,8 +8490,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウジン",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8500,8 +8500,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウジン",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8510,8 +8510,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウジン",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8520,8 +8520,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "フユノリュウジン",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyunoryujin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8530,8 +8530,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8540,8 +8540,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8550,8 +8550,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8560,8 +8560,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8570,8 +8570,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8580,8 +8580,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8590,8 +8590,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8600,8 +8600,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8610,8 +8610,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "カイオウ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8620,8 +8620,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ツチオニ",
-   "en": "",
-   "status": "todo",
+   "en": "Tsuchioni",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8630,8 +8630,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ジゲンノリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Jigennoryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8640,8 +8640,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オオカゼノリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Okazenoryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8650,8 +8650,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オオカゼノリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Okazenoryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8660,8 +8660,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "オオカゼノリュウ",
-   "en": "",
-   "status": "todo",
+   "en": "Okazenoryu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8670,8 +8670,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "エンユウ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8680,8 +8680,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "エンユウ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8690,8 +8690,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "エンユウ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8700,8 +8700,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "エンユウ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8710,8 +8710,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "エンユウ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8720,8 +8720,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "エンユウ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8730,8 +8730,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "エンユウ",
-   "en": "",
-   "status": "todo",
+   "en": "Enyu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8740,8 +8740,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "カイオウ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8750,8 +8750,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "カイオウ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8760,8 +8760,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "カイオウ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8770,8 +8770,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "カイオウ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8780,8 +8780,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "カイオウ",
-   "en": "",
-   "status": "todo",
+   "en": "Kaio",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8790,8 +8790,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ムシャブカ",
-   "en": "",
-   "status": "todo",
+   "en": "Mushabuka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8800,8 +8800,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ムシャブカ",
-   "en": "",
-   "status": "todo",
+   "en": "Mushabuka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8810,8 +8810,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ムシャブカ",
-   "en": "",
-   "status": "todo",
+   "en": "Mushabuka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8820,8 +8820,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "サムライブカ",
-   "en": "",
-   "status": "todo",
+   "en": "Samuraibuka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8830,8 +8830,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "サムライブカ",
-   "en": "",
-   "status": "todo",
+   "en": "Samuraibuka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8840,8 +8840,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ムシャブカ",
-   "en": "",
-   "status": "todo",
+   "en": "Mushabuka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -8850,8 +8850,8 @@
    "group": 9,
    "box": "boss_name",
    "jp": "ドングウ",
-   "en": "",
-   "status": "todo",
+   "en": "Dongu",
+   "status": "done",
    "notes": ""
   },
   {

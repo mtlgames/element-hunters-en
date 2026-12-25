@@ -17,3 +17,5 @@ D1-D8 come from the owner's standing answers for unattended runs (2026-12-25), n
 | D7 | 2026-12-25 | Saves the user already has | - | None; reach scenes with the debug tool |
 | D8 | 2026-12-25 | Review agent | - | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py`; a harness prompt that names another wins |
 | D9 | 2026-12-25 | Title logo (applying D5, agent's default) | redraw, keep | Keep the Japanese logo: no official English game release, and the logo already reads ELEMENTHUNTERS |
+| D10 | 2026-12-25 | Creature and place names (agent's default) | translate both, romanise both, mix | QEX names stay romanised as in the anime (Dongu, Fuyunoryu); the five areas are translated (Azure Shore), since their archaic Japanese means nothing romanised. 改 = II, 真 = True on Arms |
+| D11 | 2026-12-26 | Unit too wide for its box: 秒 on the play-time line, 36 px (agent's default) | "seconds" with an engine change, "sec" | "sec", like the "g" beside it: a unit symbol, not a shortened word |

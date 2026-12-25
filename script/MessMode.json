@@ -89,8 +89,8 @@
    "group": 0,
    "box": "mode",
    "jp": "ダミーです",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "group": 1,
    "box": "mode",
    "jp": "アームズを作る",
-   "en": "",
-   "status": "todo",
+   "en": "Make Arms",
+   "status": "done",
    "notes": ""
   },
   {
@@ -109,8 +109,8 @@
    "group": 1,
    "box": "mode",
    "jp": "アームズを強化する",
-   "en": "",
-   "status": "todo",
+   "en": "Upgrade Arms",
+   "status": "done",
    "notes": ""
   },
   {
@@ -119,8 +119,8 @@
    "group": 2,
    "box": "mode",
    "jp": "メイクセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Make Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -129,8 +129,8 @@
    "group": 2,
    "box": "mode",
    "jp": "アームズを作ります",
-   "en": "",
-   "status": "todo",
+   "en": "Make Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "group": 2,
    "box": "mode",
    "jp": "バンクにある元素を使って{nl}新しくアームズを作ります",
-   "en": "",
-   "status": "todo",
+   "en": "Use the elements in your bank to{nl}make new Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -149,8 +149,8 @@
    "group": 3,
    "box": "mode",
    "jp": "メイクセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Make Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -159,8 +159,8 @@
    "group": 3,
    "box": "mode",
    "jp": "アームズを強化します",
-   "en": "",
-   "status": "todo",
+   "en": "Upgrade Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "group": 3,
    "box": "mode",
    "jp": "アームズストレージにある{nl}レゾルブポイントがたまった{nl}アームズを強化します",
-   "en": "",
-   "status": "todo",
+   "en": "Upgrade Arms in your Arms Storage{nl}that have built up Resolve Points.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "group": 4,
    "box": "mode",
    "jp": "アームズのそうび",
-   "en": "",
-   "status": "todo",
+   "en": "Equip Arms",
+   "status": "done",
    "notes": ""
   },
   {
@@ -189,8 +189,8 @@
    "group": 4,
    "box": "mode",
    "jp": "アームズのさくじょ",
-   "en": "",
-   "status": "todo",
+   "en": "Delete Arms",
+   "status": "done",
    "notes": ""
   },
   {
@@ -199,8 +199,8 @@
    "group": 4,
    "box": "mode",
    "jp": "アームズの整理",
-   "en": "",
-   "status": "todo",
+   "en": "Organize Arms",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "group": 5,
    "box": "mode",
    "jp": "アームズストレージ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms Storage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -219,8 +219,8 @@
    "group": 5,
    "box": "mode",
    "jp": "アームズをそうびします",
-   "en": "",
-   "status": "todo",
+   "en": "Equip Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -229,8 +229,8 @@
    "group": 5,
    "box": "mode",
    "jp": "ホカンしてあるアームズを{nl}そうびします",
-   "en": "",
-   "status": "todo",
+   "en": "Equip Arms you have in storage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -239,8 +239,8 @@
    "group": 6,
    "box": "mode",
    "jp": "アームズストレージ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms Storage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -249,8 +249,8 @@
    "group": 6,
    "box": "mode",
    "jp": "アームズをさくじょします",
-   "en": "",
-   "status": "todo",
+   "en": "Delete Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -259,8 +259,8 @@
    "group": 6,
    "box": "mode",
    "jp": "ホカンしてあるアームズを{nl}さくじょします",
-   "en": "",
-   "status": "todo",
+   "en": "Delete Arms you have in storage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -269,8 +269,8 @@
    "group": 7,
    "box": "mode",
    "jp": "アームズストレージ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms Storage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -279,8 +279,8 @@
    "group": 7,
    "box": "mode",
    "jp": "アームズを整理します",
-   "en": "",
-   "status": "todo",
+   "en": "Organize Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -289,8 +289,8 @@
    "group": 7,
    "box": "mode",
    "jp": "ホカンしてあるアームズを{nl}整理します",
-   "en": "",
-   "status": "todo",
+   "en": "Organize the Arms you have{nl}in storage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -299,8 +299,8 @@
    "group": 8,
    "box": "mode",
    "jp": "アームズストレージに{nl}空きがありません{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "There's no space left in your{nl}Arms Storage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -309,8 +309,8 @@
    "group": 9,
    "box": "mode",
    "jp": "ストレージインフォ",
-   "en": "",
-   "status": "todo",
+   "en": "Storage Info",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "group": 10,
    "box": "mode",
    "jp": "Lv0より上のアームズ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms above level 0",
+   "status": "done",
    "notes": ""
   },
   {
@@ -329,8 +329,8 @@
    "group": 10,
    "box": "mode",
    "jp": "Lv1より上のアームズ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms above level 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -339,8 +339,8 @@
    "group": 10,
    "box": "mode",
    "jp": "Lv2より上のアームズ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms above level 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "group": 10,
    "box": "mode",
    "jp": "Lv3より上のアームズ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms above level 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "group": 10,
    "box": "mode",
    "jp": "Lv4より上のアームズ",
-   "en": "",
-   "status": "todo",
+   "en": "Arms above level 4",
+   "status": "done",
    "notes": ""
   },
   {
@@ -369,8 +369,8 @@
    "group": 11,
    "box": "mode",
    "jp": "ダミー",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -379,8 +379,8 @@
    "group": 12,
    "box": "mode",
    "jp": "×{num}本",
-   "en": "",
-   "status": "todo",
+   "en": "×{num}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -389,8 +389,8 @@
    "group": 13,
    "box": "mode",
    "jp": "周期表セレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Periodic Table Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -399,8 +399,8 @@
    "group": 13,
    "box": "mode",
    "jp": "元素セレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Element Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -409,8 +409,8 @@
    "group": 13,
    "box": "mode",
    "jp": "レベルセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Level Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -419,8 +419,8 @@
    "group": 13,
    "box": "mode",
    "jp": "さくせいかくにん",
-   "en": "",
-   "status": "todo",
+   "en": "Confirm Creation",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "group": 13,
    "box": "mode",
    "jp": "ストレージセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Storage Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -439,8 +439,8 @@
    "group": 13,
    "box": "mode",
    "jp": "アームズセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Arms Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -449,8 +449,8 @@
    "group": 13,
    "box": "mode",
    "jp": "そうびかくにん",
-   "en": "",
-   "status": "todo",
+   "en": "Confirm Equipment",
+   "status": "done",
    "notes": ""
   },
   {
@@ -459,8 +459,8 @@
    "group": 13,
    "box": "mode",
    "jp": "さくじょかくにん",
-   "en": "",
-   "status": "todo",
+   "en": "Confirm Deletion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -469,8 +469,8 @@
    "group": 13,
    "box": "mode",
    "jp": "リザルト",
-   "en": "",
-   "status": "todo",
+   "en": "Results",
+   "status": "done",
    "notes": ""
   },
   {
@@ -479,8 +479,8 @@
    "group": 13,
    "box": "mode",
    "jp": "セットかくにん",
-   "en": "",
-   "status": "todo",
+   "en": "Confirm Set",
+   "status": "done",
    "notes": ""
   },
   {
@@ -489,8 +489,8 @@
    "group": 14,
    "box": "mode",
    "jp": "アームズを新しく作ります",
-   "en": "",
-   "status": "todo",
+   "en": "Make new Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -499,8 +499,8 @@
    "group": 14,
    "box": "mode",
    "jp": "アームズを強化します",
-   "en": "",
-   "status": "todo",
+   "en": "Upgrade Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -509,8 +509,8 @@
    "group": 14,
    "box": "mode",
    "jp": "持っているアームズをそうびします",
-   "en": "",
-   "status": "todo",
+   "en": "Equip Arms you own.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -519,8 +519,8 @@
    "group": 14,
    "box": "mode",
    "jp": "持っているアームズをさくじょします",
-   "en": "",
-   "status": "todo",
+   "en": "Delete Arms you own.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,8 +529,8 @@
    "group": 14,
    "box": "mode",
    "jp": "持っているアームズを整理します",
-   "en": "",
-   "status": "todo",
+   "en": "Organize the Arms you own.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "group": 14,
    "box": "mode",
    "jp": "元素をエレバイルにセットします",
-   "en": "",
-   "status": "todo",
+   "en": "Set elements in your Elebile.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "group": 14,
    "box": "mode",
    "jp": "元素をエレバイルにセットしました",
-   "en": "",
-   "status": "todo",
+   "en": "Elements set in your Elebile.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "group": 15,
    "box": "mode",
    "jp": "新しく作るメイン元素を{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the main element for{nl}your new Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -569,8 +569,8 @@
    "group": 15,
    "box": "mode",
    "jp": "新しく作るアームズのメイン元素を{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the main element for{nl}your new Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -579,8 +579,8 @@
    "group": 15,
    "box": "mode",
    "jp": "作りたい元素Lvをえらんでください{nl}元素Lvが高いほど強いアームズが{nl}作れます",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the element level you want to{nl}use. The higher the element level, the{nl}stronger the Arms you can make.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -589,8 +589,8 @@
    "group": 15,
    "box": "mode",
    "jp": "このアームズを作ります{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Make these Arms? Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -599,8 +599,8 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをつけるための{nl}アームズのストレージを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the storage holding the Arms{nl}to use for attaching an Ability.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -609,8 +609,8 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}Lv2より上のアームズを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to use for adding an{nl}Ability. Choose Arms above level 2.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -619,8 +619,8 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}Lv3より上のアームズを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to use for adding an{nl}Ability. Choose Arms above level 3.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -629,8 +629,8 @@
    "group": 15,
    "box": "mode",
    "jp": "アームズを作ったことにより{nl}以下のことが起きました",
-   "en": "",
-   "status": "todo",
+   "en": "Making the Arms had the{nl}following results.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -639,8 +639,8 @@
    "group": 15,
    "box": "mode",
    "jp": "作ったアームズを{nl}すぐにそうびしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Equip the Arms you made right away?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "group": 15,
    "box": "mode",
    "jp": "強化するアームズのストレージを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the storage holding the Arms{nl}to upgrade.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -659,8 +659,8 @@
    "group": 15,
    "box": "mode",
    "jp": "強化したいアームズをえらんで{nl}ください{nl}元素Lvが高いほど強いアームズが{nl}作れます",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms you want to{nl}upgrade. The higher the{nl}element level, the stronger the{nl}Arms you can make.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -669,8 +669,8 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}ストレージをえらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to use for adding an{nl}Ability. Choose a storage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -679,8 +679,8 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}Lv2より上のアームズを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to use for adding an{nl}Ability. Choose Arms above level 2.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -689,8 +689,8 @@
    "group": 15,
    "box": "mode",
    "jp": "元素を使って{nl}このアームズを強化します{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Use elements to upgrade these Arms?{nl}Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -699,8 +699,8 @@
    "group": 15,
    "box": "mode",
    "jp": "元素とアームズを使って{nl}このアームズを強化します{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Use elements and Arms to upgrade{nl}these Arms? Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -709,8 +709,8 @@
    "group": 15,
    "box": "mode",
    "jp": "アームズを強化したことにより{nl}以下のことが起きました",
-   "en": "",
-   "status": "todo",
+   "en": "Upgrading the Arms had the{nl}following results.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -719,8 +719,8 @@
    "group": 15,
    "box": "mode",
    "jp": "強化したアームズを{nl}すぐにそうびしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Equip the upgraded Arms right away?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -729,8 +729,8 @@
    "group": 15,
    "box": "mode",
    "jp": "そうびするアームズの{nl}ストレージをえらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the storage holding the{nl}Arms to equip.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "group": 15,
    "box": "mode",
    "jp": "そうびするアームズを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to equip.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -749,8 +749,8 @@
    "group": 15,
    "box": "mode",
    "jp": "せんたくしたアームズを{nl}そうびしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Equip the selected Arms?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "group": 15,
    "box": "mode",
    "jp": "さくじょするアームズの{nl}ストレージをえらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the storage holding the Arms{nl}to delete.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "group": 15,
    "box": "mode",
    "jp": "さくじょするアームズを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to delete.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -779,8 +779,8 @@
    "group": 15,
    "box": "mode",
    "jp": "せんたくしたアームズを{nl}さくじょしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Delete the selected Arms?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -789,8 +789,8 @@
    "group": 15,
    "box": "mode",
    "jp": "整理するアームズの{nl}ストレージをえらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the storage holding the Arms{nl}to organize.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -799,8 +799,8 @@
    "group": 15,
    "box": "mode",
    "jp": "整理するアームズを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to organize.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -809,8 +809,8 @@
    "group": 15,
    "box": "mode",
    "jp": "いれかえるアームズの{nl}ストレージをえらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the storage holding the Arms{nl}to swap with.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -819,8 +819,8 @@
    "group": 15,
    "box": "mode",
    "jp": "いれかえるアームズを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the Arms to swap with.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -829,8 +829,8 @@
    "group": 15,
    "box": "mode",
    "jp": "セットする元素をえらんで{nl}ください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the element to set.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -839,8 +839,8 @@
    "group": 15,
    "box": "mode",
    "jp": "{num}コ目にセットする元素を{nl}えらんでください{nl}{nl}セットする元素のじゅんばんは{nl}元素をキュウシュウする時と同じです",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the element to set in slot{nl}{num}.{nl}{nl}Elements are set in the same order as{nl}when you absorb them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -849,8 +849,8 @@
    "group": 15,
    "box": "mode",
    "jp": "{num}コ目はこれでよろしいですか？{nl}またＳＴＡＲＴボタンをおすと{nl}{num}コ目までをセットして{nl}おわらせることができます",
-   "en": "",
-   "status": "todo",
+   "en": "Is this OK for slot {num}? You can{nl}also press START to set the elements{nl}up to slot {num} and finish.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -859,8 +859,8 @@
    "group": 15,
    "box": "mode",
    "jp": "セットした元素はエレバイルの{nl}コンバインでかくにんすることが{nl}できます",
-   "en": "",
-   "status": "todo",
+   "en": "You can check the elements you have{nl}set under Combine on your Elebile.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "group": 16,
    "box": "mode",
    "jp": "・元素Lvがアップしました",
-   "en": "",
-   "status": "todo",
+   "en": "- The element level went up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -879,8 +879,8 @@
    "group": 16,
    "box": "mode",
    "jp": "・アームズを作ったことにより{nl}　ミッションがついかされました",
-   "en": "",
-   "status": "todo",
+   "en": "- New missions were added for{nl}making Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -899,8 +899,8 @@
    "group": 17,
    "box": "mode",
    "jp": "この元素はまだ入手していません",
-   "en": "",
-   "status": "todo",
+   "en": "You haven't obtained this{nl}element yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -909,8 +909,8 @@
    "group": 17,
    "box": "mode",
    "jp": "元素レベルがたりないため{nl}アームズを作ることができません",
-   "en": "",
-   "status": "todo",
+   "en": "Your element level is too low to make{nl}these Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,8 +919,8 @@
    "group": 17,
    "box": "mode",
    "jp": "この元素を入手していないため{nl}アームズを強化することができません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't upgrade the Arms because{nl}you haven't obtained this element.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "group": 17,
    "box": "mode",
    "jp": "元素レベルまたはレゾルブポイントが{nl}たりないため　アームズを{nl}強化することができません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't upgrade the Arms because{nl}your element level or Resolve Points{nl}are too low.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -939,8 +939,8 @@
    "group": 17,
    "box": "mode",
    "jp": "元素が足りていません{nl}レシピリストで足りていない元素を{nl}かくにんしてみてください",
-   "en": "",
-   "status": "todo",
+   "en": "You don't have enough elements.{nl}Check the recipe list to see which{nl}ones you need.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -949,8 +949,8 @@
    "group": 17,
    "box": "mode",
    "jp": "ストレージがいっぱいです",
-   "en": "",
-   "status": "todo",
+   "en": "The storage is full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -959,8 +959,8 @@
    "group": 17,
    "box": "mode",
    "jp": "空のストレージはえらべません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't choose an empty storage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -969,8 +969,8 @@
    "group": 17,
    "box": "mode",
    "jp": "アームズがありません",
-   "en": "",
-   "status": "todo",
+   "en": "There are no Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "group": 17,
    "box": "mode",
    "jp": "ポストにストックされています{nl}ポストのストックから外してください",
-   "en": "",
-   "status": "todo",
+   "en": "These are stored in the Mailbox.{nl}Remove them from the Mailbox first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -989,8 +989,8 @@
    "group": 17,
    "box": "mode",
    "jp": "そうび中のアームズは強化に{nl}使えません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't use equipped Arms for{nl}an upgrade.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -999,8 +999,8 @@
    "group": 17,
    "box": "mode",
    "jp": "そうび中のアームズは{nl}さくじょできません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't delete equipped Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1009,8 +1009,8 @@
    "group": 17,
    "box": "mode",
    "jp": "そうび中のアームズは{nl}整理できません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't organize equipped Arms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1019,8 +1019,8 @@
    "group": 17,
    "box": "mode",
    "jp": "そのアームズはすでに{nl}せんたくされています",
-   "en": "",
-   "status": "todo",
+   "en": "Those Arms are already selected.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1029,8 +1029,8 @@
    "group": 17,
    "box": "mode",
    "jp": "アームズのレベルが足りておらず{nl}アビリティについかすることが{nl}できません",
-   "en": "",
-   "status": "todo",
+   "en": "These Arms are too low-level to use{nl}for adding an Ability.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1039,8 +1039,8 @@
    "group": 17,
    "box": "mode",
    "jp": "このアームズはレベル４まで{nl}強化しています{nl}これ以上アームズを{nl}強化することができません",
-   "en": "",
-   "status": "todo",
+   "en": "These Arms have been upgraded to{nl}level 4. They can't be upgraded{nl}any further.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1049,8 +1049,8 @@
    "group": 17,
    "box": "mode",
    "jp": "ハンターランクが足りておらず{nl}アームズを作ることができません{nl}（今のランクは{rank}です）",
-   "en": "",
-   "status": "todo",
+   "en": "Your Hunter Rank is too low to{nl}make these Arms. (Your current{nl}rank is {rank}.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1059,8 +1059,8 @@
    "group": 17,
    "box": "mode",
    "jp": "元素が０ｇだと{nl}エレバイルにセットすることが{nl}できません",
-   "en": "",
-   "status": "todo",
+   "en": "You can't set an element in your{nl}Elebile when you have 0g of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1069,8 +1069,8 @@
    "group": 18,
    "box": "mode",
    "jp": "ミッションインフォ",
-   "en": "",
-   "status": "todo",
+   "en": "Mission Info",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1079,8 +1079,8 @@
    "group": 19,
    "box": "mode",
    "jp": "分",
-   "en": "",
-   "status": "todo",
+   "en": "min",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "group": 20,
    "box": "mode",
    "jp": "クリア回数",
-   "en": "",
-   "status": "todo",
+   "en": "Times Cleared",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1099,8 +1099,8 @@
    "group": 20,
    "box": "mode",
    "jp": "回",
-   "en": "",
-   "status": "todo",
+   "en": "times",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1109,8 +1109,8 @@
    "group": 20,
    "box": "mode",
    "jp": "さいそくタイム",
-   "en": "",
-   "status": "todo",
+   "en": "Best Time",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1179,8 +1179,8 @@
    "group": 23,
    "box": "mode",
    "jp": "クエストセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Quest Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1189,8 +1189,8 @@
    "group": 23,
    "box": "mode",
    "jp": "ミッションをせんたくします{nl}{nl}出動するネガアースの行き先を{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Select a mission.{nl}{nl}Choose your destination in{nl}Nega Earth.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "group": 23,
    "box": "mode",
    "jp": "トレーニングセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Training Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1209,8 +1209,8 @@
    "group": 23,
    "box": "mode",
    "jp": "ミッションをせんたくします{nl}{nl}トレーニングを行うエリアを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Select a mission.{nl}{nl}Choose the area to do your{nl}Training in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1219,8 +1219,8 @@
    "group": 24,
    "box": "mode",
    "jp": "クエストセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Quest Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1229,8 +1229,8 @@
    "group": 24,
    "box": "mode",
    "jp": "ミッションをせんたくします{nl}{nl}活動を行なうクエストを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Select a mission.{nl}{nl}Choose the quest to take on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1239,8 +1239,8 @@
    "group": 24,
    "box": "mode",
    "jp": "トレーニングセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Training Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1249,8 +1249,8 @@
    "group": 24,
    "box": "mode",
    "jp": "ミッションをせんたくします{nl}{nl}活動を行なうトレーニングを{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Select a mission.{nl}{nl}Choose the Training to take on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1259,8 +1259,8 @@
    "group": 25,
    "box": "mode",
    "jp": "とうろくかくにん",
-   "en": "",
-   "status": "todo",
+   "en": "Confirm Registration",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1269,8 +1269,8 @@
    "group": 25,
    "box": "mode",
    "jp": "ミッションをとうろくします{nl}{nl}これでよろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Registering this mission.{nl}{nl}Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1279,8 +1279,8 @@
    "group": 25,
    "box": "mode",
    "jp": "トレーニングセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Training Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1289,8 +1289,8 @@
    "group": 25,
    "box": "mode",
    "jp": "トレーニングをとうろくします{nl}{nl}これでよろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Registering this Training.{nl}{nl}Is that OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1299,8 +1299,8 @@
    "group": 26,
    "box": "mode",
    "jp": "エリア0「コロニー」",
-   "en": "",
-   "status": "todo",
+   "en": "Area 0: Colony",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "group": 26,
    "box": "mode",
    "jp": "エリア1「アオキ　ミズベ」",
-   "en": "",
-   "status": "todo",
+   "en": "Area 1: Azure Shore",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1319,8 +1319,8 @@
    "group": 26,
    "box": "mode",
    "jp": "エリア2「ミドリ　モユ　チ」",
-   "en": "",
-   "status": "todo",
+   "en": "Area 2: Verdant Land",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1329,8 +1329,8 @@
    "group": 26,
    "box": "mode",
    "jp": "エリア3「アカキ　イワネ」",
-   "en": "",
-   "status": "todo",
+   "en": "Area 3: Crimson Crag",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1339,8 +1339,8 @@
    "group": 26,
    "box": "mode",
    "jp": "エリア4「トコヨ　ノ　シマ」",
-   "en": "",
-   "status": "todo",
+   "en": "Area 4: Eternal Isle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1349,8 +1349,8 @@
    "group": 26,
    "box": "mode",
    "jp": "エリア5「イテツキ　バショ」",
-   "en": "",
-   "status": "todo",
+   "en": "Area 5: Frozen Reach",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1359,8 +1359,8 @@
    "group": 26,
    "box": "mode",
    "jp": "11次元",
-   "en": "",
-   "status": "todo",
+   "en": "11th Dimension",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1369,8 +1369,8 @@
    "group": 27,
    "box": "mode",
    "jp": "コロニー",
-   "en": "",
-   "status": "todo",
+   "en": "Colony",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1379,8 +1379,8 @@
    "group": 27,
    "box": "mode",
    "jp": "アオキ　ミズベ",
-   "en": "",
-   "status": "todo",
+   "en": "Azure Shore",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1389,8 +1389,8 @@
    "group": 27,
    "box": "mode",
    "jp": "ミドリ　モユ　チ",
-   "en": "",
-   "status": "todo",
+   "en": "Verdant Land",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1399,8 +1399,8 @@
    "group": 27,
    "box": "mode",
    "jp": "アカキ　イワネ",
-   "en": "",
-   "status": "todo",
+   "en": "Crimson Crag",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1409,8 +1409,8 @@
    "group": 27,
    "box": "mode",
    "jp": "トコヨ　ノ　シマ",
-   "en": "",
-   "status": "todo",
+   "en": "Eternal Isle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,8 +1419,8 @@
    "group": 27,
    "box": "mode",
    "jp": "イテツキ　バショ",
-   "en": "",
-   "status": "todo",
+   "en": "Frozen Reach",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1429,8 +1429,8 @@
    "group": 27,
    "box": "mode",
    "jp": "11次元",
-   "en": "",
-   "status": "todo",
+   "en": "11th Dimension",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1439,8 +1439,8 @@
    "group": 28,
    "box": "mode",
    "jp": "ハンターレポート",
-   "en": "",
-   "status": "todo",
+   "en": "Hunter Report",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1449,8 +1449,8 @@
    "group": 28,
    "box": "mode",
    "jp": "今回の活動をほうこくします{nl}{nl}ミッションでのあなたの行動を{nl}ほうこくします",
-   "en": "",
-   "status": "todo",
+   "en": "Here's the report on this activity.{nl}{nl}It covers your actions during the{nl}mission.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1459,8 +1459,8 @@
    "group": 29,
    "box": "mode",
    "jp": "エレメントレポート",
-   "en": "",
-   "status": "todo",
+   "en": "Element Report",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1469,8 +1469,8 @@
    "group": 29,
    "box": "mode",
    "jp": "今回の活動をほうこくします{nl}{nl}ミッションにてカイシュウした{nl}元素をほうこくします",
-   "en": "",
-   "status": "todo",
+   "en": "Here's the report on this activity.{nl}{nl}It covers the elements you collected{nl}during the mission.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1479,8 +1479,8 @@
    "group": 30,
    "box": "mode",
    "jp": "インフォメーション",
-   "en": "",
-   "status": "todo",
+   "en": "Information",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1489,8 +1489,8 @@
    "group": 30,
    "box": "mode",
    "jp": "今回の活動をほうこくします{nl}{nl}ミッションをおこなったことにより{nl}ほうこくがあります",
-   "en": "",
-   "status": "todo",
+   "en": "Here's the report on this activity.{nl}{nl}You have updates from the mission.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1499,8 +1499,8 @@
    "group": 31,
    "box": "mode",
    "jp": "インフォメーション",
-   "en": "",
-   "status": "todo",
+   "en": "Information",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1509,8 +1509,8 @@
    "group": 31,
    "box": "mode",
    "jp": "たいき中です{nl}{nl}チームメイトが{nl}ミッションレポートを{nl}かくにんしています{nl}しばらくおまちください",
-   "en": "",
-   "status": "todo",
+   "en": "Waiting. Your teammates are{nl}checking their Mission Reports.{nl}Please wait a moment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,8 +1519,8 @@
    "group": 32,
    "box": "mode",
    "jp": "ガイド",
-   "en": "",
-   "status": "todo",
+   "en": "Guide",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1529,8 +1529,8 @@
    "group": 33,
    "box": "mode",
    "jp": "レポートインフォ",
-   "en": "",
-   "status": "todo",
+   "en": "Report Info",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1549,8 +1549,8 @@
    "group": 35,
    "box": "mode",
    "jp": "クリア",
-   "en": "",
-   "status": "todo",
+   "en": "Clear",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1559,8 +1559,8 @@
    "group": 36,
    "box": "mode",
    "jp": "シッパイ",
-   "en": "",
-   "status": "todo",
+   "en": "Failed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,8 +1649,8 @@
    "group": 41,
    "box": "mode",
    "jp": "コンバイン数        ×{num}回",
-   "en": "",
-   "status": "todo",
+   "en": "Combines                         ×{num}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1659,8 +1659,8 @@
    "group": 41,
    "box": "mode",
    "jp": "ダウン数            ×{num}回",
-   "en": "",
-   "status": "todo",
+   "en": "Downs                              ×{num}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1669,8 +1669,8 @@
    "group": 41,
    "box": "mode",
    "jp": "CCコンボ数          ×{num}回",
-   "en": "",
-   "status": "todo",
+   "en": "CC Combos                       ×{num}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1679,8 +1679,8 @@
    "group": 42,
    "box": "mode",
    "jp": "・新ミッションがついかされました",
-   "en": "",
-   "status": "todo",
+   "en": "- New missions were added.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1689,8 +1689,8 @@
    "group": 43,
    "box": "mode",
    "jp": "・ハンターランクがアップしました",
-   "en": "",
-   "status": "todo",
+   "en": "- Your Hunter Rank went up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1699,8 +1699,8 @@
    "group": 43,
    "box": "mode",
    "jp": "・新エリアがついかされました",
-   "en": "",
-   "status": "todo",
+   "en": "- A new area was added.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1709,8 +1709,8 @@
    "group": 44,
    "box": "mode",
    "jp": "・レゾルブポイントがたまりました",
-   "en": "",
-   "status": "todo",
+   "en": "- Resolve Points have built up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1719,8 +1719,8 @@
    "group": 45,
    "box": "mode",
    "jp": "×{num}g",
-   "en": "",
-   "status": "todo",
+   "en": "×{num}g",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1929,8 +1929,8 @@
    "group": 50,
    "box": "mode",
    "jp": "一字消す",
-   "en": "",
-   "status": "todo",
+   "en": "Delete",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1939,8 +1939,8 @@
    "group": 51,
    "box": "mode",
    "jp": "スペース",
-   "en": "",
-   "status": "todo",
+   "en": "Space",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1949,8 +1949,8 @@
    "group": 52,
    "box": "mode",
    "jp": "決定",
-   "en": "",
-   "status": "todo",
+   "en": "OK",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1959,8 +1959,8 @@
    "group": 53,
    "box": "mode",
    "jp": "あ",
-   "en": "",
-   "status": "todo",
+   "en": "abc",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1969,8 +1969,8 @@
    "group": 54,
    "box": "mode",
    "jp": "ア",
-   "en": "",
-   "status": "todo",
+   "en": "ABC",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1979,8 +1979,8 @@
    "group": 55,
    "box": "mode",
    "jp": "ａ/１",
-   "en": "",
-   "status": "todo",
+   "en": "a/1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1989,8 +1989,8 @@
    "group": 56,
    "box": "mode",
    "jp": "Ａ/１",
-   "en": "",
-   "status": "todo",
+   "en": "A/1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1999,8 +1999,8 @@
    "group": 57,
    "box": "mode",
    "jp": "レン",
-   "en": "",
-   "status": "todo",
+   "en": "Ren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2009,8 +2009,8 @@
    "group": 58,
    "box": "mode",
    "jp": "あなたのネーム（名前）を{nl}入力してください",
-   "en": "",
-   "status": "todo",
+   "en": "Please enter your name.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2019,8 +2019,8 @@
    "group": 59,
    "box": "mode",
    "jp": "このネーム（名前）で{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Is this name OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2029,8 +2029,8 @@
    "group": 60,
    "box": "mode",
    "jp": "あなたのイメージじょうほうを{nl}トウロクしてください",
-   "en": "",
-   "status": "todo",
+   "en": "Please register your appearance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2039,8 +2039,8 @@
    "group": 61,
    "box": "mode",
    "jp": "このイメージじょうほうで{nl}よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Is this appearance OK?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2049,8 +2049,8 @@
    "group": 62,
    "box": "mode",
    "jp": "コードセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Code Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2059,8 +2059,8 @@
    "group": 63,
    "box": "mode",
    "jp": "コードをとうろくします{nl}{nl}とうろくにひつような元素を{nl}えらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Register a code.{nl}{nl}Choose the elements needed to{nl}register it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2069,8 +2069,8 @@
    "group": 64,
    "box": "mode",
    "jp": "×　g",
-   "en": "",
-   "status": "todo",
+   "en": "×　g",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2079,8 +2079,8 @@
    "group": 64,
    "box": "mode",
    "jp": "を入手しました",
-   "en": "",
-   "status": "todo",
+   "en": "obtained.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2089,8 +2089,8 @@
    "group": 65,
    "box": "mode",
    "jp": "ミッション No{num}",
-   "en": "",
-   "status": "todo",
+   "en": "Mission No. {num}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2099,8 +2099,8 @@
    "group": 65,
    "box": "mode",
    "jp": "がえらべるようになりました",
-   "en": "",
-   "status": "todo",
+   "en": "is now available.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2109,8 +2109,8 @@
    "group": 66,
    "box": "mode",
    "jp": "コードエラー{nl}{nl}そのコードはまちがっています{nl}ひつような元素を{nl}えらびなおしてください",
-   "en": "",
-   "status": "todo",
+   "en": "Code Error{nl}{nl}That code is incorrect. Please{nl}choose the required elements again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2119,8 +2119,8 @@
    "group": 67,
    "box": "mode",
    "jp": "コードエラー{nl}{nl}そのコードは{nl}すでにとうろくされています",
-   "en": "",
-   "status": "todo",
+   "en": "Code Error{nl}{nl}That code is already registered.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2199,8 +2199,8 @@
    "group": 70,
    "box": "mode",
    "jp": "チームけっせい",
-   "en": "",
-   "status": "todo",
+   "en": "Form Team",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2209,8 +2209,8 @@
    "group": 70,
    "box": "mode",
    "jp": "チームメイトをさがしています",
-   "en": "",
-   "status": "todo",
+   "en": "Looking for teammates.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2219,8 +2219,8 @@
    "group": 70,
    "box": "mode",
    "jp": "メンバーが集まったら{nl}「ＯＫ」をタッチしてください",
-   "en": "",
-   "status": "todo",
+   "en": "When the members have gathered,{nl}touch \"OK\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2229,8 +2229,8 @@
    "group": 71,
    "box": "mode",
    "jp": "リーダーセレクト",
-   "en": "",
-   "status": "todo",
+   "en": "Leader Select",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2239,8 +2239,8 @@
    "group": 71,
    "box": "mode",
    "jp": "リーダーをせんたくします",
-   "en": "",
-   "status": "todo",
+   "en": "Select a leader.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2249,8 +2249,8 @@
    "group": 71,
    "box": "mode",
    "jp": "チームメイトとして{nl}さんかしたい{nl}リーダーをえらんでください",
-   "en": "",
-   "status": "todo",
+   "en": "Choose the leader you want to join{nl}as a teammate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2259,8 +2259,8 @@
    "group": 72,
    "box": "mode",
    "jp": "チームけっせい",
-   "en": "",
-   "status": "todo",
+   "en": "Form Team",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2269,8 +2269,8 @@
    "group": 72,
    "box": "mode",
    "jp": "たいき中です",
-   "en": "",
-   "status": "todo",
+   "en": "Waiting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2279,8 +2279,8 @@
    "group": 72,
    "box": "mode",
    "jp": "リーダーが{nl}出動するメンバーを集めています{nl}しばらくお待ちください",
-   "en": "",
-   "status": "todo",
+   "en": "The leader is gathering members to{nl}head out. Please wait a moment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2289,8 +2289,8 @@
    "group": 73,
    "box": "mode",
    "jp": "エラー",
-   "en": "",
-   "status": "todo",
+   "en": "Error",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,8 +2299,8 @@
    "group": 73,
    "box": "mode",
    "jp": "つうしんエラー発生{nl}{nl}つうしんエラーによって{nl}ＤＳワイヤレスつうしんが{nl}せつだんされました",
-   "en": "",
-   "status": "todo",
+   "en": "Connection Error{nl}{nl}DS Wireless was disconnected{nl}because of a connection error.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2309,8 +2309,8 @@
    "group": 74,
    "box": "mode",
    "jp": "こうかんしていた{nl}元素やアームズは{nl}元のプレイヤーにもどされます",
-   "en": "",
-   "status": "todo",
+   "en": "Any elements or Arms being{nl}swapped will be returned to their{nl}original players.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2319,8 +2319,8 @@
    "group": 75,
    "box": "mode",
    "jp": "データをロードできませんでした{nl}でんげんをきって{nl}カードをさしこみなおしてください",
-   "en": "",
-   "status": "todo",
+   "en": "The data could not be loaded. Turn{nl}off the power and reinsert the{nl}Game Card.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2329,8 +2329,8 @@
    "group": 76,
    "box": "mode",
    "jp": "チームけっせい",
-   "en": "",
-   "status": "todo",
+   "en": "Form Team",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2339,8 +2339,8 @@
    "group": 76,
    "box": "mode",
    "jp": "エントリーにんずうオーバー",
-   "en": "",
-   "status": "todo",
+   "en": "Entry Limit Reached",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2349,8 +2349,8 @@
    "group": 76,
    "box": "mode",
    "jp": "チームにさんかできませんでした{nl}Ｂボタンをおすと{nl}リーダーセレクトへもどります",
-   "en": "",
-   "status": "todo",
+   "en": "You couldn't join the team. Press the{nl}B Button to return to Leader Select.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2359,8 +2359,8 @@
    "group": 77,
    "box": "mode",
    "jp": "チームけっせい",
-   "en": "",
-   "status": "todo",
+   "en": "Form Team",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2369,8 +2369,8 @@
    "group": 77,
    "box": "mode",
    "jp": "エントリーがしゅうりょう",
-   "en": "",
-   "status": "todo",
+   "en": "Entry Closed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2379,8 +2379,8 @@
    "group": 77,
    "box": "mode",
    "jp": "チームにさんかできませんでした{nl}Ｂボタンをおすと{nl}リーダーセレクトへもどります",
-   "en": "",
-   "status": "todo",
+   "en": "You couldn't join the team. Press the{nl}B Button to return to Leader Select.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2389,8 +2389,8 @@
    "group": 78,
    "box": "mode",
    "jp": "チームけっせい",
-   "en": "",
-   "status": "todo",
+   "en": "Form Team",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2399,8 +2399,8 @@
    "group": 78,
    "box": "mode",
    "jp": "エントリーしっぱい",
-   "en": "",
-   "status": "todo",
+   "en": "Entry Failed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2409,8 +2409,8 @@
    "group": 78,
    "box": "mode",
    "jp": "チームにさんかできませんでした{nl}Ｂボタンをおすと{nl}リーダーセレクトへもどります",
-   "en": "",
-   "status": "todo",
+   "en": "You couldn't join the team. Press the{nl}B Button to return to Leader Select.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2419,8 +2419,8 @@
    "group": 79,
    "box": "mode",
    "jp": "チームけっせい",
-   "en": "",
-   "status": "todo",
+   "en": "Form Team",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2429,8 +2429,8 @@
    "group": 79,
    "box": "mode",
    "jp": "チームかいさん",
-   "en": "",
-   "status": "todo",
+   "en": "Team Disbanded",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2439,8 +2439,8 @@
    "group": 79,
    "box": "mode",
    "jp": "チームがかいさんされました{nl}Ｂボタンをおすと{nl}リーダーセレクトへもどります",
-   "en": "",
-   "status": "todo",
+   "en": "The team was disbanded. Press the B{nl}Button to return to Leader Select.",
+   "status": "done",
    "notes": ""
   }
  ]
