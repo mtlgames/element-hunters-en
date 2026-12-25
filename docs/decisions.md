@@ -16,3 +16,4 @@ D1-D8 come from the owner's standing answers for unattended runs (2026-12-25), n
 | D6 | 2026-12-25 | Specs and plans | need approval, pre-approved | Pre-approved; every checkpoint too. Never create a GitHub release or change the repo's visibility |
 | D7 | 2026-12-25 | Saves the user already has | - | None; reach scenes with the debug tool |
 | D8 | 2026-12-25 | Review agent | - | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py`; a harness prompt that names another wins |
+| D9 | 2026-12-25 | Title logo (applying D5, agent's default) | redraw, keep | Keep the Japanese logo: no official English game release, and the logo already reads ELEMENTHUNTERS |

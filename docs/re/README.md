@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| text.md | files, encoding, string tables, control codes, fonts | container verified; control codes guessed |
+| graphics.md | formats and the graphics-text survey | formats verified; readings unverified |
+| prior-work.md | earlier fan patch, official names | from web pages |
