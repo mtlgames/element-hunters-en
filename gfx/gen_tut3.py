@@ -134,12 +134,16 @@ clear(n, (32, 83, 66, 9), 31)
 text(n, (33, 84, 66, 8), 'Guide Messages', 'lc8', TAB, None, 'l')
 clear(n, (37, 94, 55, 2), 100)
 clear(n, (37, 96, 55, 10), (24, 120, 200))
+clear(n, (34, 99, 61, 16), (24, 120, 200))  # taller pill: the English takes two lines
+clear(n, (36, 115, 57, 1), (72, 168, 248))
 text(n, (35, 96, 60, 19), 'Chemical|Change!', 'lc8', BADGE_BLUE, DARK, 'c')
 for y, arrow, words, x, w in ((95, 156, 'Electrify', 95, 60), (112, 166, 'Cool', 96, 68), (129, 144, 'Oxidize', 80, 62),
                               (146, 144, 'Heat', 80, 62), (163, 162, 'Crystallize', 80, 82)):
     clear(n, (104, y - 1, arrow - 105, 14 if y < 163 else 13), 100)
     text(n, (x, y, w, 13), words, 'lc12', BLUE, DARK, 'r')
 clear(n, (34, 176, 64, 9), 32)
+clear(n, (38, 177, 52, 1), (192, 48, 72))  # the red pill, cut off by the screen edge
+clear(n, (36, 178, 56, 7), (192, 48, 72))
 text(n, (34, 176, 62, 9), 'Chance!', 'lc8', RED, DARK, 'c')
 clear(n, (103, 176, 112, 9), 100)
 text(n, (102, 176, 116, 9), 'Chemical Clash', 'lc8', BLUE, DARK, 'l')

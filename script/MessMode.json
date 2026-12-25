@@ -589,7 +589,7 @@
    "group": 15,
    "box": "mode",
    "jp": "このアームズを作ります{nl}よろしいですか？",
-   "en": "Make these Arms? Is that OK?",
+   "en": "Make these Arms?",
    "status": "done",
    "notes": ""
   },
@@ -609,7 +609,7 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}Lv2より上のアームズを{nl}えらんでください",
-   "en": "Choose the Arms to use for adding an{nl}Ability. Choose Arms above level 2.",
+   "en": "Next, you'll choose the Arms to add{nl}an Ability. Choose Arms above level 2.",
    "status": "done",
    "notes": ""
   },
@@ -619,7 +619,7 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}Lv3より上のアームズを{nl}えらんでください",
-   "en": "Choose the Arms to use for adding an{nl}Ability. Choose Arms above level 3.",
+   "en": "Next, you'll choose the Arms to add{nl}an Ability. Choose Arms above level 3.",
    "status": "done",
    "notes": ""
   },
@@ -669,7 +669,7 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}ストレージをえらんでください",
-   "en": "Choose the Arms to use for adding an{nl}Ability. Choose a storage.",
+   "en": "Next, you'll choose the Arms to add{nl}an Ability. Choose a storage.",
    "status": "done",
    "notes": ""
   },
@@ -679,7 +679,7 @@
    "group": 15,
    "box": "mode",
    "jp": "アビリティをついかするための{nl}アームズをえらびます{nl}Lv2より上のアームズを{nl}えらんでください",
-   "en": "Choose the Arms to use for adding an{nl}Ability. Choose Arms above level 2.",
+   "en": "Next, you'll choose the Arms to add{nl}an Ability. Choose Arms above level 2.",
    "status": "done",
    "notes": ""
   },
@@ -689,7 +689,7 @@
    "group": 15,
    "box": "mode",
    "jp": "元素を使って{nl}このアームズを強化します{nl}よろしいですか？",
-   "en": "Use elements to upgrade these Arms?{nl}Is that OK?",
+   "en": "Use elements to upgrade these Arms?",
    "status": "done",
    "notes": ""
   },
@@ -699,7 +699,7 @@
    "group": 15,
    "box": "mode",
    "jp": "元素とアームズを使って{nl}このアームズを強化します{nl}よろしいですか？",
-   "en": "Use elements and Arms to upgrade{nl}these Arms? Is that OK?",
+   "en": "Use elements and Arms to upgrade{nl}these Arms?",
    "status": "done",
    "notes": ""
   },
@@ -859,7 +859,7 @@
    "group": 15,
    "box": "mode",
    "jp": "セットした元素はエレバイルの{nl}コンバインでかくにんすることが{nl}できます",
-   "en": "You can check the elements you have{nl}set under Combine on your Elebile.",
+   "en": "You can check the elements you've{nl}set under Combine on your Elebile.",
    "status": "done",
    "notes": ""
   },
@@ -939,7 +939,7 @@
    "group": 17,
    "box": "mode",
    "jp": "元素が足りていません{nl}レシピリストで足りていない元素を{nl}かくにんしてみてください",
-   "en": "You don't have enough elements.{nl}Check the recipe list to see which{nl}ones you need.",
+   "en": "You don't have enough elements.{nl}Check the Recipe List to see which{nl}ones you need.",
    "status": "done",
    "notes": ""
   },
@@ -979,7 +979,7 @@
    "group": 17,
    "box": "mode",
    "jp": "ポストにストックされています{nl}ポストのストックから外してください",
-   "en": "These are stored in the Mailbox.{nl}Remove them from the Mailbox first.",
+   "en": "These are stocked in the Mailbox.{nl}Remove them from the Mailbox first.",
    "status": "done",
    "notes": ""
   },
@@ -1449,7 +1449,7 @@
    "group": 28,
    "box": "mode",
    "jp": "今回の活動をほうこくします{nl}{nl}ミッションでのあなたの行動を{nl}ほうこくします",
-   "en": "Here's the report on this activity.{nl}{nl}It covers your actions during the{nl}mission.",
+   "en": "Here's your activity report. It covers{nl}your actions during the mission.",
    "status": "done",
    "notes": ""
   },
@@ -1469,7 +1469,7 @@
    "group": 29,
    "box": "mode",
    "jp": "今回の活動をほうこくします{nl}{nl}ミッションにてカイシュウした{nl}元素をほうこくします",
-   "en": "Here's the report on this activity.{nl}{nl}It covers the elements you collected{nl}during the mission.",
+   "en": "Here's your activity report. It covers{nl}the elements you collected during{nl}the mission.",
    "status": "done",
    "notes": ""
   },
@@ -1489,7 +1489,7 @@
    "group": 30,
    "box": "mode",
    "jp": "今回の活動をほうこくします{nl}{nl}ミッションをおこなったことにより{nl}ほうこくがあります",
-   "en": "Here's the report on this activity.{nl}{nl}You have updates from the mission.",
+   "en": "Here's your activity report. You have{nl}updates from the mission.",
    "status": "done",
    "notes": ""
   },
@@ -1729,7 +1729,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "゛あかさたなはまやらわ",
-   "en": "　ＡＢＣＤＥＦＧＨＩＪ",
+   "en": "　ABCDEFGHIJ",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1739,7 +1739,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "゜いきしちにひみゆりを",
-   "en": "　ＫＬＭＮＯＰＱＲＳＴ",
+   "en": "　KLMNOPQRST",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1749,7 +1749,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "小うくすつぬふむよるん",
-   "en": "　ＵＶＷＸＹＺａｂｃｄ",
+   "en": "　UVWXYZabcd",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1759,7 +1759,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "ーえけせてねへめ！れ、",
-   "en": "ｅｆｇｈｉｊｋｌｍｎｏ",
+   "en": "efghijklmno",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1769,7 +1769,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "～おこそとのほも？ろ。",
-   "en": "ｐｑｒｓｔｕｖｗｘｙｚ",
+   "en": "pqrstuvwxyz",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1779,7 +1779,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "゛アカサタナハマヤラワ",
-   "en": "　１２３４５６７８９０",
+   "en": "　1234567890",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1789,7 +1789,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "゜イキシチニヒミユリヲ",
-   "en": "　．，’：；！？～＃＆",
+   "en": "　.,’:;!?~#&",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1799,7 +1799,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "小ウクスツヌフムヨルン",
-   "en": "　＋－×÷＝＜＞＄％＠",
+   "en": "　+-×÷=<>$%＠",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1809,7 +1809,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "ーエケセテネヘメ！レ、",
-   "en": "（　　　　　　　　　）",
+   "en": "(　　　　　　　　　)",
    "status": "done",
    "notes": "name-entry-grid"
   },

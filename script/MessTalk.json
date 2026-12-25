@@ -1869,7 +1869,7 @@
    "box": "dialogue",
    "speaker": "ミオ",
    "jp": "あなたの　おせっかいで{nl}みなさんの命を{nl}キケンにさらすのですか？",
-   "en": "Then would you put everyone's{nl}lives in danger just so that{nl}you can meddle?",
+   "en": "Then would you put{nl}everyone's lives in danger{nl}just for your meddling?",
    "status": "done",
    "notes": ""
   },
@@ -1890,7 +1890,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "（だからって　このまま{nl}ほうっておけるかよ…！）",
-   "en": "(Even so, how can I just leave{nl}him like this...!?)",
+   "en": "(Still, I can't just leave him{nl}like this...!)",
    "status": "done",
    "notes": ""
   },
@@ -2587,7 +2587,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "ケインよりマウロさんの方が{nl}司令官に近いと思うよ{nl}（立ってる場所だけは…）",
-   "en": "I think you're closer to the{nl}Commander than Kane is,{nl}Mauro-san. (If we're talking{nl}about where you stand...)",
+   "en": "I think you're closer to the{nl}Commander than Kane is,{nl}Mauro-san. (Where you're{nl}standing, anyway...)",
    "status": "done",
    "notes": ""
   },
@@ -3677,7 +3677,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "それを元に{nl}もどそうとするなんて{nl}リスクが大きすぎるわ",
-   "en": "Trying to turn him back again{nl}carries far too great a risk.",
+   "en": "Trying to turn him back carries{nl}far too great a risk.",
    "status": "done",
    "notes": ""
   },
@@ -4268,7 +4268,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "さすがにチーフを{nl}研究するのは{nl}むずかしいよね…",
-   "en": "Yeah, I guess even you{nl}can't go around{nl}researching a Chief...",
+   "en": "Yeah, I guess even you{nl}can't go around{nl}researching the Chief...",
    "status": "done",
    "notes": ""
   },
@@ -4995,7 +4995,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "ここにいることが{nl}すごく心地いいんだ…",
-   "en": "It just feels very good to{nl}be here...",
+   "en": "Being here feels so{nl}comfortable...",
    "status": "done",
    "notes": ""
   },
@@ -5861,7 +5861,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "まあ　ケインも{nl}おなかがへったら{nl}帰ってくるよね　きっと",
-   "en": "Well, I'm sure Kane will{nl}come home, too, once he{nl}gets hungry.",
+   "en": "Well, I'm sure even Kane{nl}will come home once he{nl}gets hungry.",
    "status": "done",
    "notes": ""
   },
@@ -7794,7 +7794,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "今日も元気だ{nl}ごはんが　うまい",
-   "en": "I'm feeling good again today,{nl}and the food is yummy.",
+   "en": "I'm feeling good again today,{nl}and the food tastes great.",
    "status": "done",
    "notes": ""
   },
@@ -10363,7 +10363,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "地球での元素消失が止まった…{nl}あの子は　自分と引きかえに{nl}地球をすくったんだよ{page}",
-   "en": "The element loss on Earth has{nl}stopped... That boy gave{nl}himself in exchange for{nl}saving Earth.{page}",
+   "en": "The element loss on Earth{nl}has stopped... That boy{nl}gave himself in exchange{nl}for Earth.{page}",
    "status": "done",
    "notes": ""
   },
@@ -10564,7 +10564,7 @@
    "box": "dialogue",
    "speaker": "オリガ",
    "jp": "ウワサはウワサで{nl}集めつづけようとは{nl}思ってるんだけど…",
-   "en": "Rumors are a separate thing,{nl}though... I'm definitely going to{nl}keep collecting them.",
+   "en": "Rumors are a separate thing,{nl}though... I still plan on{nl}collecting them...",
    "status": "done",
    "notes": ""
   },
@@ -11355,7 +11355,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "神さまなんか　しんじない…{nl}あの人　いつだって{nl}ロクなこと　しないんだもん",
-   "en": "I don't believe in God...{nl}Honestly, that guy never does{nl}anything good...",
+   "en": "I don't believe in God...{nl}That guy never does{nl}anything right...",
    "status": "done",
    "notes": ""
   },
@@ -11418,7 +11418,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "あいつ　大切なフィフスの{nl}コンタクトユニットを{nl}持っていったのよ！{page}",
-   "en": "He went and took my precious{nl}Fifth's Contact Unit!{page}",
+   "en": "He went and took Fifth's{nl}precious Contact Unit!{page}",
    "status": "done",
    "notes": ""
   },
@@ -11767,7 +11767,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "もう時間がないわ…{nl}のこりの元素も{nl}早く集めてきて！",
-   "en": "We're running out of time...{nl}Hurry up and collect the rest{nl}of the elements, too!",
+   "en": "We're running out of time...{nl}Hurry up and collect the rest{nl}of the elements!",
    "status": "done",
    "notes": ""
   },
@@ -15322,7 +15322,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "だいじょうぶ{nl}これいじょう　みんなを{nl}悲しませたりはしない…！！",
-   "en": "Don't worry. I won't put anyone{nl}through that heartache{nl}again...!!",
+   "en": "Don't worry. I won't put anyone{nl}through that pain again...!!",
    "status": "done",
    "notes": ""
   },
@@ -18382,7 +18382,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "うん　そうだよ{nl}新しいアームズのスキルだね",
-   "en": "Yep, that's right! The skill of{nl}the new Arms.",
+   "en": "Yep, that's right! The skills of{nl}the new Arms.",
    "status": "done",
    "notes": ""
   },
@@ -18690,7 +18690,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "うん　そうだよ{nl}新しいアームズのスキルだね",
-   "en": "Yep, that's right! The skill of{nl}the new Arms.",
+   "en": "Yep, that's right! The skills of{nl}the new Arms.",
    "status": "done",
    "notes": ""
   },
@@ -19600,7 +19600,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "とにかく小さいから{nl}動いている時じゃないと{nl}ＱＥＸが見えないかもね{page}",
-   "en": "They're so small, you might not{nl}even see the QEX unless{nl}they're moving.{page}",
+   "en": "They're so small, you might{nl}not even see a QEX unless{nl}it's moving.{page}",
    "status": "done",
    "notes": ""
   },
@@ -22726,7 +22726,7 @@
    "group": 956,
    "box": "talk_ui",
    "jp": "作ったアームズをそうびしたり{nl}さくじょや整理を行う{nl}システムを立ち上げます{prompt}",
-   "en": "This will start the system for{nl}equipping, deleting and sorting the{nl}Arms you have made.{prompt}",
+   "en": "This will start the system for{nl}equipping, deleting and organizing{nl}the Arms you have made.{prompt}",
    "status": "done",
    "notes": ""
   },

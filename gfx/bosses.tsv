@@ -1,6 +1,6 @@
 # Boss banners: the drawn QEX stays; the name (cells 2-4) and Breakdown! (5-7) are relettered after it.
 boss01	2-4	49,0,72,16		lc12b	2	15	0	l
-boss01	2-4	49,2,72,14	Oniyoroi	lc12b	2	15	keep	l
+boss01	2-4	49,2,72,14	Oniyoroi	lc12	2	15	keep	l
 boss01	5-7	49,0,72,16		lc12b	5	15	0	l
 boss01	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss02	2-4	49,0,56,16		lc12b	2	15	0	l
@@ -12,35 +12,35 @@ boss02_c	2-4	49,2,56,14	Kokegami	lc12	2	15	keep	l
 boss02_c	5-7	49,0,72,16		lc12b	5	15	0	l
 boss02_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss03	2-4	49,0,88,16		lc12b	2	15	0	l
-boss03	2-4	49,2,88,14	Daioabu	lc12b	2	15	keep	l
+boss03	2-4	49,2,88,14	Daioabu	lc12	2	15	keep	l
 boss03	5-7	49,0,72,16		lc12b	5	15	0	l
 boss03	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss03_c	2-4	49,0,96,16		lc12b	2	15	0	l
-boss03_c	2-4	49,2,96,14	Daimyoabu	lc12b	2	15	keep	l
+boss03_c	2-4	49,2,96,14	Daimyoabu	lc12	2	15	keep	l
 boss03_c	5-7	49,0,72,16		lc12b	5	15	0	l
 boss03_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss04	2-4	49,0,56,16		lc12b	2	15	0	l
-boss04	2-4	49,2,56,14	Dongu	lc12b	2	15	keep	l
+boss04	2-4	49,2,56,14	Dongu	lc12	2	15	keep	l
 boss04	5-7	49,0,72,16		lc12b	5	15	0	l
 boss04	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss04_c	2-4	49,0,56,16		lc12b	2	15	0	l
-boss04_c	2-4	49,2,56,14	Gingu	lc12b	2	15	keep	l
+boss04_c	2-4	49,2,56,14	Gingu	lc12	2	15	keep	l
 boss04_c	5-7	49,0,72,16		lc12b	5	15	0	l
 boss04_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss05	2-4	49,0,64,16		lc12b	2	15	0	l
-boss05	2-4	49,2,64,14	Onsoku	lc12b	2	15	keep	l
+boss05	2-4	49,2,64,14	Onsoku	lc12	2	15	keep	l
 boss05	5-7	49,0,72,16		lc12b	5	15	0	l
 boss05	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss06	2-4	49,0,72,16		lc12b	2	15	0	l
-boss06	2-4	49,2,72,14	Nibinokami	lc12b	2	15	keep	l
+boss06	2-4	49,2,72,14	Nibinokami	lc12	2	15	keep	l
 boss06	5-7	49,0,72,16		lc12b	5	15	0	l
 boss06	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss07	2-4	49,0,80,16		lc12b	2	15	0	l
-boss07	2-4	49,2,80,14	Fuyunoryu	lc12b	2	15	keep	l
+boss07	2-4	49,2,80,14	Fuyunoryu	lc12	2	15	keep	l
 boss07	5-7	49,0,72,16		lc12b	5	15	0	l
 boss07	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss07_c	2-4	49,0,112,16		lc12b	2	15	0	l
-boss07_c	2-4	49,2,112,14	Fuyunoryujin	lc12b	2	15	keep	l
+boss07_c	2-4	49,2,112,14	Fuyunoryujin	lc12	2	15	keep	l
 boss07_c	5-7	49,0,72,16		lc12b	5	15	0	l
 boss07_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss08	2-4	49,0,63,16		lc12b	2	15	0	l
@@ -48,27 +48,27 @@ boss08	2-4	49,2,63,14	Tsuchioni	lc12	2	15	keep	l
 boss08	5-7	49,0,72,16		lc12b	5	15	0	l
 boss08	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss09	2-4	49,0,96,16		lc12b	2	15	0	l
-boss09	2-4	49,2,96,14	Jigennoryu	lc12b	2	15	keep	l
+boss09	2-4	49,2,96,14	Jigennoryu	lc12	2	15	keep	l
 boss09	5-7	49,0,72,16		lc12b	5	15	0	l
 boss09	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss10	2-4	49,0,112,16		lc12b	2	15	0	l
-boss10	2-4	49,2,112,14	Okazenoryu	lc12b	2	15	keep	l
+boss10	2-4	49,2,112,14	Okazenoryu	lc12	2	15	keep	l
 boss10	5-7	49,0,72,16		lc12b	5	15	0	l
 boss10	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss11	2-4	49,0,56,16		lc12b	2	15	0	l
-boss11	2-4	49,2,56,14	Enyu	lc12b	2	15	keep	l
+boss11	2-4	49,2,56,14	Enyu	lc12	2	15	keep	l
 boss11	5-7	49,0,72,16		lc12b	5	15	0	l
 boss11	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss12	2-4	49,0,64,16		lc12b	2	15	0	l
-boss12	2-4	49,2,64,14	Kaio	lc12b	2	15	keep	l
+boss12	2-4	49,2,64,14	Kaio	lc12	2	15	keep	l
 boss12	5-7	49,0,72,16		lc12b	5	15	0	l
 boss12	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss13	2-4	49,0,72,16		lc12b	2	15	0	l
-boss13	2-4	49,2,72,14	Mushabuka	lc12b	2	15	keep	l
+boss13	2-4	49,2,72,14	Mushabuka	lc12	2	15	keep	l
 boss13	5-7	49,0,72,16		lc12b	5	15	0	l
 boss13	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 boss13_c	2-4	49,0,88,16		lc12b	2	15	0	l
-boss13_c	2-4	49,2,88,14	Samuraibuka	lc12b	2	15	keep	l
+boss13_c	2-4	49,2,88,14	Samuraibuka	lc12	2	15	keep	l
 boss13_c	5-7	49,0,72,16		lc12b	5	15	0	l
 boss13_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
 # Scan cards: the name on the striped grey card, above the rule.

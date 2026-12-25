@@ -8,6 +8,13 @@ PATCHES = [
     # screen change. The record grows from 0x680 to 0x900 bytes: room for 447 characters.
     (0x0209CF3C, 0xE3A00D1A, 0xE3A00D24),  # mov r0, #0x680 -> #0x900   allocation
     (0x0209CE34, 0xE3A02C02, 0xE3A02D12),  # mov r2, #0x200 -> #0x480   cleared at start
+    # Mission info and report put the field after a name by its character count x a full-width glyph; English names
+    # are at most 6 px per character (lc12).
+    (0x02123E64, 0xE280000E, 0xE2800005),  # add r0, r0, #14 -> #5      after the opening quote
+    (0x02123EBC, 0xE3A0100E, 0xE3A01006),  # mov r1, #14 -> #6          attribute name
+    (0x02123ECC, 0xE2400006, 0xE2400000),  # sub r0, r0, #6 -> #0       its tuck under the next glyph
+    (0x021241DC, 0xE3A0100C, 0xE3A01006),  # mov r1, #12 -> #6          QEX name
+    (0x021242E0, 0xE3A0100E, 0xE3A01006),  # mov r1, #14 -> #6          'Main Element "' (-10 stays: 74 px for 68)
 ]
 
 

@@ -12,9 +12,9 @@ groups). `tools/translate_check.py` fails while a name below is in no group and 
 
 | Asset (`2d/`) | Japanese | Screen | State |
 |---|---|---|---|
-| EH_TUT_EV_0[2-4]0_* | element chart, element names, HUD buttons | tutorial pictures | tut1 |
-| EH_TUT_EV_050_[A-E], EH_TUT_EV_060_[AB], EH_TUT_EV_070_A, EH_TUT_EV_090_B, EH_TUT_EV_140_C | HUD buttons, element names, guide banner | tutorial pictures | tut2 (080, 100-130, 150, 160: nothing readable) |
-| EH_TUT_EV_170_*, EH_TUT_EV_180_C, EH_TUT_EV_200_* | menu screenshots | tutorial pictures | tut3 |
+| EH_TUT_EV_020_A, EH_TUT_EV_020_B, EH_TUT_EV_020_C, EH_TUT_EV_020_D, EH_TUT_EV_020_E, EH_TUT_EV_030_D, EH_TUT_EV_040_A, EH_TUT_EV_040_B, EH_TUT_EV_040_C, EH_TUT_EV_040_D | element chart, element names, HUD buttons | tutorial pictures | tut1 |
+| EH_TUT_EV_050_A, EH_TUT_EV_050_B, EH_TUT_EV_050_C, EH_TUT_EV_050_D, EH_TUT_EV_050_E, EH_TUT_EV_060_A, EH_TUT_EV_060_B, EH_TUT_EV_070_A, EH_TUT_EV_090_B, EH_TUT_EV_140_C | HUD buttons, element names, guide banner | tutorial pictures | tut2 |
+| EH_TUT_EV_170_B, EH_TUT_EV_170_C, EH_TUT_EV_170_D, EH_TUT_EV_180_C, EH_TUT_EV_200_A, EH_TUT_EV_200_B, EH_TUT_EV_200_D | menu screenshots | tutorial pictures | tut3 |
 | tutorial_BG_a, tutorial_BG_b, tutorial_BG_d, tutorial_BG_e, tutorial_BG_f, tutorial_BG_g, tutorial_BG_h | element bar, インフォ, スキャン, コンバイン | tutorial screenshots | tut3 |
 | CenterMessage, StationedCenterMessage | ruby over mission start/fail, time up, down, reboot, clash | centre banners | banners |
 | GuideMessage, guide_list | チャンス!, ピンチ!, カガク変化!, タイデン, レイキャク, サンカ, カネツ, ケッショウ, ボタンをレンダ! ... | battle guide | guide |
@@ -38,4 +38,5 @@ groups). `tools/translate_check.py` fails while a name below is in no group and 
 | logo_BK, titleBG_multi, Prt_title, bg_rogo, title_downOBJ (logo part) | エレメントハンター logo | title | kept: D5, D9, no official English game logo; the art already carries "ELEMENTHUNTERS" |
 | Prt_title, Prt_titleOBJ | ©バンダイナムコゲームス | copyright line | kept: legal line, D13 |
 
-No Japanese seen: op*, ed*, combine_button_*, area maps, staff_roll_BG, EDcopyright, name_entry*, periodic_table*.
+No Japanese seen: the other 39 EH_TUT_EV_* pictures (gameplay shots and element charts with symbols only; checked by
+eye in phase 7), op*, ed*, combine_button_*, area maps, staff_roll_BG, EDcopyright, name_entry*, periodic_table*.

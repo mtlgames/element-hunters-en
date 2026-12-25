@@ -833,7 +833,7 @@
    "group": 53,
    "box": "event_prompt",
    "jp": "空のストレージはえらべません{prompt}",
-   "en": "You can't choose empty storage.{prompt}",
+   "en": "You can't choose an empty storage.{prompt}",
    "status": "done",
    "notes": ""
   },

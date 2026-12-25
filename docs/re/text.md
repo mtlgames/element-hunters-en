@@ -68,8 +68,11 @@ Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045
   (verified). `tools/code_patches.py` enlarges the record: the description holds 447. Everything else is drawn straight
   from the loaded file, which gets as much memory as it needs (verified: all files at 2-3 times their size).
 - Mission info and report place the field after a label by its character count, not its width: count x 14 px (`0x02123EBC`,
-  `0x021242E0`), x 12 (`0x021241DC`), x 7 (`0x021238F8`, `0x02124394`). English labels leave a gap there: change the
-  factors in phase 7.
+  `0x021242E0`), x 12 (`0x021241DC`), x 7 (`0x021238F8`, `0x02124394`). `tools/code_patches.py` sets the name factors
+  to 6 px (shot: mission info); the two x 7 sites already fit. Strings come from `0x02008F70(mgr, group, index, file)`;
+  file 4 = MessEvent, 8 = MessName.
+- Name-entry key rows (`MessMode:164-173`) are half-width ASCII, so typed names are too; the grid and the name field
+  draw one character per cell (verified).
 - Box limits: `docs/boxes.tsv`, checked by `tools/boxmap.py`.
 
 ## Code

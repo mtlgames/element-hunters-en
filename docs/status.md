@@ -2,8 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started. Last build: `build/element-hunters_en.nds` (all text and graphics in
-  English, sha1 `24544bfbb6b35367a53a0262885e4657d1295c36`, smoke ok).
+- **Phase:** 8. QA in the emulator, not started. Last build: `build/element-hunters_en.nds` (sha1
+  `5c1c0969ccb8dc3a411841190dc76116d31c24c8`, smoke ok).
+- **Phase 7 done** (`tools/phase7_check.py`): polish list ticked, story pass `ok` on the new text, name entry types
+  half-width letters, mission info places names by 6 px per character. The check compares NitroFS files and arm9 words
+  (a rebuilt NitroFS makes `romdiff.py`'s byte ranges useless). `work/qa/story/d/rereview.py` and `verdicts.py` redo
+  story reviews.
 - **Done:** phases 0-5 (setup, recon, debug tool, identity build, extract, fonts and measured boxes). Phase 6 (translate):
   - Text: all 6,508 entries in `script/*.json`; 24 batch reviews and the story pass (22 chapters) have no open
     Critical/Important. Rulings D9-D11 in `docs/decisions.md`.
@@ -11,14 +15,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `gfx/gen_tut1.py` and `gen_tut3.py`: edit the script, not the table.
   - Seen in cold boots: title, character creation, name entry, lobby menu, profile, lab storage, mission counter, report,
     load, field HUD (Info/Scan/Combine).
-- **Next:** phase 7:
-  - `docs/polish.md`: 54 open `- [ ]` lines. A text change makes that chapter's story verdict stale, so apply all of them
-    first (`batches.py fix`), then `batches.py chapters` and review only the changed chapters again.
-  - Name entry: the keys are Latin now (D12), but they type full-width letters, 13 px each: a typed 8-letter name is
-    ~104 px where the width lint counts 56 (the original `a/1` pages do the same). Turn them into half-width on input.
-  - Mission info places the target after its label by character count (`BQEX " Dongu     "`; addresses in `docs/re/text.md`):
-    narrow the factors.
-  - `romdiff.py` ranges and the one-command phase-7 check.
+- **Next:** phase 8: QA tour, visual verdicts (review agent), agent playtest later. The original `a/1` and `A/1` name
+  pages still type full-width (D12 left them unchanged).
 - **Not seen in the game yet (phase 8):** tutorial pictures, boss and area banners, battle guide, scan cards, the round
   Set/Scan/Cancel buttons, element-code screen, the results screen (the `result_*_dummy` pictures are kept Japanese as unused
   mock-ups; not proven). Five object sheets grew (colony, game_info, elebile_ver8, savelord, charamaking): watch for

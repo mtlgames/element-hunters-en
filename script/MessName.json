@@ -1780,7 +1780,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ラプトン",
-   "en": "Raptor",
+   "en": "Rapton",
    "status": "done",
    "notes": ""
   },
@@ -1970,7 +1970,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "インジア",
-   "en": "Indium Sword",
+   "en": "Indya",
    "status": "done",
    "notes": ""
   },
@@ -7810,7 +7810,7 @@
    "group": 7,
    "box": "ability_desc",
    "jp": "ＨＰボールの　せいめいりょくが{nl}なおりやすくなる{nl}チームメイトもなおりやすくなる",
-   "en": "Makes it easier to recover life with HP{nl}Balls. Your teammates recover more{nl}easily too.",
+   "en": "Makes the life in your HP Balls{nl}recover more easily. Your teammates{nl}recover more easily too.",
    "status": "done",
    "notes": ""
   },

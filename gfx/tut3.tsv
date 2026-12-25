@@ -241,6 +241,11 @@ EH_TUT_EV_200_D	scr	37,94,55,2		lc8	0	-	row	c
 EH_TUT_EV_200_D	scr	37,96,55,10		lc8	0	-	row	c
 EH_TUT_EV_200_D	scr	37,96,55,3		lc8	0	-	3	c
 EH_TUT_EV_200_D	scr	37,102,55,4		lc8	0	-	3	c
+EH_TUT_EV_200_D	scr	34,99,61,16		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	34,99,61,13		lc8	0	-	3	c
+EH_TUT_EV_200_D	scr	34,112,61,3		lc8	0	-	10	c
+EH_TUT_EV_200_D	scr	36,115,57,1		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	36,115,57,1		lc8	0	-	10	c
 EH_TUT_EV_200_D	scr	35,96,60,19	Chemical\nChange!	lc8	10	1	keep	c
 EH_TUT_EV_200_D	scr	104,94,51,14		lc8	0	-	row	c
 EH_TUT_EV_200_D	scr	104,96,32,1		lc8	0	-	5	c
@@ -294,6 +299,10 @@ EH_TUT_EV_200_D	scr	96,177,2,1		lc8	0	-	5	c
 EH_TUT_EV_200_D	scr	96,179,2,1		lc8	0	-	5	c
 EH_TUT_EV_200_D	scr	96,181,2,1		lc8	0	-	5	c
 EH_TUT_EV_200_D	scr	96,183,2,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	38,177,52,1		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	38,177,52,1		lc8	0	-	2	c
+EH_TUT_EV_200_D	scr	36,178,56,7		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	36,178,56,6		lc8	0	-	2	c
 EH_TUT_EV_200_D	scr	34,176,62,9	Chance!	lc8	7	1	keep	c
 EH_TUT_EV_200_D	scr	103,176,112,9		lc8	0	-	row	c
 EH_TUT_EV_200_D	scr	102,176,116,9	Chemical Clash	lc8	12	1	keep	l

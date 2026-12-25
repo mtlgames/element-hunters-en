@@ -18,11 +18,11 @@ GuideMessage	72-74	0,0,128,15	Mash the button!	lc8b	5	15	0	l
 GuideMessage	21-23	0,0,52,15		lc12		-	0	l
 GuideMessage	21-23	0,1,52,13	Electrify	lc8b	5	15	keep	l
 GuideMessage	24-26	0,0,62,15		lc12		-	0	l
-GuideMessage	24-26	0,1,62,13	Cool	lc12	5	15	keep	l
+GuideMessage	24-26	0,1,62,13	Cool	lc8b	5	15	keep	l
 GuideMessage	27-29	0,0,40,15		lc12		-	0	l
-GuideMessage	27-29	0,1,41,13	Oxidize	lc12	5	15	keep	l
+GuideMessage	27-29	0,1,41,13	Oxidize	lc8b	5	15	keep	l
 GuideMessage	30-32	0,0,40,15		lc12		-	0	l
-GuideMessage	30-32	0,1,40,13	Heat	lc12	5	15	keep	l
+GuideMessage	30-32	0,1,40,13	Heat	lc8b	5	15	keep	l
 GuideMessage	33-35	0,0,60,15		lc12		-	0	l
 GuideMessage	33-35	0,1,60,13	Crystallize	lc8b	5	15	keep	l
 # Ruby over DOWN! and REBOOT: erase
@@ -45,11 +45,11 @@ guide_list	2	0,0,64,16	Danger!	lc12b	12	15	top	c
 guide_list	3	0,0,52,16		lc12		-	0	l
 guide_list	3	0,1,52,13	Electrify	lc8b	5	15	keep	l
 guide_list	4	0,0,62,16		lc12		-	0	l
-guide_list	4	0,1,62,13	Cool	lc12	5	15	keep	l
+guide_list	4	0,1,62,13	Cool	lc8b	5	15	keep	l
 guide_list	5	0,0,40,16		lc12		-	0	l
-guide_list	5	0,1,41,13	Oxidize	lc12	5	15	keep	l
+guide_list	5	0,1,41,13	Oxidize	lc8b	5	15	keep	l
 guide_list	6	0,0,40,16		lc12		-	0	l
-guide_list	6	0,1,40,13	Heat	lc12	5	15	keep	l
+guide_list	6	0,1,40,13	Heat	lc8b	5	15	keep	l
 guide_list	7	0,0,60,16		lc12		-	0	l
 guide_list	7	0,1,60,13	Crystallize	lc8b	5	15	keep	l
 guide_list	8	0,0,112,16	Chemical Clash	lc12b	5	15	0	l
