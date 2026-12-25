@@ -1,0 +1,8878 @@
+{
+ "file": "mess/MessName.dat",
+ "groups": [
+  0,
+  481,
+  502,
+  621,
+  740,
+  747,
+  753,
+  770,
+  787,
+  802,
+  884
+ ],
+ "entries": [
+  {
+   "id": "MessName:0",
+   "idx": 0,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "placeholder"
+  },
+  {
+   "id": "MessName:1",
+   "idx": 1,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レイピア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:2",
+   "idx": 2,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レイピア改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:3",
+   "idx": 3,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "エストック",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:4",
+   "idx": 4,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハイドロレイピア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:5",
+   "idx": 5,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ゲルトガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:6",
+   "idx": 6,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バイソンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:7",
+   "idx": 7,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヘリガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:8",
+   "idx": 8,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アストロガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:9",
+   "idx": 9,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クレイモア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:10",
+   "idx": 10,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クレイモア改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:11",
+   "idx": 11,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "リチウムエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:12",
+   "idx": 12,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハイランダー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:13",
+   "idx": 13,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アギ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:14",
+   "idx": 14,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アギラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:15",
+   "idx": 15,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アグ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:16",
+   "idx": 16,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アンカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:17",
+   "idx": 17,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シーベル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:18",
+   "idx": 18,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シーベル改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:19",
+   "idx": 19,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ツルギ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:20",
+   "idx": 20,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ボロンシーベル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:21",
+   "idx": 21,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ロア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:22",
+   "idx": 22,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ロアラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:23",
+   "idx": 23,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:24",
+   "idx": 24,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ロアガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:25",
+   "idx": 25,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロウバ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:26",
+   "idx": 26,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロウバランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:27",
+   "idx": 27,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ニトロランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:28",
+   "idx": 28,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サザン・クロス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:29",
+   "idx": 29,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ティス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:30",
+   "idx": 30,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ティロス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:31",
+   "idx": 31,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "オキシィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:32",
+   "idx": 32,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ティシェス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:33",
+   "idx": 33,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パルスカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:34",
+   "idx": 34,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パルスカノンＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:35",
+   "idx": 35,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フロウカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:36",
+   "idx": 36,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ＰＬＳバズーカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:37",
+   "idx": 37,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ネオンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:38",
+   "idx": 38,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ネオスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:39",
+   "idx": 39,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フォトンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:40",
+   "idx": 40,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ニュートリノガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:41",
+   "idx": 41,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ライトエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:42",
+   "idx": 42,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ライトエッジ改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:43",
+   "idx": 43,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソーディアム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:44",
+   "idx": 44,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヘイムダル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:45",
+   "idx": 45,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:46",
+   "idx": 46,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マアク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:47",
+   "idx": 47,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マアウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:48",
+   "idx": 48,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マアズ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:49",
+   "idx": 49,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アルマイト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:50",
+   "idx": 50,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アルマイト改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:51",
+   "idx": 51,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ロキソード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:52",
+   "idx": 52,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ファウルバティ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:53",
+   "idx": 53,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:54",
+   "idx": 54,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガウル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:55",
+   "idx": 55,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガオ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:56",
+   "idx": 56,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガウガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:57",
+   "idx": 57,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ペスカトウレ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:58",
+   "idx": 58,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ピスカトウル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:59",
+   "idx": 59,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フォスランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:60",
+   "idx": 60,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハープーン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:61",
+   "idx": 61,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウォミィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:62",
+   "idx": 62,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウォディン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:63",
+   "idx": 63,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サルファ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:64",
+   "idx": 64,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウォーハンマー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:65",
+   "idx": 65,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スクードカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:66",
+   "idx": 66,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スクードカノンＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:67",
+   "idx": 67,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソルティ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:68",
+   "idx": 68,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソルティッシュ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:69",
+   "idx": 69,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "エンテガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:70",
+   "idx": 70,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "メーヴェガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:71",
+   "idx": 71,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:72",
+   "idx": 72,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アイビスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:73",
+   "idx": 73,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グラディウス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:74",
+   "idx": 74,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グラディウス改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:75",
+   "idx": 75,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カリスソード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:76",
+   "idx": 76,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グラディエーター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:77",
+   "idx": 77,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:78",
+   "idx": 78,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マカラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:79",
+   "idx": 79,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マカル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:80",
+   "idx": 80,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マカンガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:81",
+   "idx": 81,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ユニコルネ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:82",
+   "idx": 82,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ユニファング",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:83",
+   "idx": 83,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スカンジランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:84",
+   "idx": 84,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グリューブルム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:85",
+   "idx": 85,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ティッシバ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:86",
+   "idx": 86,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ティッシャ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:87",
+   "idx": 87,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ティタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:88",
+   "idx": 88,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バルディッシュ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:89",
+   "idx": 89,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シルトバズーカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:90",
+   "idx": 90,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シルトバズーカＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:91",
+   "idx": 91,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バナジス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:92",
+   "idx": 92,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バナピエーダ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:93",
+   "idx": 93,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "リカーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:94",
+   "idx": 94,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "リカオンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:95",
+   "idx": 95,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロムガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:96",
+   "idx": 96,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "チェイサーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:97",
+   "idx": 97,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ククリ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:98",
+   "idx": 98,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ククリ改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:99",
+   "idx": 99,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カーリーエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:100",
+   "idx": 100,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パールバティ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:101",
+   "idx": 101,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:102",
+   "idx": 102,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:103",
+   "idx": 103,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アムン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:104",
+   "idx": 104,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アムド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:105",
+   "idx": 105,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フシイル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:106",
+   "idx": 106,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジラフパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:107",
+   "idx": 107,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "コバルトパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:108",
+   "idx": 108,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "トロウルパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:109",
+   "idx": 109,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シィッキィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:110",
+   "idx": 110,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シィッケル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:111",
+   "idx": 111,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ニィルキィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:112",
+   "idx": 112,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ギャロウズ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:113",
+   "idx": 113,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハイパーカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:114",
+   "idx": 114,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハイパーカノンＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:115",
+   "idx": 115,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "キプロスカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:116",
+   "idx": 116,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブロンズバズーカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:117",
+   "idx": 117,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ショットガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:118",
+   "idx": 118,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ネオショットガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:119",
+   "idx": 119,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジンクガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:120",
+   "idx": 120,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "キュプロスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:121",
+   "idx": 121,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パイルス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:122",
+   "idx": 122,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パイルス改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:123",
+   "idx": 123,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガリアン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:124",
+   "idx": 124,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パイレーツソード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:125",
+   "idx": 125,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハリ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:126",
+   "idx": 126,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハリル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:127",
+   "idx": 127,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハレイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:128",
+   "idx": 128,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハリス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:129",
+   "idx": 129,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "トライデント",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:130",
+   "idx": 130,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ゴウトパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:131",
+   "idx": 131,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アーセパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:132",
+   "idx": 132,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カプリコンパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:133",
+   "idx": 133,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ニィムン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:134",
+   "idx": 134,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ニィムル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:135",
+   "idx": 135,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "セレェン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:136",
+   "idx": 136,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ルミナリィサイス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:137",
+   "idx": 137,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブロモス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:138",
+   "idx": 138,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブロモスＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:139",
+   "idx": 139,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シーラカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:140",
+   "idx": 140,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サラマンドラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:141",
+   "idx": 141,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レーザーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:142",
+   "idx": 142,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ネオレーザーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:143",
+   "idx": 143,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クリプトンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:144",
+   "idx": 144,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ベノムガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:145",
+   "idx": 145,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スティレット",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:146",
+   "idx": 146,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スティレット改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:147",
+   "idx": 147,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マインゴーシュ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:148",
+   "idx": 148,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソードブレイカー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:149",
+   "idx": 149,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スタ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:150",
+   "idx": 150,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スチ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:151",
+   "idx": 151,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スタロウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:152",
+   "idx": 152,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ストロン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:153",
+   "idx": 153,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ツインランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:154",
+   "idx": 154,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "デュオパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:155",
+   "idx": 155,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "イットリムパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:156",
+   "idx": 156,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スプリガンホーン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:157",
+   "idx": 157,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サァイス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:158",
+   "idx": 158,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スライサァ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:159",
+   "idx": 159,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジィルケス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:160",
+   "idx": 160,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "デュラハン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:161",
+   "idx": 161,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハイバズーカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:162",
+   "idx": 162,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハイバズーカＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:163",
+   "idx": 163,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パイロン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:164",
+   "idx": 164,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "メガパイロン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:165",
+   "idx": 165,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビエントガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:166",
+   "idx": 166,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブランダーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:167",
+   "idx": 167,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "モリブドガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:168",
+   "idx": 168,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "オルガノンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:169",
+   "idx": 169,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヴィクトル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:170",
+   "idx": 170,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヴィクトル改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:171",
+   "idx": 171,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "テクネセイバー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:172",
+   "idx": 172,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヴィクトルエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:173",
+   "idx": 173,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラプ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:174",
+   "idx": 174,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラピイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:175",
+   "idx": 175,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラプル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:176",
+   "idx": 176,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラプトン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:177",
+   "idx": 177,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ショベルパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:178",
+   "idx": 178,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソイルパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:179",
+   "idx": 179,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ロジウムパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:180",
+   "idx": 180,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タルタロスパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:181",
+   "idx": 181,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハルビィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:182",
+   "idx": 182,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハルヴィン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:183",
+   "idx": 183,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パルヴィード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:184",
+   "idx": 184,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハートブレイカー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:185",
+   "idx": 185,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レールカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:186",
+   "idx": 186,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レールカノンＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:187",
+   "idx": 187,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プラズマカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:188",
+   "idx": 188,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アルジェカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:189",
+   "idx": 189,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "コンバットガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:190",
+   "idx": 190,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソルダートガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:191",
+   "idx": 191,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カドミーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:192",
+   "idx": 192,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フォックスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:193",
+   "idx": 193,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノーマリー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:194",
+   "idx": 194,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノーマリー改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:195",
+   "idx": 195,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "インジア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:196",
+   "idx": 196,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カリバーン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:197",
+   "idx": 197,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スパ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:198",
+   "idx": 198,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スパガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:199",
+   "idx": 199,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スパルガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:200",
+   "idx": 200,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:201",
+   "idx": 201,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グレートランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:202",
+   "idx": 202,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アンチモンランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:203",
+   "idx": 203,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スチビウムランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:204",
+   "idx": 204,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マーヴェランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:205",
+   "idx": 205,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スパスィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:206",
+   "idx": 206,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スペスィド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:207",
+   "idx": 207,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "テルルーサ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:208",
+   "idx": 208,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スペードエース",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:209",
+   "idx": 209,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラルゴカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:210",
+   "idx": 210,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラルゴカノンＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:211",
+   "idx": 211,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "イオダイン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:212",
+   "idx": 212,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "イオンバズーカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:213",
+   "idx": 213,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソードガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:214",
+   "idx": 214,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スパーダガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:215",
+   "idx": 215,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "キセノンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:216",
+   "idx": 216,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "トラバースガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:217",
+   "idx": 217,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "十手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:218",
+   "idx": 218,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "十手改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:219",
+   "idx": 219,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "十手ソード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:220",
+   "idx": 220,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "十手セイバー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:221",
+   "idx": 221,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:222",
+   "idx": 222,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タイガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:223",
+   "idx": 223,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バイガル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:224",
+   "idx": 224,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バリンガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:225",
+   "idx": 225,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サンダーエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:226",
+   "idx": 226,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブリッツファング",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:227",
+   "idx": 227,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ランタエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:228",
+   "idx": 228,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ランタンファング",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:229",
+   "idx": 229,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハツゥル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:230",
+   "idx": 230,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハッシェル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:231",
+   "idx": 231,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "セリド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:232",
+   "idx": 232,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "セリュウド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:233",
+   "idx": 233,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウイングカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:234",
+   "idx": 234,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウイングカノンＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:235",
+   "idx": 235,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ティーガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:236",
+   "idx": 236,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プラセオティーガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:237",
+   "idx": 237,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノマルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:238",
+   "idx": 238,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノモエルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:239",
+   "idx": 239,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スパローガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:240",
+   "idx": 240,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ネオジムガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:241",
+   "idx": 241,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ダイアン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:242",
+   "idx": 242,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ダイアン改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:243",
+   "idx": 243,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プロメテエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:244",
+   "idx": 244,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "デウカリオーン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:245",
+   "idx": 245,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:246",
+   "idx": 246,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ベイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:247",
+   "idx": 247,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビイト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:248",
+   "idx": 248,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビイトル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:249",
+   "idx": 249,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ドライエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:250",
+   "idx": 250,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "キャロットランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:251",
+   "idx": 251,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ユーロランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:252",
+   "idx": 252,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヴァジュラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:253",
+   "idx": 253,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ホゥル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:254",
+   "idx": 254,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ホゥレス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:255",
+   "idx": 255,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガドリィス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:256",
+   "idx": 256,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アースブレイカー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:257",
+   "idx": 257,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "オオヅツ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:258",
+   "idx": 258,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "オオヅツ真",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:259",
+   "idx": 259,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "オオヅツ石火",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:260",
+   "idx": 260,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "オオヅツ雷火",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:261",
+   "idx": 261,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ケミカルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:262",
+   "idx": 262,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブラストガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:263",
+   "idx": 263,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジスプロガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:264",
+   "idx": 264,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スコーピオガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:265",
+   "idx": 265,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クルターナ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:266",
+   "idx": 266,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クルターナ改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:267",
+   "idx": 267,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プリオン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:268",
+   "idx": 268,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ホルミターナ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:269",
+   "idx": 269,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "エル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:270",
+   "idx": 270,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "エルガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:271",
+   "idx": 271,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "エントマ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:272",
+   "idx": 272,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "インセクト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:273",
+   "idx": 273,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "トーチパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:274",
+   "idx": 274,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "コメットパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:275",
+   "idx": 275,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ツリウムパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:276",
+   "idx": 276,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スターパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:277",
+   "idx": 277,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アックス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:278",
+   "idx": 278,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アクシィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:279",
+   "idx": 279,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "テルファング",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:280",
+   "idx": 280,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヘル・ハチェット",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:281",
+   "idx": 281,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タイホウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:282",
+   "idx": 282,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タイホウ真",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:283",
+   "idx": 283,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タイホウ真雷",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:284",
+   "idx": 284,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タイホウツヅミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:285",
+   "idx": 285,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フリューガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:286",
+   "idx": 286,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フリューゲル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:287",
+   "idx": 287,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハフニィル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:288",
+   "idx": 288,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハルシィオン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:289",
+   "idx": 289,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クラシカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:290",
+   "idx": 290,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クラシカＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:291",
+   "idx": 291,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タンタルウルフ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:292",
+   "idx": 292,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "オルカカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:293",
+   "idx": 293,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ボウガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:294",
+   "idx": 294,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロスボウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:295",
+   "idx": 295,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タングストガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:296",
+   "idx": 296,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガストラフェテス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:297",
+   "idx": 297,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ファルシオン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:298",
+   "idx": 298,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ファルシオン改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:299",
+   "idx": 299,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レナス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:300",
+   "idx": 300,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レナスソード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:301",
+   "idx": 301,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カマ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:302",
+   "idx": 302,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:303",
+   "idx": 303,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カマリ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:304",
+   "idx": 304,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カムザン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:305",
+   "idx": 305,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カオスエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:306",
+   "idx": 306,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ケイオスパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:307",
+   "idx": 307,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "イリーパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:308",
+   "idx": 308,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "イリジムエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:309",
+   "idx": 309,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラティン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:310",
+   "idx": 310,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラティス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:311",
+   "idx": 311,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プラティナム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:312",
+   "idx": 312,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プロヴィデンス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:313",
+   "idx": 313,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パンツァー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:314",
+   "idx": 314,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "パンツァーＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:315",
+   "idx": 315,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アウルムカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:316",
+   "idx": 316,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ゴルドパンツァー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:317",
+   "idx": 317,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クリスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:318",
+   "idx": 318,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クリスタルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:319",
+   "idx": 319,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "メルキュールガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:320",
+   "idx": 320,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マーキュリガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:321",
+   "idx": 321,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ツァイン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:322",
+   "idx": 322,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ツァイン改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:323",
+   "idx": 323,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タリウムエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:324",
+   "idx": 324,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タリムスパーダ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:325",
+   "idx": 325,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:326",
+   "idx": 326,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ゲン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:327",
+   "idx": 327,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガンド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:328",
+   "idx": 328,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガンダル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:329",
+   "idx": 329,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スネイクランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:330",
+   "idx": 330,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "リザードファング",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:331",
+   "idx": 331,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビスマスファング",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:332",
+   "idx": 332,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ピュトーンランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:333",
+   "idx": 333,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アウィス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:334",
+   "idx": 334,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アウィセル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:335",
+   "idx": 335,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ポロニィス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:336",
+   "idx": 336,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アウィスゥル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:337",
+   "idx": 337,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジラフ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:338",
+   "idx": 338,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジラフＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:339",
+   "idx": 339,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アスタトロン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:340",
+   "idx": 340,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヴァイパー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:341",
+   "idx": 341,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラットガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:342",
+   "idx": 342,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラビットガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:343",
+   "idx": 343,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラドンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:344",
+   "idx": 344,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レプスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:345",
+   "idx": 345,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グレートソード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:346",
+   "idx": 346,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グレートソード改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:347",
+   "idx": 347,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フランシール",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:348",
+   "idx": 348,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ツヴァイハンダー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:349",
+   "idx": 349,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シェル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:350",
+   "idx": 350,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シェラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:351",
+   "idx": 351,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シェルガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:352",
+   "idx": 352,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シェルガト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:353",
+   "idx": 353,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブランチパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:354",
+   "idx": 354,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブランシュエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:355",
+   "idx": 355,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アクチエッジ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:356",
+   "idx": 356,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アクチノパイク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:357",
+   "idx": 357,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タァナア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:358",
+   "idx": 358,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "タァニス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:359",
+   "idx": 359,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "トリニタァナ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:360",
+   "idx": 360,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヘルブレイド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:361",
+   "idx": 361,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "メガランチャー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:362",
+   "idx": 362,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ギガランチャー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:363",
+   "idx": 363,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プロトアクター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:364",
+   "idx": 364,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "テラランチャー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:365",
+   "idx": 365,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "リボルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:366",
+   "idx": 366,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "リボルバーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:367",
+   "idx": 367,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウランガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:368",
+   "idx": 368,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウラノスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:369",
+   "idx": 369,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バスター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:370",
+   "idx": 370,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バスター改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:371",
+   "idx": 371,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガイオス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:372",
+   "idx": 372,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バスタードソード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:373",
+   "idx": 373,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノコ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:374",
+   "idx": 374,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノッカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:375",
+   "idx": 375,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プリオ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:376",
+   "idx": 376,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プルトン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:377",
+   "idx": 377,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビッグランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:378",
+   "idx": 378,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "メガランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:379",
+   "idx": 379,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アメリランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:380",
+   "idx": 380,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ゴッドランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:381",
+   "idx": 381,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "モーニィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:382",
+   "idx": 382,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "モーニィス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:383",
+   "idx": 383,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "キュリウス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:384",
+   "idx": 384,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レェクイエム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:385",
+   "idx": 385,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グレネド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:386",
+   "idx": 386,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グレネドＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:387",
+   "idx": 387,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "バークレー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:388",
+   "idx": 388,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グレネードカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:389",
+   "idx": 389,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アビーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:390",
+   "idx": 390,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アビオンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:391",
+   "idx": 391,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カリホルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:392",
+   "idx": 392,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スワロウガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:393",
+   "idx": 393,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "野太刀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:394",
+   "idx": 394,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "野太刀改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:395",
+   "idx": 395,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ナガマキ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:396",
+   "idx": 396,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ナガマキ真",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:397",
+   "idx": 397,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "デク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:398",
+   "idx": 398,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "フェデク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:399",
+   "idx": 399,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ディック",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:400",
+   "idx": 400,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ギガース",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:401",
+   "idx": 401,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノクターン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:402",
+   "idx": 402,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "プレリュード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:403",
+   "idx": 403,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "メンデランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:404",
+   "idx": 404,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シンフォニー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:405",
+   "idx": 405,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヒプノス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:406",
+   "idx": 406,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "エレバス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:407",
+   "idx": 407,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ノーベサイス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:408",
+   "idx": 408,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ナイトメア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:409",
+   "idx": 409,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "イェーガー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:410",
+   "idx": 410,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "イェーガーＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:411",
+   "idx": 411,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ロレンサー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:412",
+   "idx": 412,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ファルコン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:413",
+   "idx": 413,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ハァンマ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:414",
+   "idx": 414,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "デスハァンマ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:415",
+   "idx": 415,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スレッジハンマー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:416",
+   "idx": 416,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ダイナスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:417",
+   "idx": 417,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カノンポッド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:418",
+   "idx": 418,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カノンポッドＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:419",
+   "idx": 419,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ドブナカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:420",
+   "idx": 420,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ラキエータカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:421",
+   "idx": 421,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "スターガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:422",
+   "idx": 422,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ギャラクシーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:423",
+   "idx": 423,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "シーボルガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:424",
+   "idx": 424,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アルバトロスガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:425",
+   "idx": 425,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "へクトル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:426",
+   "idx": 426,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "へクトル改",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:427",
+   "idx": 427,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "デュランダル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:428",
+   "idx": 428,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レーヴァティン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:429",
+   "idx": 429,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビタ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:430",
+   "idx": 430,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:431",
+   "idx": 431,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビイガ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:432",
+   "idx": 432,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ビタス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:433",
+   "idx": 433,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ダイノランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:434",
+   "idx": 434,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "マムートタスク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:435",
+   "idx": 435,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブレイブランス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:436",
+   "idx": 436,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "グングニイル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:437",
+   "idx": 437,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブランチェ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:438",
+   "idx": 438,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブランチェスカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:439",
+   "idx": 439,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ダルムファング",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:440",
+   "idx": 440,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ヴォルテックス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:441",
+   "idx": 441,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジェットカノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:442",
+   "idx": 442,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ジェットカノンＲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:443",
+   "idx": 443,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レントガノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:444",
+   "idx": 444,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "レントヴァレリ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:445",
+   "idx": 445,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "モールガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:446",
+   "idx": 446,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "モラ・モラガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:447",
+   "idx": 447,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ウンビーガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:448",
+   "idx": 448,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "アグライアガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:449",
+   "idx": 449,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソードエッヂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:450",
+   "idx": 450,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソードエッヂα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:451",
+   "idx": 451,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソードエッヂβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:452",
+   "idx": 452,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ソードエッヂγ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:453",
+   "idx": 453,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロウエッヂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:454",
+   "idx": 454,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロウエッヂα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:455",
+   "idx": 455,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロウエッヂβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:456",
+   "idx": 456,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロウエッヂγ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:457",
+   "idx": 457,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ランスエッヂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:458",
+   "idx": 458,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ランスエッヂα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:459",
+   "idx": 459,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ランスエッヂβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:460",
+   "idx": 460,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ランスエッヂγ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:461",
+   "idx": 461,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サイスエッヂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:462",
+   "idx": 462,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サイスエッヂα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:463",
+   "idx": 463,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サイスエッヂβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:464",
+   "idx": 464,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サイスエッヂγ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:465",
+   "idx": 465,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カノンエッヂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:466",
+   "idx": 466,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カノンエッヂα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:467",
+   "idx": 467,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カノンエッヂβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:468",
+   "idx": 468,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "カノンエッヂγ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:469",
+   "idx": 469,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガンエッヂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:470",
+   "idx": 470,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガンエッヂα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:471",
+   "idx": 471,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガンエッヂβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:472",
+   "idx": 472,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ガンエッヂγ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:473",
+   "idx": 473,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "剣テスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:474",
+   "idx": 474,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "クロウテスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:475",
+   "idx": 475,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ランステスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:476",
+   "idx": 476,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "サイステスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:477",
+   "idx": 477,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "ブーメランテスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:478",
+   "idx": 478,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "キャノンテスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:479",
+   "idx": 479,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "銃テスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:480",
+   "idx": 480,
+   "group": 0,
+   "box": "arms_name",
+   "jp": "一撃剣",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:481",
+   "idx": 481,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "制服",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:482",
+   "idx": 482,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "アベレージＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:483",
+   "idx": 483,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "アベレージＡα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:484",
+   "idx": 484,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "アベレージＡβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:485",
+   "idx": 485,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "アベレージＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:486",
+   "idx": 486,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "アベレージＢα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:487",
+   "idx": 487,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "アベレージＢβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:488",
+   "idx": 488,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "スピード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:489",
+   "idx": 489,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "スピードγ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:490",
+   "idx": 490,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "ヘヴィ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:491",
+   "idx": 491,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "ヘヴィα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:492",
+   "idx": 492,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "ヘヴィβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:493",
+   "idx": 493,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "フライ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:494",
+   "idx": 494,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "フライα",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:495",
+   "idx": 495,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "フライβ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:496",
+   "idx": 496,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "ストーン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:497",
+   "idx": 497,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "ガス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:498",
+   "idx": 498,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "リキッド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:499",
+   "idx": 499,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "メタル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:500",
+   "idx": 500,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "レアメタル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:501",
+   "idx": 501,
+   "group": 1,
+   "box": "armor_name",
+   "jp": "ウラン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:502",
+   "idx": 502,
+   "group": 2,
+   "box": "element_name",
+   "jp": "なし",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:503",
+   "idx": 503,
+   "group": 2,
+   "box": "element_name",
+   "jp": "スイソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:504",
+   "idx": 504,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ヘリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:505",
+   "idx": 505,
+   "group": 2,
+   "box": "element_name",
+   "jp": "リチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:506",
+   "idx": 506,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ベリリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:507",
+   "idx": 507,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ホウソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:508",
+   "idx": 508,
+   "group": 2,
+   "box": "element_name",
+   "jp": "タンソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:509",
+   "idx": 509,
+   "group": 2,
+   "box": "element_name",
+   "jp": "チッソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:510",
+   "idx": 510,
+   "group": 2,
+   "box": "element_name",
+   "jp": "サンソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:511",
+   "idx": 511,
+   "group": 2,
+   "box": "element_name",
+   "jp": "フッソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:512",
+   "idx": 512,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ネオン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:513",
+   "idx": 513,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ナトリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:514",
+   "idx": 514,
+   "group": 2,
+   "box": "element_name",
+   "jp": "マグネシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:515",
+   "idx": 515,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アルミニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:516",
+   "idx": 516,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ケイソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:517",
+   "idx": 517,
+   "group": 2,
+   "box": "element_name",
+   "jp": "リン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:518",
+   "idx": 518,
+   "group": 2,
+   "box": "element_name",
+   "jp": "イオウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:519",
+   "idx": 519,
+   "group": 2,
+   "box": "element_name",
+   "jp": "エンソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:520",
+   "idx": 520,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アルゴン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:521",
+   "idx": 521,
+   "group": 2,
+   "box": "element_name",
+   "jp": "カリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:522",
+   "idx": 522,
+   "group": 2,
+   "box": "element_name",
+   "jp": "カルシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:523",
+   "idx": 523,
+   "group": 2,
+   "box": "element_name",
+   "jp": "スカンジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:524",
+   "idx": 524,
+   "group": 2,
+   "box": "element_name",
+   "jp": "チタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:525",
+   "idx": 525,
+   "group": 2,
+   "box": "element_name",
+   "jp": "バナジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:526",
+   "idx": 526,
+   "group": 2,
+   "box": "element_name",
+   "jp": "クロム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:527",
+   "idx": 527,
+   "group": 2,
+   "box": "element_name",
+   "jp": "マンガン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:528",
+   "idx": 528,
+   "group": 2,
+   "box": "element_name",
+   "jp": "テツ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:529",
+   "idx": 529,
+   "group": 2,
+   "box": "element_name",
+   "jp": "コバルト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:530",
+   "idx": 530,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ニッケル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:531",
+   "idx": 531,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ドウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:532",
+   "idx": 532,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アエン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:533",
+   "idx": 533,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ガリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:534",
+   "idx": 534,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ゲルマニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:535",
+   "idx": 535,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ヒソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:536",
+   "idx": 536,
+   "group": 2,
+   "box": "element_name",
+   "jp": "セレン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:537",
+   "idx": 537,
+   "group": 2,
+   "box": "element_name",
+   "jp": "シュウソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:538",
+   "idx": 538,
+   "group": 2,
+   "box": "element_name",
+   "jp": "クリプトン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:539",
+   "idx": 539,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ルビジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:540",
+   "idx": 540,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ストロンチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:541",
+   "idx": 541,
+   "group": 2,
+   "box": "element_name",
+   "jp": "イットリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:542",
+   "idx": 542,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ジルコニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:543",
+   "idx": 543,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ニオブ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:544",
+   "idx": 544,
+   "group": 2,
+   "box": "element_name",
+   "jp": "モリブデン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:545",
+   "idx": 545,
+   "group": 2,
+   "box": "element_name",
+   "jp": "テクネチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:546",
+   "idx": 546,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ルテニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:547",
+   "idx": 547,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ロジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:548",
+   "idx": 548,
+   "group": 2,
+   "box": "element_name",
+   "jp": "パラジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:549",
+   "idx": 549,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ギン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:550",
+   "idx": 550,
+   "group": 2,
+   "box": "element_name",
+   "jp": "カドミウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:551",
+   "idx": 551,
+   "group": 2,
+   "box": "element_name",
+   "jp": "インジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:552",
+   "idx": 552,
+   "group": 2,
+   "box": "element_name",
+   "jp": "スズ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:553",
+   "idx": 553,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アンチモン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:554",
+   "idx": 554,
+   "group": 2,
+   "box": "element_name",
+   "jp": "テルル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:555",
+   "idx": 555,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ヨウソ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:556",
+   "idx": 556,
+   "group": 2,
+   "box": "element_name",
+   "jp": "キセノン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:557",
+   "idx": 557,
+   "group": 2,
+   "box": "element_name",
+   "jp": "セシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:558",
+   "idx": 558,
+   "group": 2,
+   "box": "element_name",
+   "jp": "バリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:559",
+   "idx": 559,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ランタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:560",
+   "idx": 560,
+   "group": 2,
+   "box": "element_name",
+   "jp": "セリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:561",
+   "idx": 561,
+   "group": 2,
+   "box": "element_name",
+   "jp": "プラセオジム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:562",
+   "idx": 562,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ネオジム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:563",
+   "idx": 563,
+   "group": 2,
+   "box": "element_name",
+   "jp": "プロメチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:564",
+   "idx": 564,
+   "group": 2,
+   "box": "element_name",
+   "jp": "サマリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:565",
+   "idx": 565,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ユウロピウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:566",
+   "idx": 566,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ガドリニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:567",
+   "idx": 567,
+   "group": 2,
+   "box": "element_name",
+   "jp": "テルビウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:568",
+   "idx": 568,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ジスプロシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:569",
+   "idx": 569,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ホルミウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:570",
+   "idx": 570,
+   "group": 2,
+   "box": "element_name",
+   "jp": "エルビウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:571",
+   "idx": 571,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ツリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:572",
+   "idx": 572,
+   "group": 2,
+   "box": "element_name",
+   "jp": "イッテルビウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:573",
+   "idx": 573,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ルテチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:574",
+   "idx": 574,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ハフニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:575",
+   "idx": 575,
+   "group": 2,
+   "box": "element_name",
+   "jp": "タンタル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:576",
+   "idx": 576,
+   "group": 2,
+   "box": "element_name",
+   "jp": "タングステン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:577",
+   "idx": 577,
+   "group": 2,
+   "box": "element_name",
+   "jp": "レニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:578",
+   "idx": 578,
+   "group": 2,
+   "box": "element_name",
+   "jp": "オスミウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:579",
+   "idx": 579,
+   "group": 2,
+   "box": "element_name",
+   "jp": "イリジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:580",
+   "idx": 580,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ハッキン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:581",
+   "idx": 581,
+   "group": 2,
+   "box": "element_name",
+   "jp": "キン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:582",
+   "idx": 582,
+   "group": 2,
+   "box": "element_name",
+   "jp": "スイギン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:583",
+   "idx": 583,
+   "group": 2,
+   "box": "element_name",
+   "jp": "タリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:584",
+   "idx": 584,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ナマリ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:585",
+   "idx": 585,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ビスマス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:586",
+   "idx": 586,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ポロニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:587",
+   "idx": 587,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アスタチン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:588",
+   "idx": 588,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ラドン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:589",
+   "idx": 589,
+   "group": 2,
+   "box": "element_name",
+   "jp": "フランシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:590",
+   "idx": 590,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ラジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:591",
+   "idx": 591,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アクチニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:592",
+   "idx": 592,
+   "group": 2,
+   "box": "element_name",
+   "jp": "トリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:593",
+   "idx": 593,
+   "group": 2,
+   "box": "element_name",
+   "jp": "プロトアクチニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:594",
+   "idx": 594,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウラン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:595",
+   "idx": 595,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ネプツニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:596",
+   "idx": 596,
+   "group": 2,
+   "box": "element_name",
+   "jp": "プルトニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:597",
+   "idx": 597,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アメリシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:598",
+   "idx": 598,
+   "group": 2,
+   "box": "element_name",
+   "jp": "キュリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:599",
+   "idx": 599,
+   "group": 2,
+   "box": "element_name",
+   "jp": "バークリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:600",
+   "idx": 600,
+   "group": 2,
+   "box": "element_name",
+   "jp": "カリホルニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:601",
+   "idx": 601,
+   "group": 2,
+   "box": "element_name",
+   "jp": "アインスタイニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:602",
+   "idx": 602,
+   "group": 2,
+   "box": "element_name",
+   "jp": "フェルミウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:603",
+   "idx": 603,
+   "group": 2,
+   "box": "element_name",
+   "jp": "メンデレビウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:604",
+   "idx": 604,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ノーベリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:605",
+   "idx": 605,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ローレンシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:606",
+   "idx": 606,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ラザホージウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:607",
+   "idx": 607,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ドブニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:608",
+   "idx": 608,
+   "group": 2,
+   "box": "element_name",
+   "jp": "シーボーギウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:609",
+   "idx": 609,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ボーリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:610",
+   "idx": 610,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ハッシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:611",
+   "idx": 611,
+   "group": 2,
+   "box": "element_name",
+   "jp": "マイトネリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:612",
+   "idx": 612,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ダームスタチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:613",
+   "idx": 613,
+   "group": 2,
+   "box": "element_name",
+   "jp": "レントゲニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:614",
+   "idx": 614,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウンウンビウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:615",
+   "idx": 615,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウンウントリウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:616",
+   "idx": 616,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウンウンクアジウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:617",
+   "idx": 617,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウンウンペンチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:618",
+   "idx": 618,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウンウンヘキシウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:619",
+   "idx": 619,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウンウンセプチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:620",
+   "idx": 620,
+   "group": 2,
+   "box": "element_name",
+   "jp": "ウンウンオクチウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:621",
+   "idx": 621,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "なし",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:622",
+   "idx": 622,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "H",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:623",
+   "idx": 623,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "He",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:624",
+   "idx": 624,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Li",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:625",
+   "idx": 625,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Be",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:626",
+   "idx": 626,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "B",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:627",
+   "idx": 627,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "C",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:628",
+   "idx": 628,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "N",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:629",
+   "idx": 629,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "O",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:630",
+   "idx": 630,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "F",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:631",
+   "idx": 631,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ne",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:632",
+   "idx": 632,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Na",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:633",
+   "idx": 633,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Mg",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:634",
+   "idx": 634,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Al",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:635",
+   "idx": 635,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Si",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:636",
+   "idx": 636,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "P",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:637",
+   "idx": 637,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "S",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:638",
+   "idx": 638,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Cl",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:639",
+   "idx": 639,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ar",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:640",
+   "idx": 640,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "K",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:641",
+   "idx": 641,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ca",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:642",
+   "idx": 642,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Sc",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:643",
+   "idx": 643,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ti",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:644",
+   "idx": 644,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "V",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:645",
+   "idx": 645,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Cr",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:646",
+   "idx": 646,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Mn",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:647",
+   "idx": 647,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Fe",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:648",
+   "idx": 648,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Co",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:649",
+   "idx": 649,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ni",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:650",
+   "idx": 650,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Cu",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:651",
+   "idx": 651,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Zn",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:652",
+   "idx": 652,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ga",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:653",
+   "idx": 653,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ge",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:654",
+   "idx": 654,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "As",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:655",
+   "idx": 655,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Se",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:656",
+   "idx": 656,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Br",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:657",
+   "idx": 657,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Kr",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:658",
+   "idx": 658,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Rb",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:659",
+   "idx": 659,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Sr",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:660",
+   "idx": 660,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Y",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:661",
+   "idx": 661,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Zr",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:662",
+   "idx": 662,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Nb",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:663",
+   "idx": 663,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Mo",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:664",
+   "idx": 664,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Tc",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:665",
+   "idx": 665,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ru",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:666",
+   "idx": 666,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Rh",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:667",
+   "idx": 667,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Pd",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:668",
+   "idx": 668,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ag",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:669",
+   "idx": 669,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Cd",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:670",
+   "idx": 670,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "In",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:671",
+   "idx": 671,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Sn",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:672",
+   "idx": 672,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Sb",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:673",
+   "idx": 673,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Te",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:674",
+   "idx": 674,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "I",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:675",
+   "idx": 675,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Xe",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:676",
+   "idx": 676,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Cs",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:677",
+   "idx": 677,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ba",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:678",
+   "idx": 678,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "La",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:679",
+   "idx": 679,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ce",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:680",
+   "idx": 680,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Pr",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:681",
+   "idx": 681,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Nd",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:682",
+   "idx": 682,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Pm",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:683",
+   "idx": 683,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Sm",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:684",
+   "idx": 684,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Eu",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:685",
+   "idx": 685,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Gd",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:686",
+   "idx": 686,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Tb",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:687",
+   "idx": 687,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Dy",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:688",
+   "idx": 688,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ho",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:689",
+   "idx": 689,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Er",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:690",
+   "idx": 690,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Tm",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:691",
+   "idx": 691,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Yb",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:692",
+   "idx": 692,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Lu",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:693",
+   "idx": 693,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Hf",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:694",
+   "idx": 694,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ta",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:695",
+   "idx": 695,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "W",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:696",
+   "idx": 696,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Re",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:697",
+   "idx": 697,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Os",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:698",
+   "idx": 698,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ir",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:699",
+   "idx": 699,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Pt",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:700",
+   "idx": 700,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Au",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:701",
+   "idx": 701,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Hg",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:702",
+   "idx": 702,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Tl",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:703",
+   "idx": 703,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Pb",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:704",
+   "idx": 704,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Bi",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:705",
+   "idx": 705,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Po",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:706",
+   "idx": 706,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "At",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:707",
+   "idx": 707,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Rn",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:708",
+   "idx": 708,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Fr",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:709",
+   "idx": 709,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ra",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:710",
+   "idx": 710,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ac",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:711",
+   "idx": 711,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Th",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:712",
+   "idx": 712,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Pa",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:713",
+   "idx": 713,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "U",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:714",
+   "idx": 714,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Np",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:715",
+   "idx": 715,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Pu",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:716",
+   "idx": 716,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Am",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:717",
+   "idx": 717,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Cm",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:718",
+   "idx": 718,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Bk",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:719",
+   "idx": 719,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Cf",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:720",
+   "idx": 720,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Es",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:721",
+   "idx": 721,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Fm",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:722",
+   "idx": 722,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Md",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:723",
+   "idx": 723,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "No",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:724",
+   "idx": 724,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Lr",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:725",
+   "idx": 725,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Rf",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:726",
+   "idx": 726,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Db",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:727",
+   "idx": 727,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Sg",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:728",
+   "idx": 728,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Bh",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:729",
+   "idx": 729,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Hs",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:730",
+   "idx": 730,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Mt",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:731",
+   "idx": 731,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Ds",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:732",
+   "idx": 732,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Rg",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:733",
+   "idx": 733,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Uub",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:734",
+   "idx": 734,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Uut",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:735",
+   "idx": 735,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Uuq",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:736",
+   "idx": 736,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Uup",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:737",
+   "idx": 737,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Uuh",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:738",
+   "idx": 738,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Uus",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:739",
+   "idx": 739,
+   "group": 3,
+   "box": "element_symbol",
+   "jp": "Uuo",
+   "en": "",
+   "status": "data",
+   "notes": "symbol"
+  },
+  {
+   "id": "MessName:740",
+   "idx": 740,
+   "group": 4,
+   "box": "element_state",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "placeholder"
+  },
+  {
+   "id": "MessName:741",
+   "idx": 741,
+   "group": 4,
+   "box": "element_state",
+   "jp": "ガス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:742",
+   "idx": 742,
+   "group": 4,
+   "box": "element_state",
+   "jp": "リキッド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:743",
+   "idx": 743,
+   "group": 4,
+   "box": "element_state",
+   "jp": "メタル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:744",
+   "idx": 744,
+   "group": 4,
+   "box": "element_state",
+   "jp": "レアメタル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:745",
+   "idx": 745,
+   "group": 4,
+   "box": "element_state",
+   "jp": "ストーン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:746",
+   "idx": 746,
+   "group": 4,
+   "box": "element_state",
+   "jp": "ウラン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:747",
+   "idx": 747,
+   "group": 5,
+   "box": "element_rank",
+   "jp": "Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:748",
+   "idx": 748,
+   "group": 5,
+   "box": "element_rank",
+   "jp": "Ｃ＋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:749",
+   "idx": 749,
+   "group": 5,
+   "box": "element_rank",
+   "jp": "Ｂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:750",
+   "idx": 750,
+   "group": 5,
+   "box": "element_rank",
+   "jp": "Ｂ＋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:751",
+   "idx": 751,
+   "group": 5,
+   "box": "element_rank",
+   "jp": "Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:752",
+   "idx": 752,
+   "group": 5,
+   "box": "element_rank",
+   "jp": "Ｓ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:753",
+   "idx": 753,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "placeholder"
+  },
+  {
+   "id": "MessName:754",
+   "idx": 754,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "ジャンプ力アップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:755",
+   "idx": 755,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "マヒこうかアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:756",
+   "idx": 756,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "カジュウこうかアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:757",
+   "idx": 757,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "ドク・ヤケドたいせいアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:758",
+   "idx": 758,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "マヒ・カジュウたいせいアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:759",
+   "idx": 759,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "オセンたいせいアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:760",
+   "idx": 760,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "ＡＴアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:761",
+   "idx": 761,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "ＤＦアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:762",
+   "idx": 762,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "かいふく力アップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:763",
+   "idx": 763,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "メディカルボタン＋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:764",
+   "idx": 764,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "じょうたいいじょう時間アップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:765",
+   "idx": 765,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "カガク変化アップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:766",
+   "idx": 766,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "元素ドロップアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:767",
+   "idx": 767,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "ＡＴアップ＋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:768",
+   "idx": 768,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "ＤＦアップ＋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:769",
+   "idx": 769,
+   "group": 6,
+   "box": "ability_name",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "placeholder"
+  },
+  {
+   "id": "MessName:770",
+   "idx": 770,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "placeholder"
+  },
+  {
+   "id": "MessName:771",
+   "idx": 771,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "高くジャンプすることが{nl}できるようになる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:772",
+   "idx": 772,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸに　こうげきすると{nl}マヒを　起こしやすくなる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:773",
+   "idx": 773,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸに　こうげきすると{nl}カジュウを　起こしやすくなる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:774",
+   "idx": 774,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸからこうげきを受けたとき{nl}ドクやヤケドに　かかりにくくなる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:775",
+   "idx": 775,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸからこうげきを受けたとき{nl}マヒやカジュウに{nl}かかりにくくなる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:776",
+   "idx": 776,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸからこうげきを受けたとき{nl}オセンに　かかりにくくなる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:777",
+   "idx": 777,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸへこうげきしたときの{nl}ダメージが多くなる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:778",
+   "idx": 778,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸから受けた{nl}ダメージが少なくなる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:779",
+   "idx": 779,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＨＰボールの　せいめいりょくが{nl}なおりやすくなる{nl}チームメイトもなおりやすくなる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:780",
+   "idx": 780,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "すべての　じょうたいいじょうを{nl}なおすことができる{nl}チームメイトもなおせる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:781",
+   "idx": 781,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸにあたえる{nl}じょうたいいじょうの時間が{nl}長くなる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:782",
+   "idx": 782,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "カガク変化が起こりやすくなったり{nl}かかる時間が長くなる{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:783",
+   "idx": 783,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸが元素を落としやすくなる{nl}きちょうな元素を落とすこともある{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:784",
+   "idx": 784,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸへこうげきしたときの{nl}ダメージがとても多くなるが{nl}受けるダメージがふえる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:785",
+   "idx": 785,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "ＱＥＸから受けた{nl}ダメージがとても少なくなるが{nl}あたえるダメージがへる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:786",
+   "idx": 786,
+   "group": 7,
+   "box": "ability_desc",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "placeholder"
+  },
+  {
+   "id": "MessName:787",
+   "idx": 787,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "カムリ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:788",
+   "idx": 788,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "ニソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:789",
+   "idx": 789,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "フタバ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:790",
+   "idx": 790,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "ハジシ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:791",
+   "idx": 791,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "シダレ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:792",
+   "idx": 792,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "フウモン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:793",
+   "idx": 793,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "モウシン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:794",
+   "idx": 794,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "ココリ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:795",
+   "idx": 795,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "ミズニシキ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:796",
+   "idx": 796,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "ドクタマ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:797",
+   "idx": 797,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "カマイリメ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:798",
+   "idx": 798,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "オニメ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:799",
+   "idx": 799,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "コセキリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:800",
+   "idx": 800,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "ムレバチ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:801",
+   "idx": 801,
+   "group": 8,
+   "box": "qex_name",
+   "jp": "トット",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:802",
+   "idx": 802,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "-",
+   "en": "",
+   "status": "data",
+   "notes": "placeholder"
+  },
+  {
+   "id": "MessName:803",
+   "idx": 803,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オニヨロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:804",
+   "idx": 804,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オニヨロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:805",
+   "idx": 805,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オニヨロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:806",
+   "idx": 806,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オニヨロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:807",
+   "idx": 807,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オニヨロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:808",
+   "idx": 808,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オニヨロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:809",
+   "idx": 809,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オニヨロイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:810",
+   "idx": 810,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "コケガミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:811",
+   "idx": 811,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "コケガミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:812",
+   "idx": 812,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "コケガミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:813",
+   "idx": 813,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "コケガミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:814",
+   "idx": 814,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "コケガミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:815",
+   "idx": 815,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ミズガミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:816",
+   "idx": 816,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ミズガミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:817",
+   "idx": 817,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ドングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:818",
+   "idx": 818,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ギングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:819",
+   "idx": 819,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ギングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:820",
+   "idx": 820,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ギングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:821",
+   "idx": 821,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ギングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:822",
+   "idx": 822,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ギングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:823",
+   "idx": 823,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ギングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:824",
+   "idx": 824,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ギングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:825",
+   "idx": 825,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ダイミョウアブ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:826",
+   "idx": 826,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ダイミョウアブ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:827",
+   "idx": 827,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ダイオウアブ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:828",
+   "idx": 828,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ダイオウアブ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:829",
+   "idx": 829,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オンソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:830",
+   "idx": 830,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オンソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:831",
+   "idx": 831,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オンソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:832",
+   "idx": 832,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オンソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:833",
+   "idx": 833,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オンソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:834",
+   "idx": 834,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オンソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:835",
+   "idx": 835,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オンソク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:836",
+   "idx": 836,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ニビノカミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:837",
+   "idx": 837,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ニビノカミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:838",
+   "idx": 838,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ニビノカミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:839",
+   "idx": 839,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ニビノカミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:840",
+   "idx": 840,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ニビノカミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:841",
+   "idx": 841,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ニビノカミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:842",
+   "idx": 842,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:843",
+   "idx": 843,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:844",
+   "idx": 844,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウジン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:845",
+   "idx": 845,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:846",
+   "idx": 846,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウジン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:847",
+   "idx": 847,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウジン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:848",
+   "idx": 848,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウジン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:849",
+   "idx": 849,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウジン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:850",
+   "idx": 850,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "フユノリュウジン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:851",
+   "idx": 851,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:852",
+   "idx": 852,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:853",
+   "idx": 853,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:854",
+   "idx": 854,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:855",
+   "idx": 855,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:856",
+   "idx": 856,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:857",
+   "idx": 857,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:858",
+   "idx": 858,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:859",
+   "idx": 859,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "カイオウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:860",
+   "idx": 860,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ツチオニ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:861",
+   "idx": 861,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ジゲンノリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:862",
+   "idx": 862,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オオカゼノリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:863",
+   "idx": 863,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オオカゼノリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:864",
+   "idx": 864,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "オオカゼノリュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:865",
+   "idx": 865,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "エンユウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:866",
+   "idx": 866,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "エンユウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:867",
+   "idx": 867,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "エンユウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:868",
+   "idx": 868,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "エンユウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:869",
+   "idx": 869,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "エンユウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:870",
+   "idx": 870,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "エンユウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:871",
+   "idx": 871,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "エンユウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:872",
+   "idx": 872,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "カイオウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:873",
+   "idx": 873,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "カイオウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:874",
+   "idx": 874,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "カイオウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:875",
+   "idx": 875,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "カイオウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:876",
+   "idx": 876,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "カイオウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:877",
+   "idx": 877,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ムシャブカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:878",
+   "idx": 878,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ムシャブカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:879",
+   "idx": 879,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ムシャブカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:880",
+   "idx": 880,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "サムライブカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:881",
+   "idx": 881,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "サムライブカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:882",
+   "idx": 882,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ムシャブカ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:883",
+   "idx": 883,
+   "group": 9,
+   "box": "boss_name",
+   "jp": "ドングウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessName:884",
+   "idx": 884,
+   "group": 10,
+   "box": "debug_fmt",
+   "jp": "Player {num:0001} / {num:0002}",
+   "en": "",
+   "status": "data",
+   "notes": "debug-fmt"
+  },
+  {
+   "id": "MessName:885",
+   "idx": 885,
+   "group": 10,
+   "box": "debug_fmt",
+   "jp": "Enemy  {num:0001} / {num:0002} ID {num:0003}",
+   "en": "",
+   "status": "data",
+   "notes": "debug-fmt"
+  }
+ ]
+}

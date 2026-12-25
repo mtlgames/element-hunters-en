@@ -1,0 +1,2389 @@
+{
+ "file": "mess/MessInfo.dat",
+ "groups": [
+  0,
+  119
+ ],
+ "entries": [
+  {
+   "id": "MessInfo:0",
+   "idx": 0,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:1",
+   "idx": 1,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "うちゅうで１番多い元素{nl}空気よりも軽いので{nl}昔は空へとばすために{nl}気球に入れられたりした{nl}もやしても水ができるだけなので{nl}クリーンなエネルギーとして{nl}今では注目されている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:2",
+   "idx": 2,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "空気よりも軽い元素{nl}スイソよりも安全なので{nl}風船の中に入れたりする{nl}全ての元素の中で　ただひとつ{nl}こおらない元素でもある{nl}すいこむとアヒルのような{nl}声になる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:3",
+   "idx": 3,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "１番軽い金ぞく元素{nl}電気をためやすくて軽いので{nl}けいたい電話の電池などに{nl}使われるようになった{nl}電気自動車にも使われる{nl}量（りょう）が少ないので{nl}世界中がほしがっている元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:4",
+   "idx": 4,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "とても軽くてがんじょうな元素{nl}バネなどのざいりょうになるが{nl}うちゅうを見るための{nl}ぼうえんきょうの一部にも{nl}使われていたりする{nl}ほうせきのエメラルドの中にも{nl}入っている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:5",
+   "idx": 5,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ねつに強い元素{nl}ガラスにまぜることで{nl}ねつに強いガラスになる{nl}ねつに強いかべにふくまれる{nl}こともある{nl}世界一強い磁石（じしゃく）の{nl}原りょうにもなっている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:6",
+   "idx": 6,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "人間をふくめたすべての生き物の{nl}キホンとなっている元素{nl}水分をのぞいた人の体の{nl}６０％ほどはタンソである{nl}石油や石炭などのしげんや{nl}えんぴつやダイヤモンドの{nl}原りょうでもある",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:7",
+   "idx": 7,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "空気中に１番多くふくまれる元素{nl}人の体にもひつような元素だが{nl}空気からは取りこめない{nl}空気中のチッソをバクテリアが{nl}アンモニアにかえ　それを植物が{nl}取りこむことによって　やがて{nl}人が取りこむことができる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:8",
+   "idx": 8,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "空気中に多くふくまれる元素{nl}人間が生きていくためには{nl}なくてはならないもので{nl}こきゅうによって体内に取りこむ{nl}ものをもやすのにもひつよう{nl}スイソとはんのうして水になる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:9",
+   "idx": 9,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "はみがきこに入っている元素{nl}水をはじくフッソの化合物は{nl}フライパンなどの道具を{nl}守るために使われたりもする{nl}めずらしい使われ方では{nl}ロケットのねんりょうの中にも{nl}入っていたりする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:10",
+   "idx": 10,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "安定した元素で{nl}ガラスかんに入れて電気を流して{nl}赤いネオンサインに使われる{nl}ちなみにヘリウムやアルゴン{nl}クリプトンなどの安定したなかま{nl}の元素もネオンサインに使われ{nl}ちがう色で光る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:11",
+   "idx": 11,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "エンソとの化合物である{nl}塩化（えんか）ナトリウムが{nl}食塩（しょくえん）の主な{nl}せい分として有名{nl}ナトリウムそのものは{nl}金ぞくのなかまになる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:12",
+   "idx": 12,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "とても軽い元素で合金として{nl}ノートパソコンなどに使われる{nl}海水の中にも多くふくまれる{nl}とうふをかためるために{nl}使われる「にがり」は化合物の{nl}塩化（えんか）マグネシウムだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:13",
+   "idx": 13,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "軽くて細工しやすい元素{nl}アルミカンや１円玉の原りょう{nl}今では身近にある元素だが{nl}昔は化合物の{nl}さんかアルミニウムから{nl}取り出すことがむずかしく{nl}とてもきちょうだった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:14",
+   "idx": 14,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ガラスやシリコーンに{nl}ふくまれる元素{nl}半導体（はんどうたい）として{nl}パソコンなどの電子機器{nl}（でんしきき）に　広く{nl}使われている{nl}さん業のコメとよばれている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:15",
+   "idx": 15,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "もえやすいために{nl}マッチに使われる元素{nl}チッソとカリウムと合わせて{nl}肥料（ひりょう）の三大元素と{nl}されている{nl}生物にとってひつような元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:16",
+   "idx": 16,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "火山などによくある元素で{nl}一部の温せんにふくまれている{nl}ことでも有名{nl}スイソとの化合物の{nl}硫化水素（りゅうかすいそ）は{nl}どくとくのにおいを持つが{nl}イオウ自体はにおわない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:17",
+   "idx": 17,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "水道の水にしょうどくのために{nl}ふくまれていることで有名{nl}ほかには　服などを白くする{nl}ひょうはくざいとしてせんざいに{nl}入っていることがある{nl}また　プラスチックにも{nl}ふくまれていることがある",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:18",
+   "idx": 18,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "空気の中にもふくまれる{nl}安定した元素{nl}電球の中に入れられたりする{nl}また　食べ物のしんせんさを{nl}たもつために食べ物のふくろの{nl}中に空気のかわりに{nl}入れられたりする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:19",
+   "idx": 19,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "チッソとリンと合わせて{nl}肥料（ひりょう）の三大元素と{nl}されている{nl}植物だけでなく人間にも{nl}大切なもののため{nl}食品に入れられることもある",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:20",
+   "idx": 20,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "人などの動物の骨（ほね）に{nl}ふくまれる元素{nl}人の生活の中では{nl}セメントなどとして使われ{nl}大理石やサンゴにもふくまれる{nl}しょうにゅう石の中にも{nl}ふくまれている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:21",
+   "idx": 21,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "少ない元素で{nl}あまり人に使われることもない{nl}アルミニウムとの合金として{nl}使われたりすることもあるが{nl}少ないためにねだんが高く{nl}チタンなどのほうが{nl}よく使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:22",
+   "idx": 22,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "海水などの水にも強く{nl}ねつにも強くてがんじょうな元素{nl}地球に多くある元素なのだが{nl}昔は取り出すのがむずかしかく{nl}あまり使われていなかったが{nl}さいきんでは　車やロケットなど{nl}多くのものに使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:23",
+   "idx": 23,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "はがねにくわえることで{nl}強くなったりさびにくくなったり{nl}する元素{nl}また　エビやカニ　パセリなどの{nl}食品にもふくまれており{nl}さらには石油や石炭にもふくまれ{nl}広くそんざいする元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:24",
+   "idx": 24,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "さびにくいというとくせいが{nl}あるため　テツのメッキなどに{nl}使われることがある{nl}色あざやかなため　昔は{nl}絵の具などに使われていた{nl}ルビーやエメラルドの色の{nl}元になっている元素でもある",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:25",
+   "idx": 25,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "電池の原りょうとして{nl}使われていることで有名{nl}化合物の二サンカマンガンは{nl}カサンカスイソを水とサンソに{nl}ぶんかいする理科のじっけんに{nl}使われたりもする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:26",
+   "idx": 26,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "もっとも大量（たいりょう）に{nl}使われている金ぞくの元素{nl}車やたて物　きかいなどの{nl}ざいりょうであるだけでなく{nl}血えきの中にもふくまれて{nl}いるので　人にとっても{nl}とても大切な元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:27",
+   "idx": 27,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "絵の具の原りょうにも{nl}使われている元素{nl}合金のざいりょうにもなり{nl}ジェットエンジンなどの{nl}パーツにもふくまれている{nl}少しの量（りょう）ではあるが{nl}人の体にもひつような元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:28",
+   "idx": 28,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "さびにくいため{nl}よくメッキに使われる元素{nl}チタンと合金にすることで{nl}元の形をきおくして{nl}決まった温度になると{nl}その形にもどるせいしつを持つ{nl}けいじょうきおく合金の原りょう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:29",
+   "idx": 29,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ギンの次に電気をよく通す元素{nl}電線などに使われる{nl}１０円玉などのお金にも多く{nl}使われている{nl}オリンピックなどの大会では{nl}キン　ギンの次のメダルとして{nl}使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:30",
+   "idx": 30,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "古くからドウとの合金である{nl}しんちゅうとして使われてきた{nl}屋根などに使われるトタンは{nl}うすいテツの板にアエンでメッキ{nl}をしたもののことを言う{nl}他には　電池の中にも{nl}使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:31",
+   "idx": 31,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "あるていどの高温でも{nl}じょうはつしないため{nl}温度計にも使われる元素{nl}人の手に乗せると　体温でとけ{nl}温度のひくい場所にうつすと{nl}また　かたまる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:32",
+   "idx": 32,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "トランジスタや発光ダイオードに{nl}使われる元素{nl}昔はとてもきちょうと{nl}されていたが{nl}同じ半導体（はんどうたい）{nl}でもケイソの方が{nl}今では注目されている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:33",
+   "idx": 33,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "生物に対してのどくせいが強い{nl}そのせいしつをりようして{nl}農薬などに使われる{nl}また　古くはエジプトで{nl}アイシャドウの原りょうとして{nl}使われていたこともあるという{nl}れきしを持つ元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:34",
+   "idx": 34,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "光を当てることで{nl}電気が流れるようになる{nl}光電導性（ひかりでんどうせい）{nl}を持った元素で　コピー機（き）{nl}などに使われている{nl}ギリシャ神話の月の女神である{nl}「セレネ」から名前がついた元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:35",
+   "idx": 35,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ギリシャ語で悪臭（あくしゅう）{nl}の意味のブロモスから名がついた{nl}強いにおいを持つ元素だが{nl}海水中にもふくまれている{nl}そめものに使われたり{nl}ギンとの化合物が写真の{nl}フィルムにも使われたりしている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:36",
+   "idx": 36,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ギリシャ語で「かくれたもの」の{nl}意味のクリプトスから{nl}名前がついた元素{nl}安定した元素のなかまで{nl}空気中にわずかにふくまれ{nl}写真をとる時のストロボや{nl}電球にも使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:37",
+   "idx": 37,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ラテン語で「深紅（しんく）」{nl}という意味のルビディスから{nl}名前がついた元素{nl}ほうせきのルビーと{nl}名前の由来（ゆらい）は{nl}同じだが　ルビーにこの元素は{nl}ふくまれていない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:38",
+   "idx": 38,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "花火の赤い色を作っている元素{nl}昔の時間を計るために使われる{nl}こともあり　これにより{nl}地球が生まれたのが４６おく年前{nl}だということなどが分かる{nl}名前は発見された場所の{nl}ストロンチアンにちなんでいる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:39",
+   "idx": 39,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "発見された場所　イッテルビーに{nl}ちなんで　名前がつけられた元素{nl}モナズ石などにふくまれる{nl}アルミニウムとの化合物が{nl}レーザーの発生に使われる{nl}テレビの赤色の光を出すために{nl}使われることもある",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:40",
+   "idx": 40,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ねつに強いため{nl}スペースシャトルの{nl}部品などに使われる元素{nl}もぞうダイヤモンドの原りょうと{nl}なることもある{nl}身近なところでは　はさみや{nl}ほうちょうにも使わている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:41",
+   "idx": 41,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ある温度で電気ていこうのない{nl}超伝導体（ちょうでんどうたい）{nl}になる元素{nl}むだなく電気を流せるので{nl}チタンとの合金は{nl}リニアモーターカーなどに{nl}使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:42",
+   "idx": 42,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "人体の酵素（こうそ）の{nl}中心となる必須（ひっす）元素{nl}名前のモリブデンは{nl}ギリシャ語で{nl}鉛（なまり）の意味がある{nl}ナマリとまちがいやすいために{nl}この名前になった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:43",
+   "idx": 43,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ギリシャ語で「人工」の{nl}意味を持つ元素{nl}この元素は自ぜんには{nl}ほとんどなく{nl}世界ではじめて人が作り出して{nl}発見された元素のため{nl}この名前がついた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:44",
+   "idx": 44,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ロシアで発見されたために{nl}ラテン語で「ロシア」の意味の{nl}「ルテニア」から{nl}名づけられた元素{nl}パソコンのハードディスクの{nl}容量（ようりょう）をとても{nl}ふやすのに役立った",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:45",
+   "idx": 45,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ギリシャ語で「バラ色」の意味{nl}を持つ「ロディオス」から{nl}名前がついた元素{nl}その名前に負けず　今では{nl}自動車のはいきガスを{nl}きれいにするために使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:46",
+   "idx": 46,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "この元素が発見される前の年に{nl}発見された小わく星の名前{nl}「パラス」にちなんで名前が{nl}つけられた元素{nl}スイソの精製（せいせい）にも{nl}使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:47",
+   "idx": 47,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "オリンピックで２番目のメダルに{nl}使われている金ぞくの元素{nl}光をよく反射（はんしゃ）する{nl}電気をもっともよく通す{nl}元素でもある{nl}さいきんをころす力もあるため{nl}病院などでもよく使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:48",
+   "idx": 48,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ニッケル・カドミウム電池に{nl}使われていることで有名{nl}黄色や赤色の顔料（がんりょう）{nl}の原りょうにもなる{nl}昔はメッキに{nl}よく使われていたが{nl}今はへっている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:49",
+   "idx": 49,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "液晶（えきしょう）テレビなどの{nl}とうめいな電極（でんきょく）に{nl}使われる元素{nl}発光ダイオードにも使われる{nl}この元素は少ないが{nl}液晶が多く使われるようになって{nl}きちょうになってきている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:50",
+   "idx": 50,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "よく合金として使われる元素{nl}テツの板にスズをメッキした{nl}ブリキは一部のおもちゃや{nl}缶詰（かんづめ）に使われる{nl}寒さによってもろくなるが{nl}これを昔の人は　スズが病気に{nl}かかったと思っていた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:51",
+   "idx": 51,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "紀元前（きげんぜん）{nl}４０００年のエジプトで{nl}すでに知られていた{nl}金ぞくの元素{nl}化合物がアイシャドウとして{nl}おけしょうに使われたと言われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:52",
+   "idx": 52,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ラテン語で「地球」の意味を持つ{nl}テルスから名前がついた元素{nl}他の元素と合わせて{nl}音のしずかなれいぞうこに{nl}使われたりする{nl}ＤＶＤディスクにも使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:53",
+   "idx": 53,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "うがい薬や　しょうどく薬の{nl}元になる元素{nl}海草に多くふくまれている{nl}ヨウソの化合物を空にまくことで{nl}人工てきに雨をふらせるのに{nl}使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:54",
+   "idx": 54,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "少ないねんりょうで遠くまで{nl}とばすことのできる{nl}イオンエンジンのねんりょう{nl}キセノンランプは光の強い{nl}ヘッドライトに使われる{nl}フッソとだけ　はんのうする{nl}ことができる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:55",
+   "idx": 55,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "１秒の長さを決めている元素{nl}セシウムを使った原子時計では{nl}３０万年に１秒くらいのずれしか{nl}生まれない{nl}このセシウムの作る時間が{nl}テレビや電話などで時ほうとして{nl}流れている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:56",
+   "idx": 56,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "レントゲンのけんさで　使われる{nl}硫酸（りゅうさん）バリウムで{nl}有名な元素{nl}これを飲んでから{nl}Ｘ線さつえいをすると{nl}胃（い）や腸（ちょう）の形が{nl}はっきりとうつる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:57",
+   "idx": 57,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる元素の{nl}なかまの中で１番はじめに{nl}見つかった元素{nl}化合物が高温超伝導{nl}（こうおんちょうでんどう）に{nl}なることが発見され{nl}超伝導フィーバーを起こした",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:58",
+   "idx": 58,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる元素の{nl}なかまの中で１番多い元素{nl}紫外線（しがいせん）をすい取る{nl}力が強いのでサングラスに{nl}使われている{nl}ディーゼル車のはいきガスを{nl}きれいにするためにも使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:59",
+   "idx": 59,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ひくい温度ではネオジムの磁石{nl}（じしゃく）より強い磁石になる{nl}やきものに使う黄緑色の{nl}上薬や　ゴーグルの色づけに{nl}使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:60",
+   "idx": 60,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ネオジムの磁石（じしゃく）は{nl}世界最強（せかいさいきょう）{nl}ギリシャ語で「新しい」という{nl}意味のネオスと「ふたご」の意味{nl}のジジモスから名前がついた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:61",
+   "idx": 61,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる元素の{nl}なかまの中でこの元素だけが{nl}人工で作られたもの{nl}ギリシャ神話の神で人間に火を{nl}あたえたためにはりつけに{nl}されたプロメテウス{nl}にちなんで名前がついた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:62",
+   "idx": 62,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}サマリウムの中には{nl}放射能（ほうしゃのう）を{nl}放ってネオジムになるまで{nl}１０００おく年かかるものがあり{nl}うちゅうの時間を調べるのに使う",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:63",
+   "idx": 63,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ヨーロッパにちなんで{nl}名前がつけられた{nl}カラーテレビの赤い色の元が{nl}この元素で　けいこうとうにも{nl}使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:64",
+   "idx": 64,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}磁石（じしゃく）になるせいしつ{nl}が強いので　磁場（じば）を{nl}使った体の検査（けんさ）の{nl}せいのうアップに使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:65",
+   "idx": 65,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}発見された場所　イッテルビーに{nl}ちなんで名前がつけられた{nl}プリンターの印字（いんじ）{nl}ヘッドに使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:66",
+   "idx": 66,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}蛍光塗料（けいこうとりょう）に{nl}使われている{nl}世界で１番強いネオジム磁石{nl}（じしゃく）の力をさらに{nl}上げるとして注目されている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:67",
+   "idx": 67,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}レーザーメスに使われる{nl}「ホルミウムヤグレーザー」は{nl}しゅじゅつで切ってもすぐに血を{nl}止めることができるので{nl}よく使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:68",
+   "idx": 68,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}発見された土地の名前に{nl}ちなんで名づけられた{nl}光ファイバーの性能（せいのう）{nl}を上げたり　ガラスのピンクの{nl}着色に使われている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:69",
+   "idx": 69,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}量（りょう）が少なく{nl}取り出すのに手間もかかるため{nl}値段（ねだん）はかなり高い{nl}光ファイバーやレーザーなどに{nl}使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:70",
+   "idx": 70,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}発見された場所　イッテルビーに{nl}ちなんで名前がつけられた{nl}物を切るレーザーに使われている{nl}ガラスに色をつける薬にも{nl}使われることがある",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:71",
+   "idx": 71,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ランタニドとよばれる{nl}元素のなかま{nl}ランタニドで１番重い元素{nl}量（りょう）が少なく{nl}取り出すのに手間もかかるため{nl}値段（ねだん）はかなり高い{nl}高すぎてほとんど使われない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:72",
+   "idx": 72,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ジルコニウムとよくにた元素{nl}ジルコニウムの鉱石（こうせき）{nl}の中にあり　せいしつも{nl}にていたため　発見されるのが{nl}おくれてしまった{nl}天然（てんねん）元素で{nl}２番目に発見がおそかった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:73",
+   "idx": 73,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "とてもじょうぶな元素で{nl}人の体にもなじむため{nl}人工の骨（ほね）や{nl}ボルトなどに使われている{nl}化合物では　ダイヤモンドよりも{nl}かたいものも作られている{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:74",
+   "idx": 74,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "金ぞくの中では　高いねつでも{nl}１番とけにくい元素{nl}そのため　長い時間{nl}電球の中で　光を発し高温になる{nl}フィラメントとよばれるものに{nl}使われるようになった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:75",
+   "idx": 75,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ライン川のラテン名である{nl}「レーヌス」から名前がついた{nl}天然（てんねん）元素でさいごに{nl}発見された元素{nl}日本人の小川博士（はかせ）が{nl}発見したが　みとめられなかった{nl}まぼろしのニッポニウム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:76",
+   "idx": 76,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "化合物が　強いにおいを{nl}持っているので{nl}ギリシャ語で「におい」という{nl}意味のオスメから名前が{nl}つけられた元素{nl}いん石の年れいを計るのに{nl}使われたりもする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:77",
+   "idx": 77,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ギリシャ語で「にじ」という{nl}意味であり　「にじの女神」の{nl}名前でもあるイリスから{nl}名前がつけられた元素{nl}万年筆のペン先に使われる{nl}ひ重が１番重い元素の座（ざ）を{nl}オスミウムとあらそっている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:78",
+   "idx": 78,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "スペイン語で「小さなギン」の{nl}意味を持つプラティナから{nl}名前がついた元素{nl}ハッキンはプラチナとして{nl}アクセサリー用に{nl}よく使われているが{nl}昔はあまり使われなかった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:79",
+   "idx": 79,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "昔から有名な　金色に光る{nl}貴金属（ききんぞく）の元素{nl}とても美しく　さびたりもせず{nl}細工もしやすいため{nl}キンをもとめる人が海をわたり{nl}文明がはったつした",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:80",
+   "idx": 80,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "金ぞくの中で{nl}スイギンだけがふつうの温度で{nl}水のようなじょうたいの{nl}液体（えきたい）になっている{nl}温度が上がるとふくらむので{nl}温度計や体温計に使われたり{nl}ボタン電池に使われる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:81",
+   "idx": 81,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "心ぞうしっかんの{nl}しんだんをするための薬の{nl}原りょうとして活用されている{nl}すいりしょうせつでは　どく薬{nl}として　この元素を使った薬が{nl}よく登場する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:82",
+   "idx": 82,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "地球にたくさんある元素{nl}自動車のバッテリーや{nl}ハンダの原りょうに使われたり{nl}文ちんなどの重りとしても{nl}使われている{nl}生活の中でもいろいろな場所で{nl}活用されている元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:83",
+   "idx": 83,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "いかいようの薬の{nl}原りょうとして使われた元素{nl}ナマリの代用品としても{nl}注目されている{nl}火さいほうちきにも使われており{nl}火事からみんなを守っている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:84",
+   "idx": 84,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "キュリー夫人（ふじん）が{nl}夫（おっと）といっしょに{nl}発見した元素{nl}キュリー夫人の生まれた国の{nl}ポーランドにちなんで{nl}名前がつけられている{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:85",
+   "idx": 85,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "すぐにこわれてしまうため{nl}不安定（ふあんてい）という{nl}意味のギリシャ語から名前が{nl}つけられた{nl}ウラン鉱石（こうせき）に{nl}わずかにふくまれている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:86",
+   "idx": 86,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ラジウムという元素が{nl}放射能（ほうしゃのう）を{nl}放ったときにこの元素になる{nl}地下水のラドンの量（りょう）を{nl}調べることによって　じしんの{nl}予知ができるかもしれない　と{nl}注目された",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:87",
+   "idx": 87,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ヨーロッパのフランスにちなんで{nl}名前がつけられた元素{nl}アクチニウムという元素が{nl}放射能（ほうしゃのう）を{nl}失ってこの元素になる{nl}リチウムのなかまの金ぞくで{nl}１番重い元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:88",
+   "idx": 88,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "キュリー夫人（ふじん）が{nl}発見した放射能{nl}（ほうしゃのう）を持つ元素{nl}ちりょうきぐの原りょうとして{nl}使われガンのちりょうに{nl}役立っている{nl}これをラジウムりょうほうという",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:89",
+   "idx": 89,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}放射能（ほうしゃのう）が{nl}とても強いので　ギリシャ語で{nl}「光線」の意味を持つ{nl}アクチオスにちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:90",
+   "idx": 90,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}他のアクチニド元素にくらべて{nl}地上にも多くそんざいしている{nl}トール石から見つかったので{nl}この名前がつけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:91",
+   "idx": 91,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}メンデレーエフがそんざいを{nl}予言していた元素{nl}ほうかいすると{nl}アクチニウムになるので{nl}この名前がつけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:92",
+   "idx": 92,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}同じころに発見された天王星に{nl}ちなんで名前がつけられた{nl}核分裂（かくぶんれつ）を{nl}させることで原子力エネルギーに{nl}利用（りよう）することができる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:93",
+   "idx": 93,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}超（ちょう）ウラン元素といわれ{nl}人工てきに作られた元素{nl}海王星にちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:94",
+   "idx": 94,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}冥王星（めいおうせい）に{nl}ちなんで名前がつけられた{nl}原子力エネルギーに{nl}利用（りよう）されており{nl}みんなの生活をささえている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:95",
+   "idx": 95,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}アメリカにちなんで名前が{nl}つけられた元素{nl}人工てきに作られて発見された{nl}作り出すことが　むずかしいため{nl}とても高価（こうか）である",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:96",
+   "idx": 96,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}キュリー夫妻（ふさい）に{nl}ちなんで名前がつけられている{nl}アクチノイドと同じで{nl}人工てきに作られて発見された",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:97",
+   "idx": 97,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}発見された場所のバークレーに{nl}ちなんで名前がつけられた{nl}人工てきに作られて発見された",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:98",
+   "idx": 98,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}人工てきに作られた元素{nl}発見された場所の{nl}カリフォルニアにちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:99",
+   "idx": 99,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}発見されたことが　一時てきに{nl}ひみつにされていた{nl}名前の由来（ゆらい）は{nl}物理学者として有名な{nl}アインシュタインである",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:100",
+   "idx": 100,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}原子力エネルギー開発に{nl}こうけんした人物　フェルミに{nl}ちなんで名前がつけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:101",
+   "idx": 101,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}周期表（しゅうきひょう）を{nl}作ったとされている人物の{nl}メンデレーエフにちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:102",
+   "idx": 102,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる{nl}元素のなかま{nl}イギリスとスウェーデンと{nl}アメリカの研究にて発見された{nl}ノーベル賞（しょう）を作った{nl}ノーベルにちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:103",
+   "idx": 103,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "アクチニドとよばれる元素の{nl}さいごのなかま{nl}アメリカの物理学者である{nl}ローレンスにちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:104",
+   "idx": 104,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "この元素は{nl}研究で２つの名前と記号が{nl}使われていたときがあったが{nl}１９９７年にこの名前に{nl}とういつされることになった{nl}原子かくを発見した{nl}ラザフォードにちなんだ名前",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:105",
+   "idx": 105,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "同じ年に　ロシアの研究所と{nl}アメリカの研究所などによる{nl}研究で発見された元素{nl}２つともの発見はみとめられ{nl}研究所があるドゥブナに{nl}ちなんで名前がつけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:106",
+   "idx": 106,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "同じ時期にロシアとアメリカの{nl}研究所で発見された元素{nl}２つの発見はともにみとめられる{nl}アメリカの科学者シーボーグに{nl}ちなんで名前がつけられた{nl}生きている人の名前がつけられた{nl}ただ１つの元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:107",
+   "idx": 107,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ドイツのダルムシュタットにある{nl}ミュンツェンベルクのチームに{nl}発見された元素{nl}デンマークの理論物理学者{nl}（りろんぶつりがくしゃ）である{nl}ボーアにちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:108",
+   "idx": 108,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ドイツのダルムシュタットにある{nl}ミュンツェンベルクのチームに{nl}発見された元素{nl}研究所があるヘッセンに{nl}ちなんで名前がつけられた{nl}化合物が作られた１番大きな{nl}元素である",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:109",
+   "idx": 109,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ドイツにある研究所の{nl}ミュンツェンベルクのチームに{nl}発見された元素{nl}スウェーデンの{nl}女せい物理学者である{nl}マイトナーにちなんで名前が{nl}つけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:110",
+   "idx": 110,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ドイツにある研究所の{nl}ジクルト・ホフマンのチームに{nl}発見された元素{nl}その研究所があるドイツの都市{nl}ダルムシュタットにちなんで{nl}名前がつけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:111",
+   "idx": 111,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ドイツにある研究所の{nl}ジクルト・ホフマンのチームに{nl}発見された元素{nl}Ｘ線の発見者である　ドイツの{nl}物理学者レントゲンにちなんで{nl}名前がつけられた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:112",
+   "idx": 112,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ドイツにあるの{nl}ジクルト・ホフマンのチームに{nl}発見された元素{nl}発見してから１３年後{nl}きわめて重たい化学元素として{nl}正式にみとめられたので{nl}新たな名前にかわる予定",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:113",
+   "idx": 113,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ロシアと日本で発見の{nl}ほうこくがされている{nl}そんざいする時間がとても短い{nl}人工てきに作られる元素{nl}日本で発見されたはじめての元素{nl}になるかもしれない{nl}ゆめを持った元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:114",
+   "idx": 114,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ロシアで発見のほうこくがある{nl}前にいるウンウントリウムと{nl}後にいるウンウンペンチウムに{nl}くらべて長くそんざいできるため{nl}「安定の島」とよばれる{nl}元素記号の中で「Ｑ」の文字が{nl}使われるただ１つの元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:115",
+   "idx": 115,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ロシアで発見のほうこくがある{nl}自ぜん界にはほとんどない{nl}人工てきに作られる元素{nl}１か月近くにわたる実けんで{nl}１秒よりも短い間しかそんざいを{nl}かくにんできなかった{nl}とてもそんざい時間の短い元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:116",
+   "idx": 116,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "ロシアで発見のほうこくがある{nl}実けんで１秒よりも短い間だけの{nl}そんざいがほうこくされている{nl}発見がみとめられることによって{nl}名前がかわるかもしれない{nl}元素の１つであり{nl}正式な発見が待たれている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:117",
+   "idx": 117,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "まだ発見されていない元素{nl}分かっていないことが多く{nl}発見が待たれている{nl}名前も一時てきなものであり{nl}発見された場合は発見者の名前が{nl}つくかもしれない{nl}ゆめのある元素",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:118",
+   "idx": 118,
+   "group": 0,
+   "box": "info_desc",
+   "jp": "今のところ{nl}もっとも重い元素とされている{nl}自ぜん界にはほとんどない{nl}人工てきに作られる元素{nl}アメリカとロシアの共同研究{nl}（きょうどうけんきゅう）チーム{nl}が短時間だけ作り出したとされる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:119",
+   "idx": 119,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "－",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:120",
+   "idx": 120,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "水{nl}　H2O （H・H・O）{nl}{nl}水酸化（すいさんか）ナトリウム{nl}　NaOH （Na・O・H）{nl}{nl}アンモニア{nl}　NH3 （N・H・H・H）{nl}{nl}水酸化（すいさんか）カリウム{nl}　KOH （K・O・H）{nl}{nl}シアン化スイソ{nl}　HCN （H・C・N）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:121",
+   "idx": 121,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------{nl}",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:122",
+   "idx": 122,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）リチウム{nl}　LiCl （Li・Cl）{nl}{nl}フッ化リチウム{nl}　LiF （Li・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:123",
+   "idx": 123,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ベリリウム{nl}　BeO （Be・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:124",
+   "idx": 124,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二ホウ化チタン{nl}　TiB2 （Ti・B・B）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:125",
+   "idx": 125,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二酸化（にさんか）タンソ{nl}　CO2 （C・O・O）{nl}{nl}シアン化スイソ{nl}　HCN （H・C・N）{nl}{nl}シアン化カリウム{nl}　KCN （K・C・N）{nl}{nl}二炭化（にたんか）プルトニウム{nl}　PuC2 （Pu・C・C）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:126",
+   "idx": 126,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "アンモニア{nl}　NH3 （N・H・H・H）{nl}{nl}シアン化スイソ{nl}　HCN （H・C・N）{nl}{nl}シアン化カリウム{nl}　KCN （K・C・N）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:127",
+   "idx": 127,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二酸化炭素（にさんかたんそ）{nl}　CO2 （C・O・O）{nl}{nl}水{nl}　H2O （H・H・O）{nl}{nl}水酸化（すいさんか）ナトリウム{nl}　NaOH （Na・O・H）{nl}{nl}二酸化（にさんか）マンガン{nl}　MnO2 （Mn・O・O）{nl}{nl}水酸化（すいさんか）カリウム{nl}　KOH （K・O・H）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:128",
+   "idx": 128,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "フッ化リチウム{nl}　LiF （Li・F）{nl}{nl}二フッ化ラドン{nl}　RnF2 （Rn・F・F）{nl}{nl}二フッ化キセノン{nl}　XeF2 （Xe・F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:129",
+   "idx": 129,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:130",
+   "idx": 130,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "水酸化（すいさんか）ナトリウム{nl}　NaOH （Na・O・H）{nl}{nl}次亜塩素酸（じあえんそさん）{nl}　ナトリウム{nl}　NaOCl （Na・O・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:131",
+   "idx": 131,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）マグネシウム{nl}　MgCl2 （Mg・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:132",
+   "idx": 132,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）アルミニウム{nl}　AlCl3 （Al・Cl・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:133",
+   "idx": 133,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二ケイ化セリウム{nl}　CeSi2 （Ce・Si・Si）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:134",
+   "idx": 134,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "リン化二コバルト{nl}　Co2P （Co・Co・P）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:135",
+   "idx": 135,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "硫化（りゅうか）ギン{nl}　Ag2S （Ag・Ag・S）{nl}{nl}硫化（りゅうか）スイギン（Ｉ）{nl}　Hg2S （Hg・Hg・S）{nl}{nl}二硫化（にりゅうか）モリブデン{nl}　MoS2 （Mo・S・S）{nl}{nl}二硫化（にりゅうか）テツ{nl}　FeS2 （Fe・S・S）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:136",
+   "idx": 136,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）アルミニウム{nl}　AlCl3 （Al・Cl・Cl・Cl）{nl}{nl}塩化（えんか）コバルト（Ⅱ）{nl}　CoCl2 （Co・Cl・Cl）{nl}{nl}塩化（えんか）ラジウム{nl}　RaCl2 （Ra・Cl・Cl）{nl}{nl}次亜塩素酸（じあえんそさん）{nl}　ナトリウム{nl}　NaOCl （Na・O・Cl）{nl}{nl}塩化（えんか）マグネシウム{nl}　MgCl2 （Mg・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:137",
+   "idx": 137,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "フッ化スイソ化アルゴン{nl}　HArF （H・Ar・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:138",
+   "idx": 138,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "テルル化カリウム{nl}　K2Te （K・K・Te）{nl}{nl}シアン化カリウム{nl}　KCN （K・C・N）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:139",
+   "idx": 139,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "硫化（りゅうか）カルシウム{nl}　CaS （Ca・S）{nl}{nl}酸化（さんか）カルシウム{nl}　CaO （Ca・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:140",
+   "idx": 140,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）スカンジウム{nl}　Sc2O3 （Sc・Sc・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:141",
+   "idx": 141,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二ホウ化チタン{nl}　TiB2 （Ti・B・B）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:142",
+   "idx": 142,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二セレン化バナジウム{nl}　VSe2 （V・Se・Se）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:143",
+   "idx": 143,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）クロム（Ⅵ）{nl}　CrO3 （Cr・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:144",
+   "idx": 144,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二酸化（にさんか）マンガン{nl}　MnO2 （Mn・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:145",
+   "idx": 145,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二硫化（にりゅうか）テツ{nl}　FeS2 （Fe・S・S）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:146",
+   "idx": 146,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）コバルト（Ⅱ）{nl}　CoCl2 （Co・Cl・Cl）{nl}{nl}リン化二コバルト{nl}　Co2P （Co・Co・P）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:147",
+   "idx": 147,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）ニッケル{nl}　NiCl2 （Ni・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:148",
+   "idx": 148,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ドウ（Ⅱ）{nl}　CuO （Cu・O）{nl}{nl}塩化（えんか）ドウ（I）{nl}　CuCl （Cu・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:149",
+   "idx": 149,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）アエン{nl}　ZnCl2 （Zn・Cl・Cl）{nl}{nl}硫化（りゅうか）アエン{nl}　ZnS （Zn・S）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:150",
+   "idx": 150,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "窒化（チッカ）ガリウム{nl}　GaN （Ga・N）{nl}{nl}ヒ化ガリウム{nl}　GaAs （Ga・As）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:151",
+   "idx": 151,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化ゲルマニウム（Ⅳ）{nl}（さんかゲルマニウム）{nl}　GeO2 （Ge・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:152",
+   "idx": 152,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "ヒ化ガリウム{nl}　GaAs （Ga・As）{nl}{nl}砒（ひ）ハッキン鉱（こう）{nl}　PtAs2 （Pt・As・As）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:153",
+   "idx": 153,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二セレン化バナジウム{nl}　VSe2 （V・Se・Se）{nl}{nl}セレン化スイソ{nl}　H2Se （H・H・Se）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:154",
+   "idx": 154,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "臭化（しゅうか）スイソ{nl}　HBr （H・Br）{nl}{nl}臭化（しゅうか）スズ(Ⅱ){nl}　SnBr2 （Sn・Br・Br）{nl}{nl}臭化（しゅうか）ギン{nl}　AgBr （Ag・Br）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:155",
+   "idx": 155,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二フッ化クリプトン{nl}　KrF2 （Kr・F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:156",
+   "idx": 156,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "水酸化（すいさんか）ルビジウム{nl}　RbOH （Rb・O・H）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:157",
+   "idx": 157,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ストロンチウム{nl}　SrO （Sr・O）{nl}{nl}ヨウ化ストロンチウム{nl}　SrI2 （Sr・I・I）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:158",
+   "idx": 158,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）イットリウム{nl}　Y2O3 （Y・Y・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:159",
+   "idx": 159,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化ジルコニウム(Ⅳ){nl}（さんかジルコニウム）{nl}　ZrO2 （Zr・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:160",
+   "idx": 160,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二セレン化ニオブ{nl}　NbSe2 （Nb・Se・Se）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:161",
+   "idx": 161,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二硫化（にりゅうか）モリブデン{nl}　MoS2 （Mo・S・S）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:162",
+   "idx": 162,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）テクネチウム{nl}　TcO2 （Tc・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:163",
+   "idx": 163,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ルテニウム（Ⅷ）{nl}　RuO4 （Ru・O・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:164",
+   "idx": 164,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）ロジウム{nl}　RhCl3 （Rh・Cl・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:165",
+   "idx": 165,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）パラジウム{nl}　PdCl2 （Pd・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:166",
+   "idx": 166,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ギン{nl}　Ag2O （Ag・Ag・O）{nl}{nl}硫化（りゅうか）ギン{nl}　Ag2S （Ag・Ag・S）{nl}{nl}臭化（しゅうか）ギン{nl}　AgBr （Ag・Br）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:167",
+   "idx": 167,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）カドミウム{nl}　CdO （Cd・O）{nl}{nl}硫化（りゅうか）カドミウム{nl}　CdS （Cd・S）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:168",
+   "idx": 168,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "リン化インジウム{nl}　InP （In・P）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:169",
+   "idx": 169,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）スズ(Ⅱ){nl}　SnO （Sn・O）{nl}{nl}硫化（りゅうか）スズ(Ⅱ){nl}　SnS （Sn・S）{nl}{nl}臭化（しゅうか）スズ(Ⅱ){nl}　SnBr2 （Sn・Br・Br）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:170",
+   "idx": 170,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "硫化（りゅうか）アンチモン{nl}　Sb2S3 （Sb・Sb・S・S・S）{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:171",
+   "idx": 171,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "テルル化カリウム {nl}　K2Te （K・K・Te）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:172",
+   "idx": 172,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "ヨウ化ストロンチウム{nl}　SrI2 （Sr・I・I）{nl}{nl}ヨウ化サマリウム(Ⅱ){nl}　SmI2 （Sm・I・I）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:173",
+   "idx": 173,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二フッ化キセノン{nl}　XeF2 （Xe・F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:174",
+   "idx": 174,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "水酸化（すいさんか）セシウム{nl}　CsOH （Cs・O・H）{nl}{nl}塩化（えんか）セシウム{nl}　CsCl （Cs・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:175",
+   "idx": 175,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）バリウム{nl}　BaO （Ba・O）{nl}{nl}炭酸（たんさん）バリウム{nl}　BaCO3 （Ba・C・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:176",
+   "idx": 176,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ランタン{nl}　La2O3 （La・La・O・O・O）{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:177",
+   "idx": 177,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）セリウム{nl}　CeO2 （Ce・O・O）{nl}{nl}二ケイ化セリウム{nl}　CeSi2 （Ce・Si・Si）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:178",
+   "idx": 178,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）プラセオジム{nl}　Pr6O11 （Pr・Pr・Pr・Pr・Pr{nl}　　　　　・Pr・O・O・O・O・O{nl}　　　　　・O・O・O・O・O・O）　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:179",
+   "idx": 179,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ネオジム{nl}　Nd2O3 （Nd・Nd・O・O・O）{nl}{nl}塩化（えんか）ネオジム{nl}　NdCl3 （Nd・Cl・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:180",
+   "idx": 180,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "フッ化プロメチウム{nl}　PmF3 （Pm・F・F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:181",
+   "idx": 181,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "塩化（えんか）サマリウム(Ⅱ){nl}　SmCl2 （Sm・Cl・Cl）{nl}{nl}ヨウ化サマリウム(Ⅱ){nl}　SmI2 （Sm・I・I）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:182",
+   "idx": 182,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化ユウロピウム(Ⅱ){nl}（さんかユウロビウム）{nl}　Eu2O3 （Eu・Eu・O・O・O）{nl}{nl}セレン化ユウロピウム(Ⅱ) {nl}　EuSe （Eu・Se）{nl}{nl}テルル化ユウロピウム{nl}　EuTe （Eu・Te）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:183",
+   "idx": 183,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ガドリニウム{nl}　Gd2O3 （Gd・Gd・O・O・O）{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:184",
+   "idx": 184,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）テルビウム{nl}　Tb2O3 （Tb・Tb・O・O・O）{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:185",
+   "idx": 185,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ジスプロシウム{nl}　Dy2O3 （Dy・Dy・O・O・O） ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:186",
+   "idx": 186,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ホルミウム{nl}　Ho2O3 （Ho・Ho・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:187",
+   "idx": 187,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）エルビウム{nl}　Er2O3 （Er・Er・O・O・O）  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:188",
+   "idx": 188,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ツリウム{nl}　Tm2O3 （Tm・Tm・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:189",
+   "idx": 189,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二塩化（えんか）イッテルビウム{nl}　YbCl2 （Yb・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:190",
+   "idx": 190,
+   "group": 1,
+   "box": "info_formula",
+   "jp": " 酸化（さんか）ルテチウム{nl}　Lu2O3 （Lu・Lu・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:191",
+   "idx": 191,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ハフニウム(Ⅳ) {nl}　HfO2 （Hf・O・O）{nl}{nl}炭化（たんか）ハフニウム{nl}　HfC （Hf・C ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:192",
+   "idx": 192,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）タンタル(Ⅴ)  {nl}　Ta2O5 （Ta・Ta・O・O・O・{nl}　　　　　O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:193",
+   "idx": 193,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化タングステン(Ⅵ){nl}（さんかタングステン）{nl}　WO3 （W・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:194",
+   "idx": 194,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二ホウ化レニウム{nl}　ReB2 （Re・B・B）{nl}{nl}過（か）レニウム酸（さん）{nl}　HReO4 （H・Re・O・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:195",
+   "idx": 195,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）オスミウム(Ⅷ)  {nl}　OsO4 （Os・O・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:196",
+   "idx": 196,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）イリジウム(Ⅲ){nl}　Ir2O3 （Ir・Ir・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:197",
+   "idx": 197,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ハッキン(Ⅳ){nl}　PtO2 （Pt・O・O）{nl}{nl}砒（ひ）ハッキン鉱（こう）{nl}　PtAs2 （Pt・As・As）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:198",
+   "idx": 198,
+   "group": 1,
+   "box": "info_formula",
+   "jp": " 塩化（えんか）キン(Ⅰ){nl}　AuCl （Au・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:199",
+   "idx": 199,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "硫化（りゅうか）スイギン（Ｉ）{nl}　Hg2S （Hg・Hg・S）{nl}{nl}酸化（さんか）スイギン（Ⅱ）{nl}　HgO （Hg・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:200",
+   "idx": 200,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）タリウム(Ⅰ){nl}　Tl2O （Tl・Tl・O）{nl}{nl}水酸化タリウム(Ⅰ)  {nl}（すいさんかタリウム）{nl}　TlOH （Tl・OH）{nl}{nl}塩化（えんか）タリウム(Ⅰ){nl}　TlCl （Tl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:201",
+   "idx": 201,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ナマリ(Ⅳ){nl}　PbO2 （Pb・O・O）{nl}{nl}クロム酸鉛（さんなまり）(Ⅱ)  {nl}　PbCrO4 （Pb・Cr・O・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:202",
+   "idx": 202,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "オキシ塩化ビスマス(Ⅲ) {nl}（オキシえんかビスマス）{nl}　BiOCl （Bi・O・Cl） ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:203",
+   "idx": 203,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ポロニウム(Ⅳ){nl}　PoO2 （Po・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:204",
+   "idx": 204,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "アスタチン化スイソ{nl}　Hat （H・At）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:205",
+   "idx": 205,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二フッ化ラドン{nl}　RnF2 （Rn+ F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:206",
+   "idx": 206,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:207",
+   "idx": 207,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）ラジウム{nl}　RaO （Ra・O）{nl}{nl}塩化（えんか）ラジウム{nl}　RaCl2 （Ra・Cl・Cl）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:208",
+   "idx": 208,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）アクチニウム{nl}　Ac2O3 （Ac・Ac・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:209",
+   "idx": 209,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）トリウム(Ⅳ){nl}　ThO2 （Th・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:210",
+   "idx": 210,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化プロトアクチ二ウム(Ⅳ)  {nl}（さんかプロトアクチニウム）{nl}　PaO2 （Pa・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:211",
+   "idx": 211,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "二酸化（にさんか）ウラン{nl}　UO2 （U・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:212",
+   "idx": 212,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化ネプツニウム(Ⅳ){nl}（さんかネプツニウム）{nl}　NpO2 （Np・O・O） {nl}{nl}フッ化ネプツニウム(Ⅲ)  {nl}　NpF3 （Np・F・F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:213",
+   "idx": 213,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化プルトニウム(Ⅳ){nl}（さんかプルトニウム）{nl}　PuO2 （Pu・O・O）{nl}{nl}二炭化（たんか）プルトニウム{nl}　PuC2 （Pu・C・C）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:214",
+   "idx": 214,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "フッ化アメリシウム(Ⅲ)  {nl}　AmF3 （Am・F・F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:215",
+   "idx": 215,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化（さんか）キュリウム(Ⅳ)  {nl}　CmO2 （Cm・O・O）{nl}{nl}フッ化キュリウム(Ⅲ)  {nl}　CmF3 （Cm・F・F・F）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:216",
+   "idx": 216,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化バークリウム(Ⅲ) {nl}（さんかバークリウム）{nl}　Bk2O3 （Bk・Bk・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:217",
+   "idx": 217,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化カリホルニウム(Ⅲ)  {nl}（さんかカリホルニウム）{nl}　Cf2O3 （Cf・Cf・O・O・O）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:218",
+   "idx": 218,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "酸化アインスタイニウム(Ⅲ){nl}（さんかアインスタイニウム）{nl}　Es2O3 （Es・Es・O・O・O）{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessInfo:219",
+   "idx": 219,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:220",
+   "idx": 220,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:221",
+   "idx": 221,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:222",
+   "idx": 222,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:223",
+   "idx": 223,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:224",
+   "idx": 224,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:225",
+   "idx": 225,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:226",
+   "idx": 226,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:227",
+   "idx": 227,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:228",
+   "idx": 228,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:229",
+   "idx": 229,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:230",
+   "idx": 230,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:231",
+   "idx": 231,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:232",
+   "idx": 232,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:233",
+   "idx": 233,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:234",
+   "idx": 234,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:235",
+   "idx": 235,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:236",
+   "idx": 236,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  },
+  {
+   "id": "MessInfo:237",
+   "idx": 237,
+   "group": 1,
+   "box": "info_formula",
+   "jp": "----------{nl}　----------",
+   "en": "",
+   "status": "data",
+   "notes": "separator"
+  }
+ ]
+}

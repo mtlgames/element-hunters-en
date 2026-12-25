@@ -1,0 +1,1784 @@
+{
+ "file": "mess/MessMenu.dat",
+ "groups": [
+  0,
+  4,
+  5,
+  6,
+  8,
+  11,
+  12,
+  17,
+  18,
+  137,
+  139,
+  142,
+  143,
+  145,
+  158,
+  165,
+  173
+ ],
+ "entries": [
+  {
+   "id": "MessMenu:0",
+   "idx": 0,
+   "group": 0,
+   "box": "menu_title",
+   "jp": "マイプロフィール",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:1",
+   "idx": 1,
+   "group": 0,
+   "box": "menu_title",
+   "jp": "エレメントビューアー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:2",
+   "idx": 2,
+   "group": 0,
+   "box": "menu_title",
+   "jp": "ガイドひょうじ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:3",
+   "idx": 3,
+   "group": 0,
+   "box": "menu_title",
+   "jp": "ミッションちゅうだん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:4",
+   "idx": 4,
+   "group": 1,
+   "box": "menu_info_hdr",
+   "jp": "元素インフォ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:5",
+   "idx": 5,
+   "group": 2,
+   "box": "menu_info_hdr",
+   "jp": "アームズインフォ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:6",
+   "idx": 6,
+   "group": 3,
+   "box": "menu_unit",
+   "jp": "×　g",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:7",
+   "idx": 7,
+   "group": 3,
+   "box": "menu_unit",
+   "jp": "－　g",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:8",
+   "idx": 8,
+   "group": 4,
+   "box": "menu_unit",
+   "jp": "/",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:9",
+   "idx": 9,
+   "group": 4,
+   "box": "menu_unit",
+   "jp": "p",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:10",
+   "idx": 10,
+   "group": 4,
+   "box": "menu_unit",
+   "jp": "MAX",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:11",
+   "idx": 11,
+   "group": 5,
+   "box": "menu_unit",
+   "jp": "Lv",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:12",
+   "idx": 12,
+   "group": 6,
+   "box": "menu_stat",
+   "jp": "AT",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:13",
+   "idx": 13,
+   "group": 6,
+   "box": "menu_stat",
+   "jp": "DF",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:14",
+   "idx": 14,
+   "group": 6,
+   "box": "menu_stat",
+   "jp": "ATC",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:15",
+   "idx": 15,
+   "group": 6,
+   "box": "menu_stat",
+   "jp": "DFC",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:16",
+   "idx": 16,
+   "group": 6,
+   "box": "menu_stat",
+   "jp": "SP",
+   "en": "",
+   "status": "data",
+   "notes": "unit-or-code"
+  },
+  {
+   "id": "MessMenu:17",
+   "idx": 17,
+   "group": 7,
+   "box": "menu_unit",
+   "jp": "秒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:18",
+   "idx": 18,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ダミー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:19",
+   "idx": 19,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "フェンシングの剣のように{nl}かろやかにふり回せる剣{nl}前方をはげしくこうげきする{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:20",
+   "idx": 20,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ビームのたまをうつ小さい銃{nl}ちゅう返りしながら{nl}うつこともできるが{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:21",
+   "idx": 21,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "つかの形がかわった剣で{nl}ふり回すのに向いている{nl}横に大きくふり回すので{nl}すばやいＱＥＸもにがさない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:22",
+   "idx": 22,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "船のいかりのようなクロウ{nl}左右にはげしくふり回して{nl}こうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:23",
+   "idx": 23,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "シンプルでとり回しのよい剣{nl}きりかえしが早く{nl}すばやくふることができる{nl}主に前方へこうげきする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:24",
+   "idx": 24,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ロボットの手のようなクロウ{nl}左右にはげしくふり回して{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:25",
+   "idx": 25,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "十文字の形をした長いランス{nl}主に前方をこうげきし{nl}上へもこうげきができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:26",
+   "idx": 26,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "死神のカマのようなサイス{nl}主に左右にふり回してこうげき{nl}たまに上からふりおろす{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:27",
+   "idx": 27,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "エレキギターのようなキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:28",
+   "idx": 28,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "レーザーをうつ小さい銃{nl}レーザーはＱＥＸをつらぬく{nl}れんぞくでうつこともできる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:29",
+   "idx": 29,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ビームでできた剣{nl}レベルが上がるにつれて{nl}こうげきの手数が多くなっていく{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:30",
+   "idx": 30,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "カニのはさみのようなクロウ{nl}主に前方へこうげきをし{nl}上へ向けてもこうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:31",
+   "idx": 31,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ほのおのような見た目通り{nl}はげしいこうげきができる剣{nl}とくに正面へのこうげきが強力{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:32",
+   "idx": 32,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "かぎづめのようなクロウ{nl}左右にはげしくふり回して{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:33",
+   "idx": 33,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先が船のいかりのようなランス{nl}ぐるぐるふり回してこうげき{nl}することができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:34",
+   "idx": 34,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "カナヅチのようなサイス{nl}主に前方へふりおろしてこうげき{nl}左右にもふり回す{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:35",
+   "idx": 35,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "左右をヨロイに守られたキャノン{nl}だんがんは山なりにとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:36",
+   "idx": 36,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ビームのたまをうつ小さい銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:37",
+   "idx": 37,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "近づくと強いこうげきができる{nl}太くて重い剣{nl}肉を切らせてホネをたつ{nl}インファイター向きの剣",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:38",
+   "idx": 38,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "カマのようなクロウ{nl}左右にはげしくふり回して{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:39",
+   "idx": 39,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "サーフボードのような長いランス{nl}主に前方をこうげきし{nl}上へもこうげきができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:40",
+   "idx": 40,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "半月形の刃（は）を持つサイス{nl}ひたすら左右に大きくふり回し{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:41",
+   "idx": 41,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "タテに守られたキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:42",
+   "idx": 42,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "小さいけれど　ごつい銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:43",
+   "idx": 43,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "近いきょりへすばやいこうげき{nl}ができるナイフのような剣{nl}それぞれのこうげきの{nl}すきが少ないのが強み",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:44",
+   "idx": 44,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "工場のきかいのようなクロウ{nl}主に前方へこうげきをし{nl}上へ向けてもこうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:45",
+   "idx": 45,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "トゲのついた細いランス{nl}ドリルのように回転しながら{nl}前方へつっこむこうげきができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:46",
+   "idx": 46,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "草かり用のカマようなサイス{nl}主に左右にふり回してこうげき{nl}たまに上からふりおろす{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:47",
+   "idx": 47,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "太くてごついキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:48",
+   "idx": 48,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ビームのたまをうつ銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:49",
+   "idx": 49,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "こっそり近づいて切りさく{nl}小ぶりのかいぞく刀のような剣{nl}すばやく小さいこうげきで{nl}せまい場所でもたたかえる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:50",
+   "idx": 50,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "つりばりのようなクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:51",
+   "idx": 51,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先が３つに分かれた長いランス{nl}ドリルのように回転しながら{nl}前方へつっこむこうげきができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:52",
+   "idx": 52,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "新月形の刃（は）を持つサイス{nl}主に左右にふり回してこうげき{nl}たまに上からふりおろす{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:53",
+   "idx": 53,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "シーラカンスの形のキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:54",
+   "idx": 54,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "レーザーをうつ小さい銃{nl}レーザーはＱＥＸをつらぬく{nl}れんぞくでうつこともできる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:55",
+   "idx": 55,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "剣の短さを手数でおぎなう{nl}小刀のような剣{nl}弱点にまとめてこうげきを{nl}たたきこむことができる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:56",
+   "idx": 56,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "星の形をしたクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:57",
+   "idx": 57,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先が２つに分かれたランス{nl}ひたすら前方に向けて{nl}ランスをつき出してこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:58",
+   "idx": 58,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "長いカマのようなサイス{nl}主に左右にふり回してこうげき{nl}たまに上からふりおろす{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:59",
+   "idx": 59,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "よくある形のキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:60",
+   "idx": 60,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ラッパのように先が広がった銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:61",
+   "idx": 61,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ひくことを知らない強き者だけが{nl}使いこなせるという王者の剣{nl}前へ前へと進んでこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:62",
+   "idx": 62,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "けもののつめのようなクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:63",
+   "idx": 63,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "スコップのようなランス{nl}ぐるぐるふり回してこうげき{nl}することができる{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:64",
+   "idx": 64,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ヤリのついたオノのようなサイス{nl}主に左右にふり回してこうげき{nl}ちゅう返りで上もこうげきする{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:65",
+   "idx": 65,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先がドーナツのようなキャノン{nl}だんがんはＱＥＸを追っていって{nl}ばくはつする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:66",
+   "idx": 66,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ビームのたまをうつ角ばった銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:67",
+   "idx": 67,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "くせがなく使いやすい剣{nl}主に前方へこうげきし{nl}すきもあまりない{nl}よくも悪くもふつうの剣",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:68",
+   "idx": 68,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "剣山のようなトゲのついたクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:69",
+   "idx": 69,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "作りが古風なランス{nl}主に前方をこうげきし{nl}上へもこうげきができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:70",
+   "idx": 70,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "スペードの形の刃（は）のサイス{nl}ひたすら前方へふりおろして{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:71",
+   "idx": 71,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "細くて長いキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:72",
+   "idx": 72,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先に剣がついた銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:73",
+   "idx": 73,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "おかっぴき気分が味わえる剣{nl}前方へ目にもとまらぬこうげきを{nl}れんぞくでたたきこむ{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:74",
+   "idx": 74,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "けもののきばのようなクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:75",
+   "idx": 75,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "大きなトゲのついた長いランス{nl}ぐるぐるふり回したり{nl}回転してつっこんだりできる{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:76",
+   "idx": 76,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ツルハシのようなサイス{nl}主に前方へふりおろしてこうげき{nl}左右にもふり回す{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:77",
+   "idx": 77,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先に４つハネのある太いキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:78",
+   "idx": 78,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ビームのたまをうつ銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:79",
+   "idx": 79,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ダイヤマークの形をした小さい剣{nl}小さい分すばやくふり回せて{nl}手数でＱＥＸの動きを止められる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:80",
+   "idx": 80,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "カブトムシの角のようなクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:81",
+   "idx": 81,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先が三角形になった長いランス{nl}ぐるぐるふり回したり{nl}回転してつっこんだりできる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:82",
+   "idx": 82,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "クワのようなサイス{nl}主に前方へふりおろしてこうげき{nl}左右にもふり回す{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:83",
+   "idx": 83,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "古めかしいキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:84",
+   "idx": 84,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ねんりょうタンクつきの小さい銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:85",
+   "idx": 85,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "電気ノコギリのような剣{nl}プロペラのようにふり回すと{nl}空もとべる…かも？{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:86",
+   "idx": 86,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "クワガタのはさみのようなクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:87",
+   "idx": 87,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先が星の形をした長いランス{nl}ぐるぐるふり回してこうげき{nl}することができる{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:88",
+   "idx": 88,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "オノのようなサイス{nl}ひたすら前方へふりおろして{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:89",
+   "idx": 89,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "太くてがんじょうなキャノン{nl}ふり回してなぐることもでき{nl}だんがんは大きく山なりにとぶ{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:90",
+   "idx": 90,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "刃（は）がレーザーのサイス{nl}ひたすら前方へふりおろして{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:91",
+   "idx": 91,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "少し古風なキャノン{nl}ふり回してなぐることもでき{nl}だんがんは山なりにとぶ{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:92",
+   "idx": 92,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ボウガンの形をした大きな銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:93",
+   "idx": 93,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "刃（は）が大きく短い剣{nl}前へ進みながら{nl}左右へ大きく剣をふり回し{nl}前方にいるＱＥＸをなぎはらう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:94",
+   "idx": 94,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "カマキリのカマのようなクロウ{nl}主に前方へこうげきをし{nl}上へ向けてもこうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:95",
+   "idx": 95,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先がハデな３つまたのランス{nl}まわりをはげしくこうげき{nl}することができる{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:96",
+   "idx": 96,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "両刃（りょうば）のサイス{nl}色んな方向に思いきりふり回し{nl}こうげきする{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:97",
+   "idx": 97,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先が太くなっているキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:98",
+   "idx": 98,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ねんりょうタンクつきの小さい銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:99",
+   "idx": 99,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "軽くてすばやくふれる剣{nl}前へ進みながら{nl}すばやいこうげきをくり出す{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:100",
+   "idx": 100,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "鉄球のようなクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:101",
+   "idx": 101,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先がヘビのような形の長いランス{nl}ドリルのように回転しながら{nl}前方へつっこむこうげきができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:102",
+   "idx": 102,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "鳥の羽のような刃（は）のサイス{nl}主に左右にふり回してこうげき{nl}ちゅう返りで上もこうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:103",
+   "idx": 103,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "大きなスコープのついたキャノン{nl}だんがんはＱＥＸを追っていって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:104",
+   "idx": 104,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "レーザーをうつ小さい銃{nl}レーザーはＱＥＸをつらぬく{nl}銃でなぐりつけることもできる{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:105",
+   "idx": 105,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "広くこうげきできる長剣{nl}左右に大きく剣をふり回し{nl}上空へも剣をつきあげる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:106",
+   "idx": 106,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "いびつな貝のような形のクロウ{nl}主に前方へこうげきをし{nl}左右へ向けてもこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:107",
+   "idx": 107,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "サスマタのようなランス{nl}ぐるぐるふり回してこうげき{nl}することができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:108",
+   "idx": 108,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "２だんの刃（は）を持つサイス{nl}ひたすら左右に大きくふり回し{nl}こうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:109",
+   "idx": 109,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "４つハネのとても大きいキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:110",
+   "idx": 110,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "銃身が長い銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:111",
+   "idx": 111,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "すばやくふることはできないが{nl}強力なこうげきができる長剣{nl}左右に大きく剣をふる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:112",
+   "idx": 112,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ノコギリのようなクロウ{nl}主に前方へはげしくこうげきし{nl}左右へ向けてもこうげきする{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:113",
+   "idx": 113,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "大木のように太くて長いランス{nl}ひたすら前方に向けて{nl}ランスをつき出してこうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:114",
+   "idx": 114,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "鳥の頭をかたどったサイス{nl}ひたすら左右に大きくふり回し{nl}こうげきする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:115",
+   "idx": 115,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "とても細くて長いキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:116",
+   "idx": 116,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ひこうきの形をした銃{nl}レーザーはＱＥＸをつらぬく{nl}れんぞくでうつこともできる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:117",
+   "idx": 117,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "広くこうげきできるとても長い剣{nl}ひとふりでまとめてバッサリ{nl}ＱＥＸをなぎたおせる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:118",
+   "idx": 118,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "大きな手のようなクロウ{nl}主に前方へこうげきをし{nl}上へ向けてもこうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:119",
+   "idx": 119,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "先が大きくてハデなランス{nl}ぐるぐるふり回したり{nl}回転してつっこんだりできる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:120",
+   "idx": 120,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "刃（は）の先がわれたサイス{nl}主に左右にふり回してこうげき{nl}たまに上からふりおろす{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:121",
+   "idx": 121,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "Ｘ字の形にハネのついたキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:122",
+   "idx": 122,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "大きな木づちのようなサイス{nl}ひたすら前方へふりおろして{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:123",
+   "idx": 123,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ミサイルポッドのようなキャノン{nl}だんがんはＱＥＸを追っていって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:124",
+   "idx": 124,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "マシンガンのような銃{nl}立ち止まってれんぞくで{nl}たまをうつことができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:125",
+   "idx": 125,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "とても大きくて重い剣{nl}前方への一点集中こうげきで{nl}ＱＥＸを３まいおろし！？{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:126",
+   "idx": 126,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "花びらのような形のクロウ{nl}主に前方へこうげきをし{nl}上へ向けてもこうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:127",
+   "idx": 127,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "長くて横はばの広いランス{nl}ぐるぐるふり回してこうげき{nl}することができる{nl}元素は見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:128",
+   "idx": 128,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "刃（は）がえだ分かれしたサイス{nl}ひたすら前方へふりおろして{nl}こうげきする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:129",
+   "idx": 129,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "ハマキのような形のキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:130",
+   "idx": 130,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "マンボウのような形をした銃{nl}レーザーはＱＥＸをつらぬく{nl}銃でなぐりつけることもできる{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:131",
+   "idx": 131,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "すきが少なく使いやすい剣{nl}いろいろな向きに剣をふり回し{nl}こうげきに死角も少ない{nl}しょ心者向けの剣",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:132",
+   "idx": 132,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "光りでできたつめのようなクロウ{nl}主に前方へはげしくこうげきし{nl}左右へ向けてもこうげきする{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:133",
+   "idx": 133,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "光りでできたような長いランス{nl}主に前方をこうげきし{nl}上へもこうげきができる{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:134",
+   "idx": 134,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "光りでできたようなサイス{nl}主に左右にふり回してこうげき{nl}たまに上からふりおろす{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:135",
+   "idx": 135,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "光りでできているようなキャノン{nl}だんがんはまっすぐとんでいって{nl}ばくはつする{nl}元素は見つけやすい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:136",
+   "idx": 136,
+   "group": 8,
+   "box": "arms_desc",
+   "jp": "光りでできているような銃{nl}レーザーはＱＥＸをつらぬく{nl}銃でなぐりつけることもできる{nl}元素はとても見つけにくい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:137",
+   "idx": 137,
+   "group": 9,
+   "box": "menu_record",
+   "jp": "ミッションたっせい{nl}元素カイシュウ{nl}ソロミッション{nl}チームミッション",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:138",
+   "idx": 138,
+   "group": 9,
+   "box": "menu_record",
+   "jp": "アームズメイク{nl}ＣＣコンボ{nl}コンバイン{nl}ボスＱＥＸブンカイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:139",
+   "idx": 139,
+   "group": 10,
+   "box": "menu_unit",
+   "jp": "％",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:140",
+   "idx": 140,
+   "group": 10,
+   "box": "menu_unit",
+   "jp": "回",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:141",
+   "idx": 141,
+   "group": 10,
+   "box": "menu_unit",
+   "jp": "体",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:142",
+   "idx": 142,
+   "group": 11,
+   "box": "menu_record",
+   "jp": "{num}：{num:0001}{num:0002}",
+   "en": "",
+   "status": "data",
+   "notes": "format-only"
+  },
+  {
+   "id": "MessMenu:143",
+   "idx": 143,
+   "group": 12,
+   "box": "menu_config",
+   "jp": "キーコンフィグ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:144",
+   "idx": 144,
+   "group": 12,
+   "box": "menu_config",
+   "jp": "ガイドひょうじ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:145",
+   "idx": 145,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "チャンス！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:146",
+   "idx": 146,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "ケミカルクラッシュ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:147",
+   "idx": 147,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "Ｘでツキサセ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:148",
+   "idx": 148,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "とびのれ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:149",
+   "idx": 149,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "Ｙでキュウシュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:150",
+   "idx": 150,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "カガク変化！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:151",
+   "idx": 151,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "タイデン   →Ｌ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:152",
+   "idx": 152,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "レイキャク →Ｒ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:153",
+   "idx": 153,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "サンカ     →Ｓ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:154",
+   "idx": 154,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "カネツ     →Ｇ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:155",
+   "idx": 155,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "ケッショウ →Ｍ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:156",
+   "idx": 156,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "ピンチ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:157",
+   "idx": 157,
+   "group": 13,
+   "box": "menu_guide",
+   "jp": "ボタンをレンダ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:158",
+   "idx": 158,
+   "group": 14,
+   "box": "menu_action",
+   "jp": "こうげき",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:159",
+   "idx": 159,
+   "group": 14,
+   "box": "menu_action",
+   "jp": "だいこうげき",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:160",
+   "idx": 160,
+   "group": 14,
+   "box": "menu_action",
+   "jp": "ジャンプ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:161",
+   "idx": 161,
+   "group": 14,
+   "box": "menu_action",
+   "jp": "キュウシュウ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:162",
+   "idx": 162,
+   "group": 14,
+   "box": "menu_action",
+   "jp": "とくしゅ行動",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:163",
+   "idx": 163,
+   "group": 14,
+   "box": "menu_action",
+   "jp": "左かいてん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:164",
+   "idx": 164,
+   "group": 14,
+   "box": "menu_action",
+   "jp": "右かいてん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:165",
+   "idx": 165,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ａボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:166",
+   "idx": 166,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ｘボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:167",
+   "idx": 167,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ｂボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:168",
+   "idx": 168,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ｙボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:169",
+   "idx": 169,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ａ＋Ｘボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:170",
+   "idx": 170,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ｒボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:171",
+   "idx": 171,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ｌボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:172",
+   "idx": 172,
+   "group": 15,
+   "box": "menu_button",
+   "jp": "Ｂ＋Ｙボタン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:173",
+   "idx": 173,
+   "group": 16,
+   "box": "menu_set",
+   "jp": "元素をセットする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:174",
+   "idx": 174,
+   "group": 16,
+   "box": "menu_set",
+   "jp": "アームズをセットする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessMenu:175",
+   "idx": 175,
+   "group": 16,
+   "box": "menu_set",
+   "jp": "ポストからはずす",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -2,12 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Last build: `build/element-hunters_en.nds` (identity, sha1 `6a259aa20f986bea90776ba20dc4118e999ca920`, smoke ok).
+- **Phase:** 5. Engine spike and marker build, not started. Last build: `build/element-hunters_en.nds` (identity, sha1 `6a259aa20f986bea90776ba20dc4118e999ca920`, smoke ok).
 - **Done:** phases 0-1 (setup, recon). Phase 2 (debug tool): `tools/debug/`, 357/357 scenes from cold boot, string
   viewer; hooks in `docs/re/scripts.md`. No save editor: every scene is reached by warp. Phase 3 (identity build):
   `tools/ndsrom.py`, `tools/mess.py`, `tools/build.py`, `tests/test_identity.py` (byte-identical ROM and all 10
   `mess/*.dat` containers; 2,030/2,030 `2d/` LZ10 files and `arm9` BLZ decompress identically after recompression).
-- **Next:** phase 4: extract all `mess/*.dat` strings (with control codes and `encode(decode())` roundtrip test).
+  Phase 4 (extract): verified expander control codes at `0x02008FF8` (`docs/re/text.md`), added `decode`/`encode`
+  to `tools/mess.py`, extracted all 10 `mess/*.dat` files to `script/*.json` via `tools/extract.py` (6,508 strings:
+  4,802 `todo`, 1,706 `data`), verified byte-identical roundtrip and full coverage in `tests/test_extract.py`.
+- **Next:** phase 5: font/VWF spike, verify `{col12}`/`{col14}` colours in-game, marker build, and `docs/boxes.tsv`
+  width gate (`boxes.py`).
 - **Limits of the debug tool:**
   - Events/talk/bosses are called over the lobby or a mission map, not their own place: backgrounds and actors can differ.
   - About 21 short talk scripts (`tk*_n003/007/008/009` kind) show only the map in their proof shot (line probably

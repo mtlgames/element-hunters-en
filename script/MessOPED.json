@@ -1,0 +1,4593 @@
+{
+ "file": "mess/MessOPED.dat",
+ "groups": [
+  0,
+  0,
+  45,
+  46,
+  46,
+  455
+ ],
+ "entries": [
+  {
+   "id": "MessOPED:0",
+   "idx": 0,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "万物を形作るもの──",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:1",
+   "idx": 1,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "元素（エレメント）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:2",
+   "idx": 2,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:3",
+   "idx": 3,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:4",
+   "idx": 4,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "２０２９年☆",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:5",
+   "idx": 5,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:6",
+   "idx": 6,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "その元素の１つが",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:7",
+   "idx": 7,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "一度に多数消える",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:8",
+   "idx": 8,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "{col14}元素消失（げんそしょうしつ）{/col}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:9",
+   "idx": 9,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "が起こった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:10",
+   "idx": 10,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:11",
+   "idx": 11,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "あの日から６０年☆",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:12",
+   "idx": 12,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "世界中で多くの",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:13",
+   "idx": 13,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "元素が失われ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:14",
+   "idx": 14,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "人口は１０分の１にげんしょう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:15",
+   "idx": 15,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "地球は一歩一歩　死の星への",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:16",
+   "idx": 16,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "道を歩みつづけていた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:17",
+   "idx": 17,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:18",
+   "idx": 18,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:19",
+   "idx": 19,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "だが人々は",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:20",
+   "idx": 20,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "まだ生きることを",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:21",
+   "idx": 21,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "あきらめてはいない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:22",
+   "idx": 22,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:23",
+   "idx": 23,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:24",
+   "idx": 24,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "地球をはなれ　コロニーで☆♪",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:25",
+   "idx": 25,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "研究をつづける科学者たちが",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:26",
+   "idx": 26,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "ついに　消えた元素の",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:27",
+   "idx": 27,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "ゆくえをつきとめたのだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:28",
+   "idx": 28,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:29",
+   "idx": 29,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:30",
+   "idx": 30,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "そして地球のそんぼうをかけて",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:31",
+   "idx": 31,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "エレメントハンターが",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:32",
+   "idx": 32,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "そしきされた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:33",
+   "idx": 33,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:34",
+   "idx": 34,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "地球の反対にあるという☆",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:35",
+   "idx": 35,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "ネガアースへおもむき",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:36",
+   "idx": 36,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "うばわれた元素を",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:37",
+   "idx": 37,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "取りもどすべく　たたかう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:38",
+   "idx": 38,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "えらばれし少年少女たち",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:39",
+   "idx": 39,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:40",
+   "idx": 40,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:41",
+   "idx": 41,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "そう──",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:42",
+   "idx": 42,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "未来（みらい）は",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:43",
+   "idx": 43,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "君たちにたくされた",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:44",
+   "idx": 44,
+   "group": 1,
+   "box": "oped_op",
+   "jp": "〆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:45",
+   "idx": 45,
+   "group": 2,
+   "box": "oped_op",
+   "jp": "〆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:46",
+   "idx": 46,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "　",
+   "en": "",
+   "status": "data",
+   "notes": "blank"
+  },
+  {
+   "id": "MessOPED:47",
+   "idx": 47,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:48",
+   "idx": 48,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:49",
+   "idx": 49,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:50",
+   "idx": 50,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:51",
+   "idx": 51,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:52",
+   "idx": 52,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:53",
+   "idx": 53,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:54",
+   "idx": 54,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:55",
+   "idx": 55,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:56",
+   "idx": 56,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:57",
+   "idx": 57,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "スタッフ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:58",
+   "idx": 58,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:59",
+   "idx": 59,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:60",
+   "idx": 60,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:61",
+   "idx": 61,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:62",
+   "idx": 62,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:63",
+   "idx": 63,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:64",
+   "idx": 64,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:65",
+   "idx": 65,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "バンダイナムコゲームス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:66",
+   "idx": 66,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "制作スタッフ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:67",
+   "idx": 67,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:68",
+   "idx": 68,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:69",
+   "idx": 69,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:70",
+   "idx": 70,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:71",
+   "idx": 71,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:72",
+   "idx": 72,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ディレクター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:73",
+   "idx": 73,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "小柳 匡司",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:74",
+   "idx": 74,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:75",
+   "idx": 75,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:76",
+   "idx": 76,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "シナリオ原案・監修",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:77",
+   "idx": 77,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高橋 政晴",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:78",
+   "idx": 78,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:79",
+   "idx": 79,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:80",
+   "idx": 80,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ゲームデザイン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:81",
+   "idx": 81,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "加納 陽介",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:82",
+   "idx": 82,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高橋 政晴",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:83",
+   "idx": 83,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:84",
+   "idx": 84,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:85",
+   "idx": 85,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "統括デザイナー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:86",
+   "idx": 86,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "奥村 大悟",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:87",
+   "idx": 87,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:88",
+   "idx": 88,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:89",
+   "idx": 89,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "アートディレクター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:90",
+   "idx": 90,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "水田 拓",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:91",
+   "idx": 91,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:92",
+   "idx": 92,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:93",
+   "idx": 93,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:94",
+   "idx": 94,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:95",
+   "idx": 95,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:96",
+   "idx": 96,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:97",
+   "idx": 97,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:98",
+   "idx": 98,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ゲーム開発",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:99",
+   "idx": 99,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "株式会社クライマックス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:100",
+   "idx": 100,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:101",
+   "idx": 101,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:102",
+   "idx": 102,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:103",
+   "idx": 103,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:104",
+   "idx": 104,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:105",
+   "idx": 105,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "制作管理",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:106",
+   "idx": 106,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "萬木 雅行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:107",
+   "idx": 107,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:108",
+   "idx": 108,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:109",
+   "idx": 109,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:110",
+   "idx": 110,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:111",
+   "idx": 111,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:112",
+   "idx": 112,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:113",
+   "idx": 113,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:114",
+   "idx": 114,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "企画",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:115",
+   "idx": 115,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:116",
+   "idx": 116,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:117",
+   "idx": 117,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "チーフ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:118",
+   "idx": 118,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高岡 義彰",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:119",
+   "idx": 119,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:120",
+   "idx": 120,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:121",
+   "idx": 121,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "バトル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:122",
+   "idx": 122,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高岡 義彰",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:123",
+   "idx": 123,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:124",
+   "idx": 124,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:125",
+   "idx": 125,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "インターフェイス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:126",
+   "idx": 126,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "田添 政宗",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:127",
+   "idx": 127,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:128",
+   "idx": 128,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:129",
+   "idx": 129,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "マップ設計",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:130",
+   "idx": 130,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "萬木 雅行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:131",
+   "idx": 131,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:132",
+   "idx": 132,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:133",
+   "idx": 133,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ミッション設計",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:134",
+   "idx": 134,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "田添 政宗",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:135",
+   "idx": 135,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:136",
+   "idx": 136,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:137",
+   "idx": 137,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ミッションスクリプト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:138",
+   "idx": 138,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "田添 政宗",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:139",
+   "idx": 139,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "萬木 雅行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:140",
+   "idx": 140,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "吉田 光",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:141",
+   "idx": 141,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "安田 周平",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:142",
+   "idx": 142,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐藤 潤紀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:143",
+   "idx": 143,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:144",
+   "idx": 144,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:145",
+   "idx": 145,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "イベントスクリプト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:146",
+   "idx": 146,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "吉田 光",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:147",
+   "idx": 147,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:148",
+   "idx": 148,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:149",
+   "idx": 149,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:150",
+   "idx": 150,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:151",
+   "idx": 151,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:152",
+   "idx": 152,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:153",
+   "idx": 153,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:154",
+   "idx": 154,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "プログラム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:155",
+   "idx": 155,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:156",
+   "idx": 156,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "☆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:157",
+   "idx": 157,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "チーフ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:158",
+   "idx": 158,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "阿部 亮",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:159",
+   "idx": 159,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:160",
+   "idx": 160,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:161",
+   "idx": 161,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "プレイヤー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:162",
+   "idx": 162,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "七海 達也",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:163",
+   "idx": 163,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:164",
+   "idx": 164,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:165",
+   "idx": 165,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "インターフェイス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:166",
+   "idx": 166,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "藤井 響",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:167",
+   "idx": 167,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "阿部 亮",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:168",
+   "idx": 168,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "二見 大介",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:169",
+   "idx": 169,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:170",
+   "idx": 170,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:171",
+   "idx": 171,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ボスモンスター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:172",
+   "idx": 172,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "米川 徹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:173",
+   "idx": 173,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:174",
+   "idx": 174,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:175",
+   "idx": 175,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "エコノミーモンスター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:176",
+   "idx": 176,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "二見 大介",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:177",
+   "idx": 177,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:178",
+   "idx": 178,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:179",
+   "idx": 179,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "通信プログラム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:180",
+   "idx": 180,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "阿部 亮",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:181",
+   "idx": 181,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:182",
+   "idx": 182,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:183",
+   "idx": 183,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "プログラム協力",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:184",
+   "idx": 184,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "小川 高司",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:185",
+   "idx": 185,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "荒木 泰介",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:186",
+   "idx": 186,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:187",
+   "idx": 187,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:188",
+   "idx": 188,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:189",
+   "idx": 189,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:190",
+   "idx": 190,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:191",
+   "idx": 191,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:192",
+   "idx": 192,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:193",
+   "idx": 193,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "デザイナー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:194",
+   "idx": 194,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:195",
+   "idx": 195,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:196",
+   "idx": 196,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "チーフ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:197",
+   "idx": 197,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐藤 博司",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:198",
+   "idx": 198,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:199",
+   "idx": 199,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:200",
+   "idx": 200,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "３Ｄモデル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:201",
+   "idx": 201,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐藤 博司",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:202",
+   "idx": 202,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "渡部 希未",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:203",
+   "idx": 203,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "吉住 亜希子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:204",
+   "idx": 204,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:205",
+   "idx": 205,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:206",
+   "idx": 206,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "マップモデル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:207",
+   "idx": 207,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐藤 博司",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:208",
+   "idx": 208,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "木鎌 久法",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:209",
+   "idx": 209,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "目黒 敦",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:210",
+   "idx": 210,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "今村 孝洋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:211",
+   "idx": 211,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "越野 純一",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:212",
+   "idx": 212,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:213",
+   "idx": 213,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:214",
+   "idx": 214,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "モーション",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:215",
+   "idx": 215,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "二瓶 和実",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:216",
+   "idx": 216,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "渡部 希未",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:217",
+   "idx": 217,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:218",
+   "idx": 218,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:219",
+   "idx": 219,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "エフェクト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:220",
+   "idx": 220,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "吉住 亜希子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:221",
+   "idx": 221,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:222",
+   "idx": 222,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:223",
+   "idx": 223,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "インターフェイス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:224",
+   "idx": 224,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高橋 佳広",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:225",
+   "idx": 225,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:226",
+   "idx": 226,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:227",
+   "idx": 227,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:228",
+   "idx": 228,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:229",
+   "idx": 229,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:230",
+   "idx": 230,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:231",
+   "idx": 231,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:232",
+   "idx": 232,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "制作アドバイザー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:233",
+   "idx": 233,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:234",
+   "idx": 234,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "原田 新平",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:235",
+   "idx": 235,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "石塚 敦",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:236",
+   "idx": 236,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:237",
+   "idx": 237,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:238",
+   "idx": 238,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:239",
+   "idx": 239,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:240",
+   "idx": 240,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:241",
+   "idx": 241,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:242",
+   "idx": 242,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:243",
+   "idx": 243,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "シナリオ制作",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:244",
+   "idx": 244,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "月光",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:245",
+   "idx": 245,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:246",
+   "idx": 246,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "☆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:247",
+   "idx": 247,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "シナリオディレクター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:248",
+   "idx": 248,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "武田 知浩",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:249",
+   "idx": 249,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:250",
+   "idx": 250,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:251",
+   "idx": 251,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "シナリオライター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:252",
+   "idx": 252,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "栗山 勝行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:253",
+   "idx": 253,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:254",
+   "idx": 254,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:255",
+   "idx": 255,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:256",
+   "idx": 256,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:257",
+   "idx": 257,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:258",
+   "idx": 258,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:259",
+   "idx": 259,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:260",
+   "idx": 260,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "サウンド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:261",
+   "idx": 261,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "有限会社サラマンダー・ファクトリー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:262",
+   "idx": 262,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:263",
+   "idx": 263,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "鶴山 尚史",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:264",
+   "idx": 264,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "花岡 拓也",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:265",
+   "idx": 265,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "松島 加代子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:266",
+   "idx": 266,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:267",
+   "idx": 267,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:268",
+   "idx": 268,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:269",
+   "idx": 269,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:270",
+   "idx": 270,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:271",
+   "idx": 271,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:272",
+   "idx": 272,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:273",
+   "idx": 273,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ボイスアクター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:274",
+   "idx": 274,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "本城 雄太郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:275",
+   "idx": 275,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:276",
+   "idx": 276,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:277",
+   "idx": 277,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:278",
+   "idx": 278,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "☆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:279",
+   "idx": 279,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:280",
+   "idx": 280,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:281",
+   "idx": 281,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:282",
+   "idx": 282,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "音声収録",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:283",
+   "idx": 283,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:284",
+   "idx": 284,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:285",
+   "idx": 285,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "録音スタジオ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:286",
+   "idx": 286,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "株式会社ハーフエイチ・ピースタジオ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:287",
+   "idx": 287,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:288",
+   "idx": 288,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:289",
+   "idx": 289,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:290",
+   "idx": 290,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:291",
+   "idx": 291,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:292",
+   "idx": 292,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:293",
+   "idx": 293,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:294",
+   "idx": 294,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "品質管理",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:295",
+   "idx": 295,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:296",
+   "idx": 296,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:297",
+   "idx": 297,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "中田 雅也",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:298",
+   "idx": 298,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "中野 智也",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:299",
+   "idx": 299,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "塚原 裕樹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:300",
+   "idx": 300,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "長谷川 剛広",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:301",
+   "idx": 301,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐々木 嵩",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:302",
+   "idx": 302,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "伊本 慶子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:303",
+   "idx": 303,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "坂本 潤一郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:304",
+   "idx": 304,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:305",
+   "idx": 305,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "株式会社BEC",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:306",
+   "idx": 306,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "國田 一勧",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:307",
+   "idx": 307,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "中川 伸一",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:308",
+   "idx": 308,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "安藤 賢昇",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:309",
+   "idx": 309,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "石井 大樹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:310",
+   "idx": 310,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "中谷 奈津美",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:311",
+   "idx": 311,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "米川 千秋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:312",
+   "idx": 312,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "中村 孝則",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:313",
+   "idx": 313,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高山 勝維",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:314",
+   "idx": 314,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "太田 雅丈",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:315",
+   "idx": 315,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "片岡 陽",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:316",
+   "idx": 316,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:317",
+   "idx": 317,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:318",
+   "idx": 318,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ユーザーサポート",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:319",
+   "idx": 319,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "小俣 潤",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:320",
+   "idx": 320,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "丸山 憲也",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:321",
+   "idx": 321,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "鶴 水希",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:322",
+   "idx": 322,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "下川 直輝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:323",
+   "idx": 323,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:324",
+   "idx": 324,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:325",
+   "idx": 325,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "プロモーション",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:326",
+   "idx": 326,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "渡辺 浩孝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:327",
+   "idx": 327,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高崎 由並",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:328",
+   "idx": 328,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "大石 幸平",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:329",
+   "idx": 329,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:330",
+   "idx": 330,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:331",
+   "idx": 331,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "セールス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:332",
+   "idx": 332,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高林 一浩",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:333",
+   "idx": 333,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "星合 真樹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:334",
+   "idx": 334,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "狭間 和歌子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:335",
+   "idx": 335,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:336",
+   "idx": 336,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:337",
+   "idx": 337,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:338",
+   "idx": 338,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:339",
+   "idx": 339,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:340",
+   "idx": 340,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:341",
+   "idx": 341,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:342",
+   "idx": 342,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "スペシャルサンクス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:343",
+   "idx": 343,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:344",
+   "idx": 344,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:345",
+   "idx": 345,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "石田 実緒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:346",
+   "idx": 346,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "小菅 寛史",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:347",
+   "idx": 347,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "牛村 憲彦",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:348",
+   "idx": 348,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "中田 理生☆♪",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:349",
+   "idx": 349,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "石田 忠也",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:350",
+   "idx": 350,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:351",
+   "idx": 351,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐藤 明宏",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:352",
+   "idx": 352,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "野中 剛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:353",
+   "idx": 353,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "竹野 光寿",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:354",
+   "idx": 354,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "浦邊 紀子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:355",
+   "idx": 355,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "財城 貴子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:356",
+   "idx": 356,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "長谷川 歩",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:357",
+   "idx": 357,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "瀬谷 朋子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:358",
+   "idx": 358,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:359",
+   "idx": 359,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "奥村 よしあき",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:360",
+   "idx": 360,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "ホン・ホンピョ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:361",
+   "idx": 361,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "荒川 稔久",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:362",
+   "idx": 362,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "金子 隆一",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:363",
+   "idx": 363,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "蔭山 康生",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:364",
+   "idx": 364,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:365",
+   "idx": 365,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "内藤 ⌒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:366",
+   "idx": 366,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "上田 真幸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:367",
+   "idx": 367,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "角坂 浩忠",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:368",
+   "idx": 368,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "藤平 裕子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:369",
+   "idx": 369,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "鑓水 崇吉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:370",
+   "idx": 370,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐藤 昭彦",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:371",
+   "idx": 371,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:372",
+   "idx": 372,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:373",
+   "idx": 373,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:374",
+   "idx": 374,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:375",
+   "idx": 375,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:376",
+   "idx": 376,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:377",
+   "idx": 377,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:378",
+   "idx": 378,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "協力",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:379",
+   "idx": 379,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:380",
+   "idx": 380,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:381",
+   "idx": 381,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "株式会社NHKエンタープライズ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:382",
+   "idx": 382,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "亀村 哲郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:383",
+   "idx": 383,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "押田 敦",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:384",
+   "idx": 384,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "菅山 明美",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:385",
+   "idx": 385,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "富田 幸雄",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:386",
+   "idx": 386,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "兵藤 香",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:387",
+   "idx": 387,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "加藤 丈智",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:388",
+   "idx": 388,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "佐藤 香織",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:389",
+   "idx": 389,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:390",
+   "idx": 390,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:391",
+   "idx": 391,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "元素解説監修／芝浦工業大学教授",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:392",
+   "idx": 392,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "村上 雅人",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:393",
+   "idx": 393,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:394",
+   "idx": 394,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:395",
+   "idx": 395,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "Heewon Entertainment, Inc.",
+   "en": "",
+   "status": "data",
+   "notes": "already-english"
+  },
+  {
+   "id": "MessOPED:396",
+   "idx": 396,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "キム・ヨンエ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:397",
+   "idx": 397,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:398",
+   "idx": 398,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:399",
+   "idx": 399,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "Vジャンプ編集部／株式会社集英社",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:400",
+   "idx": 400,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "斉藤 征彦",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:401",
+   "idx": 401,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:402",
+   "idx": 402,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:403",
+   "idx": 403,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "株式会社キャラメルママ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:404",
+   "idx": 404,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "渡邉 誉之",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:405",
+   "idx": 405,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:406",
+   "idx": 406,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:407",
+   "idx": 407,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "株式会社レイアップ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:408",
+   "idx": 408,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:409",
+   "idx": 409,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:410",
+   "idx": 410,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:411",
+   "idx": 411,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:412",
+   "idx": 412,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:413",
+   "idx": 413,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:414",
+   "idx": 414,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:415",
+   "idx": 415,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:416",
+   "idx": 416,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:417",
+   "idx": 417,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:418",
+   "idx": 418,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:419",
+   "idx": 419,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:420",
+   "idx": 420,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:421",
+   "idx": 421,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "制作プロデューサー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:422",
+   "idx": 422,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "加藤 正規",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:423",
+   "idx": 423,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:424",
+   "idx": 424,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:425",
+   "idx": 425,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:426",
+   "idx": 426,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:427",
+   "idx": 427,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:428",
+   "idx": 428,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:429",
+   "idx": 429,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "☆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:430",
+   "idx": 430,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "プロデューサー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:431",
+   "idx": 431,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "高橋 亮二",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:432",
+   "idx": 432,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:433",
+   "idx": 433,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:434",
+   "idx": 434,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:435",
+   "idx": 435,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:436",
+   "idx": 436,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:437",
+   "idx": 437,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:438",
+   "idx": 438,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:439",
+   "idx": 439,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "チーフプロデューサー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:440",
+   "idx": 440,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "今西 智明",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:441",
+   "idx": 441,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "内山 大輔",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:442",
+   "idx": 442,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:443",
+   "idx": 443,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:444",
+   "idx": 444,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:445",
+   "idx": 445,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:446",
+   "idx": 446,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:447",
+   "idx": 447,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:448",
+   "idx": 448,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:449",
+   "idx": 449,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "エグゼクティブ・プロデューサー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:450",
+   "idx": 450,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "鵜之澤 伸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:451",
+   "idx": 451,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "灘 俊宏",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:452",
+   "idx": 452,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:453",
+   "idx": 453,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "▼",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:454",
+   "idx": 454,
+   "group": 4,
+   "box": "oped_ed",
+   "jp": "〆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  },
+  {
+   "id": "MessOPED:455",
+   "idx": 455,
+   "group": 5,
+   "box": "oped_credit_end",
+   "jp": "Produced by",
+   "en": "",
+   "status": "data",
+   "notes": "already-english"
+  },
+  {
+   "id": "MessOPED:456",
+   "idx": 456,
+   "group": 5,
+   "box": "oped_credit_end",
+   "jp": "株式会社バンダイナムコゲームス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MessOPED:457",
+   "idx": 457,
+   "group": 5,
+   "box": "oped_credit_end",
+   "jp": "〆",
+   "en": "",
+   "status": "data",
+   "notes": "marker"
+  }
+ ]
+}

@@ -27,18 +27,23 @@ No Japanese text in `Script_data/`, `bindata/`, arm9 (decompressed) or overlay 0
 Files can grow: offsets are 32-bit, NitroFS is rebuilt. The group table is u16 string indices, unaffected by length.
 Unverified: how Script_data refers to a string (presumably group + index, so keep string count and order).
 
-## Control codes (names and argument counts are a guess from context; verify on the draw path in phase 5)
-| Code | Args | Seen as |
-|---|---|---|
-| 0x0A | 0 | newline |
-| 0x0B | 0 | end of a message page (wait for button), last before the terminator |
-| 0x0F | 0 | end of a prompt (yes/no?), last before the terminator |
-| 0x08 | 1 | variable (`{8}{0}` alone = a string that is only a name, likely the player's; `{8}{1}` = hunter rank) |
-| 0x01, 0x02 | 0 or 1 | numbers / variables in counters (`×{1}回`, `{1}：{2}{1}{2}{2}`) |
-| 0x12, 0x14 | 0 | colour start (buttons, key terms) |
-| 0x10 | 0 | colour end |
+## Control codes (verified: arm9 expander at `0x02008FF8` + full decode of all 6,508 strings)
+Expander `0x02008FF8(mgr, r1 = UTF-16LE ptr)` handles `0x0000`, `0x0001`, `0x0002`, `0x0008`, `0x000E`; every other code passes through verbatim to the renderer. Across all 10 files: 0 unbalanced colour tags, 0 mid-string `0x000B`/`0x000F`, 0 unknown codes `< 0x20`, 0 ASCII `{`/`}`/`[`/`]`.
 
-Full-width ！？ are ordinary characters (U+FF01, U+FF1F).
+| Code | Args | Tag (`tools/mess.py`) | Seen / verified as |
+|---|---|---|---|
+| 0x0001 | 0 | `{num}` | 12×; formats integer at `mgr+0x1060` (slot 0) via `0x02017778` |
+| 0x0002 | 1 | `{num:XXXX}` | 9× (args 1–3); formats integer at `mgr+0x1060+slot*8` via `0x02017778` |
+| 0x0008 | 1 | `{player}` / `{rank}` / `{var:XXXX}` | 538× arg 0 (player name), 3× arg 1 (hunter rank via `0x02008FBC`); else falls back to player name |
+| 0x000E | 1 | `{c0e:XXXX}` | 0× in `mess/*.dat`; skips 1 arg unit, emits empty string |
+| 0x000A | 0 | `{nl}` | 4,597×; newline |
+| 0x000B | 0 | `{page}` | 540×; end of message page (wait for button), always last before `0x0000` |
+| 0x000F | 0 | `{prompt}` | 73×; end of prompt (yes/no?), always last before `0x0000` |
+| 0x0012 | 0 | `{col12}` | 41×; colour start (buttons), balanced with `0x0010` (exact colour unverified) |
+| 0x0014 | 0 | `{col14}` | 40×; colour start (key terms), balanced with `0x0010` (exact colour unverified) |
+| 0x0010 | 0 | `{/col}` | 81×; colour end |
+
+Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045` contains literal fullwidth `｛緑：ＬやＲボタン｝` (apparent authoring typo). `MessMode:164..183` hold the name-entry character grid (marked `data`). `MessEvent.dat` has a non-monotonic tail `[22, 1]` in its group table, preserved verbatim.
 
 ## Fonts (NFTR; verified by parsing CMAP/CWDH; which screen uses which is a guess)
 | File | Cell | Glyphs | ASCII present |
