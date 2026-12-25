@@ -13,3 +13,6 @@
 - pipeline.md: `dict.setdefault(key, expensive())` runs the call every time; re-reading a font per row that way made the build 4x slower.
 - translation.md: filter work files by exact name: a glob meant to skip prompt files (`*prompt*`) also hid the chapter "screens_and_prompts" from the gate.
 - pipeline.md: a harness on Windows may start a check with no valid stdin; `subprocess.run` that redirects only stdout then raises WinError 6. Pass `stdin=subprocess.DEVNULL` in every check script.
+- pipeline.md: `batches.py pairs` prints a batch's own `bNNN.out.tsv`, not the merged script: a second review of a batch after `fix` judges stale English. Build the pairs file from the script instead.
+- translation.md: the file-edit tool also drops trailing full-width blanks (U+3000) from a line: end fixed-length rows in a visible character.
+- platform-nds.md: a name-entry grid may bind keys by position (dakuten, small kana), so a replaced letter there shows but types nothing: press every key of the special column.

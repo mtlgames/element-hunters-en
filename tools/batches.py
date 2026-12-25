@@ -283,7 +283,9 @@ def problems(entry, en, terms):
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
-    if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):
+    # the name-entry keys are full-width letters; boxmap.py checks that the font has them
+    if entry["box"] != "name_entry_grid" and (
+            bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)})):
         out.append(f"unencodable characters {bad}")
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job

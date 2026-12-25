@@ -55,7 +55,9 @@ def test_every_string_has_a_box_and_markers_fit():
             continue
         g = boxmap.group(e)
         assert g in table, f"{e['id']}: no row for {g}"
-        if g not in ("menu_unit", "separator", "element_symbol", "count"):  # the marker keeps the Japanese there
+        if g == "name_grid":  # a key types the character at its column: a short row would shift or lose keys
+            assert len(e["en"]) == len(e["jp"]) == 11, e["id"]
+        elif g not in ("menu_unit", "separator", "element_symbol", "count"):  # the marker keeps the Japanese there
             assert boxmap.lint(e, marker.text(e), table[g]) == [], e["id"]
 
 

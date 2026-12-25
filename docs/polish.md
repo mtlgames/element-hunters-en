@@ -10,7 +10,7 @@ Batch reviews (phase 6): 232 small notes. 213 applied in one pass (`tools/batche
 - [x] MessTalk:648 - "*Sigh*" - waived: same form as MessTalk:421.
 - [x] MessTalk:668, 673, 697 - "It's such a worry..." - waived: Shin's catchphrase (なやむよな～) stays the same each time.
 - [x] MessTalk:1147 - "............" - waived: as long a silence as the Japanese.
-- [x] MessMode:187, 188 - "abc" / "ABC" on the kana tabs - moved to phase 7: the name entry grid itself changes there.
+- [x] MessMode:187, 188 - "abc" / "ABC" on the kana tabs - fixed: the kana pages are Latin now, tabs `Aa` and `1/#` (D12).
 - [ ] MessScenario:73 - use your Elebile well to clear the mission; that's all for the explanation - "That is all I have to explain." sounds slightly literal for the fake-instructor sign-off - Make good use of your Elebile and complete the mission! That concludes the explanation.
 - [ ] MessScenario:208 - never imagined someone would defeat both Dongu - repeats "Dongu" immediately after MessScenario:207 ("those Dongu... both of the Dongu") - I never imagined anyone would appear who could defeat them both...
 - [ ] MessScenario:250 - Hearing that makes me want to get close to him - "get closer to him" reads slightly literal and mushy after "keep your distance" in 248 - When you put it like that, it just makes me wanna get to know him even more.
@@ -53,3 +53,21 @@ Batch reviews (phase 6): 232 small notes. 213 applied in one pass (`tools/batche
 - [ ] MessName:176 - ラプトン - JP ends in ン (not ー), fitting the coined Claw line (Rap / Rapii / Rapuru) rather than "Raptor". - Rapton
 - [ ] MessName:195 - インジア - Adds "Sword" when the JP is only a coined Indium-derived name, unlike sibling tier-3 swords (Gallian, Francille, Rhenas). - Indya
 - [ ] MessName:779 - HPボールのせいめいりょくがなおりやすくなる / チームメイトもなおりやすくなる - "with HP Balls" makes HP Balls sound like healing items rather than the life gauge/orbs whose vitality recovers. - Makes the life in your HP Balls recover more easily. Your teammates recover more easily too.
+
+Phase 6 review, minor findings (2026-12-26):
+- [ ] gfx/gen_tut3.py, EH_TUT_EV_200_D - `Chance!` lost its red pill (the clear copies the grey list ground) and `Chemical / Change!` runs ~3 px below its blue pill: fill the pill red, make the blue one taller.
+- [ ] gfx/guide.tsv, gfx/bosses.tsv - one font per label class: the five Chemical Change labels mix lc8b and lc12, the boss banners lc12 and lc12b.
+- [ ] docs/re/graphics.md, tools/translate_check.py - `survey_gaps` passes a wildcard row once one asset matches: name the exact tutorial pictures and check every match; think about `rectcover.py` in `gfx.py check`.
+- [x] MessMode:99 - "min" - fixed: "minutes".
+- [x] Prt_title, Prt_titleOBJ - copyright line kept Japanese without a ruling - D13.
+
+Second review of batch b008 (2026-12-26):
+- [ ] MessMode:52 - "Now selecting the Arms to add an Ability; choose Arms above level 2" - repeating "Choose... Choose..." from rendering descriptive `えらびます` as an imperative - Next, you'll choose the Arms to add an Ability. Choose Arms above level 2.
+- [ ] MessMode:53 - "Now selecting the Arms to add an Ability; choose Arms above level 3" - repeating "Choose... Choose..." from rendering descriptive `えらびます` as an imperative - Next, you'll choose the Arms to add an Ability. Choose Arms above level 3.
+- [ ] MessMode:58 - "Now selecting the Arms to add an Ability; choose a storage" - imperative "Choose the Arms..." clashes with "Choose a storage." on the storage screen, and "a storage" uses uncountable "storage" as a singular noun - Next, you'll choose the Arms to add an Ability. Choose a storage section.
+- [ ] MessMode:77 - "You can check set elements under Combine on your Elebile" - uncontracted "you have set" against the contractions style rule - You can check the elements you've set under Combine on your Elebile.
+- [ ] MessMode:85 - "Not enough elements; check the Recipe List for missing elements" - "recipe list" is lowercase despite the style rule to capitalize on-screen terms - You don't have enough elements. Check the Recipe List to see which ones you need.
+- [ ] MessMode:87 - "You cannot choose an empty storage" - "an empty storage" uses uncountable "storage" as a singular countable noun - You can't choose an empty storage section.
+- [ ] MessMode:136 - "Report on this activity: your actions during the mission" - "report on this activity" reads slightly stiffly for `今回の活動をほうこくします` - Here's your activity report. It covers your actions during the mission.
+- [ ] MessMode:138 - "Report on this activity: elements collected during the mission" - "report on this activity" reads slightly stiffly for `今回の活動をほうこくします` - Here's your activity report. It covers the elements you collected during the mission.
+- [ ] MessMode:140 - "Report on this activity: updates from the mission" - "report on this activity" reads slightly stiffly for `今回の活動をほうこくします` - Here's your activity report. You have updates from the mission.

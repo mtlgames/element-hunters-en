@@ -35,6 +35,7 @@ report_result	px	88	docs/re/boxes/box_report.png	lines=1 gap=-1 beside MISSION-N
 report_line	px	190	docs/re/boxes/box_report_line.png	lines=1 gap=-1
 report_news	px	186	docs/re/boxes/box_report_news.png	lines=1 gap=-1
 separator	px	24	docs/re/boxes/box_report.png	lines=1 gap=-1 punctuation between numbers; stays as it is
+name_grid	px	231	docs/re/boxes/nameentry.png	lines=1 gap=8 chars=11 one full-width letter per key (21 px pitch); half-width letters drift off the keys. Column 0 of rows 0-2 on the first two pages types nothing
 name_button	px	40	docs/re/boxes/nameentry.png	lines=1 gap=-1 three keys under the grid; 52 for the first two, 40 for OK, which starts further right
 name_tab	px	28	docs/re/boxes/nameentry.png	lines=1 gap=-1 four tabs over the grid; the next tab covers what is longer
 name_default	px	56	docs/re/boxes/nameentry.png	lines=1 chars=8 more overruns the name buffer (black screen)

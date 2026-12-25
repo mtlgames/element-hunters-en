@@ -36,6 +36,6 @@ groups). `tools/translate_check.py` fails while a name below is in no group and 
 | boss0[1-9], boss1[0-3], boss0[2347]_c, boss13_c | boss names, QEX ブンカイ! | boss banners | bosses |
 | scan_boss0[1-9], scan_boss1[0-3], scan_boss0[2347]_c, scan_boss13_c | boss names | scan cards | bosses |
 | logo_BK, titleBG_multi, Prt_title, bg_rogo, title_downOBJ (logo part) | エレメントハンター logo | title | kept: D5, D9, no official English game logo; the art already carries "ELEMENTHUNTERS" |
-| Prt_title, Prt_titleOBJ | ©バンダイナムコゲームス | copyright line | kept: legal line |
+| Prt_title, Prt_titleOBJ | ©バンダイナムコゲームス | copyright line | kept: legal line, D13 |
 
 No Japanese seen: op*, ed*, combine_button_*, area maps, staff_roll_BG, EDcopyright, name_entry*, periodic_table*.

@@ -1,7 +1,10 @@
 # Battle guide balloons. Columns: tools/gfx.py
 # Balloons: the letters are objects of their own over the pill: fill "top" clears them and the pill shows.
 GuideMessage	0-2	0,0,64,16	Chance!	lc12b	10	15	top	c
-GuideMessage	18-20	0,0,64,16	Reaction!	lc12	11	15	top	c
+# "Chemical / Change!": two rows, so the lines share one outline row and fit the 16 px of the object
+GuideMessage	18-20	0,0,64,16		lc8		-	top	c
+GuideMessage	18-20	0,0,64,8	Chemical	lc8	11	15	keep	c
+GuideMessage	18-20	0,7,64,9	Change!	lc8	11	15	keep	c
 GuideMessage	36-38	0,0,64,16	CC Combo!	lc12	13	15	top	c
 GuideMessage	69-71	0,0,64,16	Danger!	lc12b	12	15	top	c
 GuideMessage	112-114	0,0,64,16	Target!	lc12b	2	15	top	c
@@ -34,7 +37,9 @@ GuideMessage	118-120	24,1,31,12	Left	lc12b	11	15	keep	l
 GuideMessage	121-138	22,4,32,11		lc12		-	0	l
 GuideMessage	121-138	24,3,31,12	Left	lc12b	11	15	keep	l
 # guide_list
-guide_list	0	0,0,64,16	Reaction!	lc12	11	15	top	c
+guide_list	0	0,0,64,16		lc8		-	top	c
+guide_list	0	0,0,64,8	Chemical	lc8	11	15	keep	c
+guide_list	0	0,7,64,9	Change!	lc8	11	15	keep	c
 guide_list	1	0,0,64,16	Chance!	lc12b	10	15	top	c
 guide_list	2	0,0,64,16	Danger!	lc12b	12	15	top	c
 guide_list	3	0,0,52,16		lc12		-	0	l

@@ -43,7 +43,7 @@ Expander `0x02008FF8(mgr, r1 = UTF-16LE ptr)` handles `0x0000`, `0x0001`, `0x000
 | 0x0014 | 0 | `{col14}` | 40×; colour start (key terms), balanced with `0x0010`; red (verified in-game) |
 | 0x0010 | 0 | `{/col}` | 81×; colour end |
 
-Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045` contains literal fullwidth `｛緑：ＬやＲボタン｝` (apparent authoring typo). `MessMode:164..183` hold the name-entry character grid (marked `data`). `MessEvent.dat` has a non-monotonic tail `[22, 1]` in its group table, preserved verbatim.
+Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045` contains literal fullwidth `｛緑：ＬやＲボタン｝` (apparent authoring typo). `MessMode:164..183` hold the name-entry key grid: four pages (tabs `MessMode:187-190`) of 5 rows of 11 characters; a key types the character at its column (verified). On the first two pages column 0 of the top three rows is the ゛ ゜ 小 keys by position and types nothing whatever the string says (verified), so those stay blank. Pages 1 and 2 (164-173) are Latin in the English build; 174-183 are unchanged (marked `data`). `MessEvent.dat` has a non-monotonic tail `[22, 1]` in its group table, preserved verbatim.
 
 ## Fonts (NFTR; verified by parsing CMAP/CWDH; which screen uses which is a guess)
 | File | Cell | Glyphs | ASCII present |

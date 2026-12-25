@@ -37,7 +37,7 @@ def text(entry):
     group = boxmap.group(entry)
     if group == "name_default":  # 8 characters; more overruns the name buffer (black screen)
         return "Wwwwwwww"
-    if group in ("menu_unit", "separator", "element_symbol", "count"):  # a few px between other fields
+    if group in ("menu_unit", "separator", "element_symbol", "count", "name_grid"):  # a few px between other fields; keys
         return entry["jp"]
     box = boxes()[group]
     end = END.search(entry["jp"])

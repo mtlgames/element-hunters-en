@@ -3,7 +3,7 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 7. Insert, fit, check, not started. Last build: `build/element-hunters_en.nds` (all text and graphics in
-  English, sha1 `55c643d534e6b77cd776c29a356d8f27bda61bec`, smoke ok).
+  English, sha1 `24544bfbb6b35367a53a0262885e4657d1295c36`, smoke ok).
 - **Done:** phases 0-5 (setup, recon, debug tool, identity build, extract, fonts and measured boxes). Phase 6 (translate):
   - Text: all 6,508 entries in `script/*.json`; 24 batch reviews and the story pass (22 chapters) have no open
     Critical/Important. Rulings D9-D11 in `docs/decisions.md`.
@@ -12,10 +12,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Seen in cold boots: title, character creation, name entry, lobby menu, profile, lab storage, mission counter, report,
     load, field HUD (Info/Scan/Combine).
 - **Next:** phase 7:
-  - `docs/polish.md`: 42 open `- [ ]` lines. A text change makes that chapter's story verdict stale, so apply all of them
+  - `docs/polish.md`: 54 open `- [ ]` lines. A text change makes that chapter's story verdict stale, so apply all of them
     first (`batches.py fix`), then `batches.py chapters` and review only the changed chapters again.
-  - Name entry: the grid types kana first (mashing A gives "Reああああ"); the tabs `MessMode:187-190` and the grid strings
-    decide which letters are offered.
+  - Name entry: the keys are Latin now (D12), but they type full-width letters, 13 px each: a typed 8-letter name is
+    ~104 px where the width lint counts 56 (the original `a/1` pages do the same). Turn them into half-width on input.
   - Mission info places the target after its label by character count (`BQEX " Dongu     "`; addresses in `docs/re/text.md`):
     narrow the factors.
   - `romdiff.py` ranges and the one-command phase-7 check.

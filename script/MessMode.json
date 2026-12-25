@@ -1079,7 +1079,7 @@
    "group": 19,
    "box": "mode",
    "jp": "分",
-   "en": "min",
+   "en": "minutes",
    "status": "done",
    "notes": ""
   },
@@ -1729,8 +1729,8 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "゛あかさたなはまやらわ",
-   "en": "",
-   "status": "data",
+   "en": "　ＡＢＣＤＥＦＧＨＩＪ",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1739,8 +1739,8 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "゜いきしちにひみゆりを",
-   "en": "",
-   "status": "data",
+   "en": "　ＫＬＭＮＯＰＱＲＳＴ",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1749,8 +1749,8 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "小うくすつぬふむよるん",
-   "en": "",
-   "status": "data",
+   "en": "　ＵＶＷＸＹＺａｂｃｄ",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1759,8 +1759,8 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "ーえけせてねへめ！れ、",
-   "en": "",
-   "status": "data",
+   "en": "ｅｆｇｈｉｊｋｌｍｎｏ",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1769,8 +1769,8 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "～おこそとのほも？ろ。",
-   "en": "",
-   "status": "data",
+   "en": "ｐｑｒｓｔｕｖｗｘｙｚ",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1779,8 +1779,8 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "゛アカサタナハマヤラワ",
-   "en": "",
-   "status": "data",
+   "en": "　１２３４５６７８９０",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1789,8 +1789,8 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "゜イキシチニヒミユリヲ",
-   "en": "",
-   "status": "data",
+   "en": "　．，’：；！？～＃＆",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1799,8 +1799,8 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "小ウクスツヌフムヨルン",
-   "en": "",
-   "status": "data",
+   "en": "　＋－×÷＝＜＞＄％＠",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1809,8 +1809,8 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "ーエケセテネヘメ！レ、",
-   "en": "",
-   "status": "data",
+   "en": "（　　　　　　　　　）",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1819,8 +1819,8 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "～オコソトノホモ？ロ。",
-   "en": "",
-   "status": "data",
+   "en": "「　　　　　　　　　」",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1959,7 +1959,7 @@
    "group": 53,
    "box": "mode",
    "jp": "あ",
-   "en": "abc",
+   "en": "Aa",
    "status": "done",
    "notes": ""
   },
@@ -1969,7 +1969,7 @@
    "group": 54,
    "box": "mode",
    "jp": "ア",
-   "en": "ABC",
+   "en": "1/#",
    "status": "done",
    "notes": ""
   },
