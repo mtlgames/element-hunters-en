@@ -52,3 +52,19 @@ mission_counter_infoBG	mission_reportBG01	32,112,75,8	Hunter Actions	lc8	11	-	15
 mission_counter_infoBG	mission_reportBG02	104,0,8,16	80,0,8,16	copy	0	-	keep	l
 mission_counter_infoBG	mission_reportBG02	80,0,24,16	32,0,8,16	copy	0	-	keep	l
 mission_counter_infoBG	mission_reportBG02	32,8,75,8	Elements Found	lc8	11	-	15	l
+# Load screen, bottom panel: letters (15) with the original's drop shadow (1); the 1 px rows drop the faint mark.
+savelord_BG	savelord_BGwindow	25,43,40,9		lc8	15	-	row	l
+savelord_BG	savelord_BGwindow	27,44,38,9	Name	lc8	1	-	keep	l
+savelord_BG	savelord_BGwindow	26,43,38,9	Name	lc8	15	-	keep	l
+savelord_BG	savelord_BGwindow	167,43,50,9		lc8	15	-	row	l
+savelord_BG	savelord_BGwindow	182,48,35,1		lc8	15	-	3	l
+savelord_BG	savelord_BGwindow	182,50,35,1		lc8	15	-	3	l
+savelord_BG	savelord_BGwindow	169,44,58,9	Play Time	lc8	1	-	keep	l
+savelord_BG	savelord_BGwindow	168,43,58,9	Play Time	lc8	15	-	keep	l
+savelord_BG	savelord_BGwindow	169,76,56,8		lc8	15	-	row	l
+savelord_BG	savelord_BGwindow	171,76,54,1		lc8	15	-	3	l
+savelord_BG	savelord_BGwindow	171,78,54,1		lc8	15	-	3	l
+savelord_BG	savelord_BGwindow	171,80,54,1		lc8	15	-	3	l
+savelord_BG	savelord_BGwindow	171,82,54,1		lc8	15	-	3	l
+savelord_BG	savelord_BGwindow	169,76,64,9	Elements Found	lc8	1	-	keep	l
+savelord_BG	savelord_BGwindow	168,75,64,9	Elements Found	lc8	15	-	keep	l

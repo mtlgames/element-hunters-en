@@ -1,0 +1,31 @@
+# Tutorial screenshots 050-140 (group tut2). Columns: tools/gfx.py
+EH_TUT_EV_050_A	scr	4,10,34,12	Info	lc12b	13	-	6	c
+EH_TUT_EV_050_A	scr	4,42,34,12	Scan	lc12b	13	-	6	c
+EH_TUT_EV_050_B	scr	4,10,34,12	Info	lc12b	15	-	7	c
+EH_TUT_EV_050_B	scr	4,42,34,12	Scan	lc12b	12	-	10	c
+EH_TUT_EV_050_C	scr	4,10,34,12	Info	lc12b	13	-	11	c
+EH_TUT_EV_050_C	scr	4,42,34,12	Scan	lc12b	15	-	7	c
+EH_TUT_EV_050_D	scr	4,10,34,12	Info	lc12b	10	-	5	c
+EH_TUT_EV_050_D	scr	4,42,34,12	Scan	lc12b	10	-	5	c
+EH_TUT_EV_050_E	scr	4,10,34,12	Info	lc12b	15	-	7	c
+EH_TUT_EV_050_E	scr	4,42,34,12	Scan	lc12b	15	-	7	c
+EH_TUT_EV_060_B	scr	4,10,34,12	Info	lc12b	13	-	6	c
+EH_TUT_EV_060_B	scr	4,42,34,12	Scan	lc12b	13	-	6	c
+EH_TUT_EV_070_A	scr	4,10,34,12	Info	lc12b	13	-	7	c
+EH_TUT_EV_070_A	scr	4,42,34,12	Scan	lc12b	13	-	7	c
+EH_TUT_EV_060_A	scr	6,10,34,12	Info	lc12b	15	-	7	c
+EH_TUT_EV_060_A	scr	6,42,34,12	Scan	lc12b	15	-	7	c
+EH_TUT_EV_070_A	scr	82,173,60,13	Hydrogen	lc12	8	-	4	c
+EH_TUT_EV_140_C	scr	86,2,52,2		lc12	0	-	row	c
+EH_TUT_EV_140_C	scr	86,4,52,1		lc12	0	-	14	c
+EH_TUT_EV_140_C	scr	86,5,52,9		lc12	0	-	7	c
+EH_TUT_EV_140_C	scr	86,4,52,11	Chance!	lc8b	14	1	keep	c
+EH_TUT_EV_060_A	scr	104,176,24,8		lc12	0	-	8	c
+EH_TUT_EV_060_A	scr	92,171,12,13	Hy	lc12	9	-	keep	l
+EH_TUT_EV_060_A	scr	104,171,19,13	dro	lc12	12	-	keep	l
+EH_TUT_EV_060_A	scr	122,171,19,13	gen	lc12	9	-	keep	l
+EH_TUT_EV_090_B	scr	124,169,68,7		lc12	0	-	5	c
+EH_TUT_EV_090_B	scr	128,176,64,6		lc12	0	-	5	c
+EH_TUT_EV_090_B	scr	96,169,120,13	Indium	lc12b	1	13	keep	c
+EH_TUT_EV_140_C	scr	160,2,64,13		lc12	0	-	7	c
+EH_TUT_EV_140_C	scr	160,2,64,13	to stab!	lc12b	11	6	keep	l

@@ -2,30 +2,36 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started. Last build: `build/element-hunters_en.nds` (English fonts and code patch, no
-  English text yet, sha1 `f38530adad325230884d745893ef486ad1365d11`, smoke ok).
-- **Done:** phases 0-4 (setup, recon, debug tool, identity build, extract). Phase 5 (engine spike, marker build):
-  - Fonts: the game reads per-letter widths, so proportional English is a font edit (`tools/fonts.py`, `fonts/`).
-  - Code: one patch (`tools/code_patches.py`): the mission description buffer, which hung the game when overrun.
-  - Boxes: `docs/boxes.tsv` (40 boxes, a shot each in `docs/re/boxes/`), gate `tools/boxmap.py`: every string mapped to
-    a box, English checked in pixels, lines and glyphs. Marker build: `tools/build.py --marker`.
-- **Next:** phase 6: glossary, `tools/batches.py` over `script/*.json` (fill `en`), and the graphics-text redraws beside it.
-- **For the translators** (limits in `docs/boxes.tsv`):
-  - Store line breaks (`{nl}`): the game wraps mid-word. Dialogue: 3 lines of 184 px (~30 letters), the third 168 px;
-    longer text pages by itself every 3 lines, so a message may use more lines than the Japanese.
-  - Speaker names 103 px (~17 letters). Element names 72 px in the small font.
-  - Default player name (`MessMode:191`): 8 characters at most.
-- **For phase 7:**
-  - Mission info places the target after its label by character count (addresses in `docs/re/text.md`): narrow the factors.
-  - The name entry grid types kana first; the tabs `MessMode:187-190` and grid strings decide which letters are offered.
+- **Phase:** 7. Insert, fit, check, not started. Last build: `build/element-hunters_en.nds` (all text and graphics in
+  English, sha1 `55c643d534e6b77cd776c29a356d8f27bda61bec`, smoke ok).
+- **Done:** phases 0-5 (setup, recon, debug tool, identity build, extract, fonts and measured boxes). Phase 6 (translate):
+  - Text: all 6,508 entries in `script/*.json`; 24 batch reviews and the story pass (22 chapters) have no open
+    Critical/Important. Rulings D9-D11 in `docs/decisions.md`.
+  - Graphics: `tools/gfx.py` draws `gfx/*.tsv` (9 groups) into the build. `gfx/tut1.tsv` and `tut3.tsv` are written by
+    `gfx/gen_tut1.py` and `gen_tut3.py`: edit the script, not the table.
+  - Seen in cold boots: title, character creation, name entry, lobby menu, profile, lab storage, mission counter, report,
+    load, field HUD (Info/Scan/Combine).
+- **Next:** phase 7:
+  - `docs/polish.md`: 42 open `- [ ]` lines. A text change makes that chapter's story verdict stale, so apply all of them
+    first (`batches.py fix`), then `batches.py chapters` and review only the changed chapters again.
+  - Name entry: the grid types kana first (mashing A gives "Reああああ"); the tabs `MessMode:187-190` and the grid strings
+    decide which letters are offered.
+  - Mission info places the target after its label by character count (`BQEX " Dongu     "`; addresses in `docs/re/text.md`):
+    narrow the factors.
+  - `romdiff.py` ranges and the one-command phase-7 check.
+- **Not seen in the game yet (phase 8):** tutorial pictures, boss and area banners, battle guide, scan cards, the round
+  Set/Scan/Cancel buttons, element-code screen, the results screen (the `result_*_dummy` pictures are kept Japanese as unused
+  mock-ups; not proven). Five object sheets grew (colony, game_info, elebile_ver8, savelord, charamaking): watch for
+  garbled neighbours.
 - **Limits of the debug tool:**
   - Events/talk/bosses are called over the lobby or a mission map, not their own place: backgrounds and actors can differ.
   - Talk scripts (`sc_tk*`) called that way show empty or garbled boxes, in the dump too. Cover their text with the string
     viewer or by talking to the characters.
+  - `box_load` ends in a black screen after "data has been loaded", in the dump too.
   - The teacher's help list (`MessTalk:2079-2098`) has no route; its buttons are the same kind as the lab's (`box_talk_button`).
   - Viewer strings with an embedded `0000` spill their tail into the next name slot.
   - A `regen.py` full run takes ~35 min at 6 jobs; `--resume` skips states newer than the ROM.
-- **Seen so far:** game code BELJ (maker AF), 32 MB dump. Title is up by frame 600. Drawn-text suspects on the face
-  picker: かおだち, 決定.
+- **Limits in `docs/boxes.tsv`:** store line breaks (`{nl}`), the game wraps mid-word. Dialogue: 3 lines of 184 px, the third
+  168 px. Default player name (`MessMode:191`): 8 characters at most.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

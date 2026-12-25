@@ -1,0 +1,314 @@
+# tut3: tutorial pictures. Written by gfx/gen_tut3.py: edit that, not this. Columns: tools/gfx.py
+EH_TUT_EV_170_B	scr	32,83,62,9		lc8	0	-	row	c
+EH_TUT_EV_170_B	scr	30,84,66,8	Arms List	lc8	7	-	keep	l
+EH_TUT_EV_170_B	scr	81,96,90,12		lc8	0	-	row	c
+EH_TUT_EV_170_B	scr	144,96,27,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	144,98,27,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	144,100,27,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	144,102,27,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	144,97,27,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	144,99,27,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	144,101,27,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	144,103,27,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	88,104,16,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	88,106,16,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,104,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,106,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	88,105,16,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	88,107,16,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,105,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,107,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	81,96,100,12	Normaly	lc12	14	-	keep	l
+EH_TUT_EV_170_B	scr	81,112,90,12		lc8	0	-	row	c
+EH_TUT_EV_170_B	scr	128,112,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,114,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,116,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,118,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,120,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,122,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,113,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,115,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,117,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,119,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,121,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,123,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	81,112,100,12	Zwein	lc12	14	-	keep	l
+EH_TUT_EV_170_B	scr	81,128,90,12		lc8	0	-	row	c
+EH_TUT_EV_170_B	scr	136,128,35,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	136,130,35,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	136,132,35,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	136,134,35,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	81,129,55,1		lc8	0	-	5	c
+EH_TUT_EV_170_B	scr	81,131,55,1		lc8	0	-	5	c
+EH_TUT_EV_170_B	scr	81,133,55,1		lc8	0	-	5	c
+EH_TUT_EV_170_B	scr	81,135,55,1		lc8	0	-	5	c
+EH_TUT_EV_170_B	scr	136,129,35,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	136,131,35,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	136,133,35,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	136,135,35,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	81,130,55,1		lc8	0	-	7	c
+EH_TUT_EV_170_B	scr	81,132,55,1		lc8	0	-	7	c
+EH_TUT_EV_170_B	scr	81,134,55,1		lc8	0	-	7	c
+EH_TUT_EV_170_B	scr	128,136,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,138,43,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	128,137,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	128,139,43,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	81,128,100,12	Rapier	lc12	14	-	keep	l
+EH_TUT_EV_170_B	scr	81,144,90,12		lc8	0	-	row	c
+EH_TUT_EV_170_B	scr	168,144,3,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	168,146,3,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	168,148,3,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	168,150,3,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	168,152,3,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	168,154,3,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	168,145,3,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	168,147,3,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	168,149,3,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	168,151,3,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	168,153,3,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	168,155,3,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	104,152,8,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	104,154,8,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	104,153,8,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	104,155,8,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	81,144,100,12	Great Lance	lc12	14	-	keep	l
+EH_TUT_EV_170_B	scr	81,160,90,12		lc8	0	-	row	c
+EH_TUT_EV_170_B	scr	152,160,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,162,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,164,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,166,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,168,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,170,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,161,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,163,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,165,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,167,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,169,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,171,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	81,160,100,12	Stiletto	lc12	14	-	keep	l
+EH_TUT_EV_170_B	scr	81,176,90,9		lc8	0	-	row	c
+EH_TUT_EV_170_B	scr	152,176,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,178,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,180,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,182,19,1		lc8	0	-	6	c
+EH_TUT_EV_170_B	scr	152,177,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,179,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,181,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	152,183,19,1		lc8	0	-	4	c
+EH_TUT_EV_170_B	scr	81,176,100,8	Falchion	lc8	14	-	keep	l
+EH_TUT_EV_170_C	scr	41,11,144,16		lc8	0	-	row	c
+EH_TUT_EV_170_C	scr	42,10,138,18	Create Arms	lc12b	15	-	keep	l
+EH_TUT_EV_170_C	scr	101,80,53,10		lc8	0	-	row	c
+EH_TUT_EV_170_C	scr	152,80,2,1		lc8	0	-	11	c
+EH_TUT_EV_170_C	scr	152,82,2,1		lc8	0	-	11	c
+EH_TUT_EV_170_C	scr	152,84,2,1		lc8	0	-	11	c
+EH_TUT_EV_170_C	scr	152,86,2,1		lc8	0	-	11	c
+EH_TUT_EV_170_C	scr	152,81,2,1		lc8	0	-	10	c
+EH_TUT_EV_170_C	scr	152,83,2,1		lc8	0	-	10	c
+EH_TUT_EV_170_C	scr	152,85,2,1		lc8	0	-	10	c
+EH_TUT_EV_170_C	scr	152,87,2,1		lc8	0	-	10	c
+EH_TUT_EV_170_C	scr	128,88,16,1		lc8	0	-	6	c
+EH_TUT_EV_170_C	scr	128,89,16,1		lc8	0	-	4	c
+EH_TUT_EV_170_D	scr	16,136,190,13	Choose whether to set	lc12	15	-	near	l
+EH_TUT_EV_170_D	scr	16,151,190,15	elements or Arms.	lc12	15	-	near	l
+EH_TUT_EV_180_C	scr	63,72,40,13		lc8	0	-	row	c
+EH_TUT_EV_180_C	scr	64,72,60,13	Ren	lc12	13	-	keep	l
+EH_TUT_EV_180_C	scr	63,100,40,13		lc8	0	-	row	c
+EH_TUT_EV_180_C	scr	64,100,24,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,102,24,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,101,24,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,103,24,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,104,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,106,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,108,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,110,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,105,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,107,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,109,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,111,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	63,100,60,13	None	lc12	9	1	keep	l
+EH_TUT_EV_180_C	scr	63,128,40,13		lc8	0	-	row	c
+EH_TUT_EV_180_C	scr	64,128,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,130,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,132,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,134,32,1		lc8	0	-	6	c
+EH_TUT_EV_180_C	scr	64,129,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,131,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,133,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	64,135,32,1		lc8	0	-	5	c
+EH_TUT_EV_180_C	scr	63,128,60,13	None	lc12	9	1	keep	l
+EH_TUT_EV_200_A	scr	46,42,125,13		lc8	0	-	row	c
+EH_TUT_EV_200_A	scr	47,42,170,13	My Profile	lc12	15	-	keep	l
+EH_TUT_EV_200_A	scr	46,89,125,13		lc8	0	-	row	c
+EH_TUT_EV_200_A	scr	168,89,3,7		lc8	0	-	5	c
+EH_TUT_EV_200_A	scr	136,96,8,6		lc8	0	-	5	c
+EH_TUT_EV_200_A	scr	160,96,11,6		lc8	0	-	5	c
+EH_TUT_EV_200_A	scr	47,89,170,13	Element Viewer	lc12	9	1	keep	l
+EH_TUT_EV_200_A	scr	46,137,90,13		lc8	0	-	row	c
+EH_TUT_EV_200_A	scr	47,137,170,13	Show Guide	lc12	9	1	keep	l
+EH_TUT_EV_200_B	scr	98,26,30,9		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	98,26,30,8	Name	lc8	14	-	keep	l
+EH_TUT_EV_200_B	scr	99,40,30,13		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	128,40,1,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	128,42,1,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	128,44,1,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	128,46,1,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	128,41,1,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	128,43,1,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	128,45,1,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	128,47,1,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	120,48,9,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	120,50,9,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	120,52,9,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	120,49,9,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	120,51,9,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	101,40,80,12	Ren	lc12	15	-	keep	l
+EH_TUT_EV_200_B	scr	98,59,57,10		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	128,59,8,1		lc8	0	-	4	c
+EH_TUT_EV_200_B	scr	128,61,8,1		lc8	0	-	4	c
+EH_TUT_EV_200_B	scr	128,63,8,1		lc8	0	-	4	c
+EH_TUT_EV_200_B	scr	128,60,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	128,62,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	98,60,56,8	Hunter Rank	lc8	13	-	keep	l
+EH_TUT_EV_200_B	scr	32,83,32,9		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	32,89,8,1		lc8	0	-	13	c
+EH_TUT_EV_200_B	scr	48,89,16,1		lc8	0	-	13	c
+EH_TUT_EV_200_B	scr	33,84,31,8	Arms	lc8	9	-	keep	l
+EH_TUT_EV_200_B	scr	32,131,28,9		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	32,136,28,1		lc8	0	-	14	c
+EH_TUT_EV_200_B	scr	32,138,28,1		lc8	0	-	14	c
+EH_TUT_EV_200_B	scr	32,137,28,1		lc8	0	-	12	c
+EH_TUT_EV_200_B	scr	32,139,24,1		lc8	0	-	7	c
+EH_TUT_EV_200_B	scr	56,139,4,1		lc8	0	-	8	c
+EH_TUT_EV_200_B	scr	33,132,27,8	Rank	lc8	9	-	keep	l
+EH_TUT_EV_200_B	scr	88,131,68,9		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	112,137,40,1		lc8	0	-	13	c
+EH_TUT_EV_200_B	scr	88,139,24,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	89,132,67,8	Resolve Points	lc8	6	-	keep	l
+EH_TUT_EV_200_B	scr	32,163,44,9		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	32,163,44,1		lc8	0	-	12	c
+EH_TUT_EV_200_B	scr	32,165,44,1		lc8	0	-	12	c
+EH_TUT_EV_200_B	scr	32,167,44,1		lc8	0	-	12	c
+EH_TUT_EV_200_B	scr	32,169,44,1		lc8	0	-	12	c
+EH_TUT_EV_200_B	scr	32,164,44,1		lc8	0	-	14	c
+EH_TUT_EV_200_B	scr	32,166,44,1		lc8	0	-	14	c
+EH_TUT_EV_200_B	scr	32,168,44,1		lc8	0	-	14	c
+EH_TUT_EV_200_B	scr	32,170,44,1		lc8	0	-	14	c
+EH_TUT_EV_200_B	scr	32,171,16,1		lc8	0	-	7	c
+EH_TUT_EV_200_B	scr	48,171,8,1		lc8	0	-	8	c
+EH_TUT_EV_200_B	scr	56,171,20,1		lc8	0	-	7	c
+EH_TUT_EV_200_B	scr	33,164,43,8	Status	lc8	9	-	keep	l
+EH_TUT_EV_200_B	scr	120,163,42,9		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	120,169,8,1		lc8	0	-	13	c
+EH_TUT_EV_200_B	scr	136,169,24,1		lc8	0	-	13	c
+EH_TUT_EV_200_B	scr	128,171,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	121,164,41,8	Ability	lc8	6	-	keep	l
+EH_TUT_EV_200_B	scr	75,94,64,14		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	75,94,64,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	75,95,64,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	80,96,8,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	80,98,8,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	80,100,8,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	80,102,8,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	96,96,43,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	96,98,43,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	96,100,43,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	96,102,43,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	80,97,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	80,99,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	80,101,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	80,103,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	96,97,43,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	96,99,43,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	96,101,43,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	96,103,43,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	80,104,59,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	80,106,59,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	80,105,59,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	80,107,59,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	75,96,80,12	Normaly	lc12	15	-	keep	l
+EH_TUT_EV_200_B	scr	75,110,74,12		lc8	0	-	row	c
+EH_TUT_EV_200_B	scr	80,110,69,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	80,111,69,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	88,120,8,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	112,120,8,1		lc8	0	-	6	c
+EH_TUT_EV_200_B	scr	88,121,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	112,121,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_B	scr	76,110,90,12	Average A	lc12	15	-	keep	l
+EH_TUT_EV_200_D	scr	32,83,66,9		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	33,84,66,8	Guide Messages	lc8	8	-	keep	l
+EH_TUT_EV_200_D	scr	37,94,55,2		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	37,96,55,10		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	37,96,55,3		lc8	0	-	3	c
+EH_TUT_EV_200_D	scr	37,102,55,4		lc8	0	-	3	c
+EH_TUT_EV_200_D	scr	35,96,60,19	Chemical\nChange!	lc8	10	1	keep	c
+EH_TUT_EV_200_D	scr	104,94,51,14		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	104,96,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,98,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,100,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,102,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,96,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,98,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,100,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,102,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,104,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,106,8,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	120,104,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	120,106,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	95,95,60,13	Electrify	lc12	10	1	keep	r
+EH_TUT_EV_200_D	scr	104,111,61,14		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	104,112,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,114,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,116,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,118,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,120,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,122,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,124,32,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,112,21,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,114,21,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,116,21,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,118,21,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,120,16,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,122,16,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	144,124,16,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	96,112,68,13	Cool	lc12	10	1	keep	r
+EH_TUT_EV_200_D	scr	104,128,39,14		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	104,136,39,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,138,39,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,140,39,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	80,129,62,13	Oxidize	lc12	10	1	keep	r
+EH_TUT_EV_200_D	scr	104,145,39,14		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	104,152,39,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,154,39,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,156,39,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,158,39,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	80,146,62,13	Heat	lc12	10	1	keep	r
+EH_TUT_EV_200_D	scr	104,162,57,13		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	104,168,56,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,170,56,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,172,56,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	104,174,56,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	80,163,82,13	Crystallize	lc12	10	1	keep	r
+EH_TUT_EV_200_D	scr	34,176,64,9		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	96,177,2,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	96,179,2,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	96,181,2,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	96,183,2,1		lc8	0	-	5	c
+EH_TUT_EV_200_D	scr	34,176,62,9	Chance!	lc8	7	1	keep	c
+EH_TUT_EV_200_D	scr	103,176,112,9		lc8	0	-	row	c
+EH_TUT_EV_200_D	scr	102,176,116,9	Chemical Clash	lc8	12	1	keep	l
+tutorial_BG_a	scr	112,168,66,14		lc8	0	-	row	c
+tutorial_BG_a	scr	120,168,48,14		lc8	0	-	13	c
+tutorial_BG_a	scr	120,170,48,11	Manganese	lc8	1	14	keep	c
+tutorial_BG_b	scr	3,10,35,12	Info	lc12b	15	-	row	c
+tutorial_BG_b	scr	3,42,35,12	Scan	lc12b	15	-	row	c
+tutorial_BG_d	scr	3,10,35,12	Info	lc12b	15	-	row	c
+tutorial_BG_d	scr	3,42,35,12	Scan	lc12b	13	-	row	c
+tutorial_BG_e	scr	3,10,35,12	Info	lc12b	7	-	row	c
+tutorial_BG_e	scr	3,42,35,12	Scan	lc12b	7	-	row	c
+tutorial_BG_f	scr	3,10,35,12	Info	lc12b	8	-	row	c
+tutorial_BG_f	scr	3,42,35,12	Scan	lc12b	8	-	row	c
+tutorial_BG_h	scr	3,10,35,12	Info	lc12b	15	-	row	c
+tutorial_BG_h	scr	3,42,35,12	Scan	lc12b	15	-	row	c
+tutorial_BG_b	scr	94,175,40,9	Rhenium	lc8	7	-	row	c
+tutorial_BG_g	scr	0,10,40,11	Combine	lc8b	13	-	5	c

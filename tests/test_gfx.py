@@ -38,6 +38,18 @@ def test_maps_sharing_a_sheet_only_use_letter_tiles():
     assert all(t in shown for t in range(len(tiles) // 64) if tiles[t * 64:t * 64 + 64] != before[t * 64:t * 64 + 64])
 
 
+def test_map_drawn_with_a_sister_sheet_shows_the_same_words():
+    """The profile screen draws labo_down_bg02_arms with the command menu's sheet."""
+    assets, bad = gfx.edit(FILES, "panels")
+    lab, menu = (assets[n].packed() for n in ("labo_down_bg", "command_menu_downBG"))
+    shown = lab["2d/labo_down_bg02_arms.CNSC"]
+    tiles = [nds_gfx.ncgr(p[f"2d/{n}.CNCG"])[0] for p, n in ((lab, "labo_down_bg"), (menu, "command_menu_downBG"))]
+    for i in range(0x24, 0x24 + 32 * 24 * 2, 2):
+        t = int.from_bytes(shown[i:i + 2], "little") & 1023
+        assert tiles[0][t * 64:t * 64 + 64] == tiles[1][t * 64:t * 64 + 64]
+    assert bad == []
+
+
 def test_text_wider_than_its_rect_is_refused():
     with pytest.raises(ValueError, match="needs"):
         gfx.draw_row(gfx.Asset(FILES, "upscreen_colony_indexOBJ"), row("", "0", "8,2,20,18", "Lobby", "2"))

@@ -12,7 +12,8 @@ gfx/GROUP.tsv, one row per piece of text (# starts a comment line):
   rect     X,Y,W,H on that surface: cleared first, then the text is set inside it. The text must fit.
   text     empty = only clear; \\n = new line
   font     lc12 (the game's 12 px letters), lc12b (bold), lc8 (7 px), lc8b;
-           copy (maps in MAPS only): text is a source X,Y,W,H whose tiles fill the rect, repeated; all multiples of 8
+           copy (maps in MAPS only): text is a source X,Y,W,H whose tiles fill the rect, repeated; all multiples of 8;
+           paste: text is CELL:X,Y,W,H, pixels of another cell of the asset (its drawn letters), same size as the rect
   ink,edge palette indices; edge = 1 px outline, - for none. In 4-bit art the index is 0-15 inside the tile's own bank
   fill     an index (0 = transparent); top (the words are an object of their own: clear it, the plate below shows);
            row (each row takes the pixel just left of the rect); near (nearest pixel around it, for photos); keep
@@ -35,13 +36,15 @@ FONTS = {"lc12": ("LC12.NFTR", 1), "lc12b": ("LC12.NFTR", 2), "lc8": ("LC8.NFTR"
 # Tile sheets drawn by screen maps with other names (2d/*.CNSC). List every map of a sheet: a missing one would show
 # English tiles in place of its own.
 MAPS = {
-    "command_menu_downBG": "command_menu_downBG01 command_menu_downBG02 profile_info keyconfig guidemessage",
+    "command_menu_downBG": "command_menu_downBG01 command_menu_downBG02 profile_info keyconfig guidemessage optionBG01 "
+                           "optionBG02",
     "labo_down_bg": "labo_down_bg01 labo_down_bg02 labo_down_bg02_arms labo_down_bg02_element labo_down_bg02_element2 "
                     "labo_down_bg02_storage labo_down_bg03",
     "mission_counter_infoBG": "mission_counter_infoBG01a mission_counter_infoBG01b mission_counter_infoBG02_01 "
                               "mission_counter_infoBG02_02 mission_counter_infoBG03 mission_counter_traininginfoBG "
                               "mission_reportBG01 mission_reportBG02",
     "savelord_upBG": "savelord_upBG01 savelord_upBG02",
+    "savelord_BG": "savelord_BG savelord_BGwindow",
 }
 KANA = ({11, 13, 15}, {11, 15})  # colours of a tab label's letter; the sheets also hold such letters that no map shows
 FIELDS = ["asset", "surface", "rect", "text", "font", "ink", "edge", "fill", "align"]
@@ -62,7 +65,9 @@ class Asset:
         self.pal = nds_gfx.nclr(nds_gfx.unpack(files[key + ".CNCL"])) if key else [(i % 16 * 17,) * 3 for i in range(256)]
         self.bank = {}  # pixel number -> palette bank it was last looked at with
         self.done = {}  # pixel number -> (value written, (surface, place))
+        self.seen = {}  # surface() answers; they hold pixel numbers, so only copy_tiles() makes one stale
         self.touched = set()  # surfaces with a row
+        self.family = self.maps_packed = None  # the group's sheets in MAPS, set by edit(); repack_maps()'s answer
         self.grew = 0  # tiles added to the file, set by packed()
         self.maps = {m: bytearray(nds_gfx.unpack(files[f"2d/{m}.CNSC"])) for m in MAPS.get(name, "").split()}
         if self.cel:
@@ -73,9 +78,11 @@ class Asset:
     def unshare_maps(self):
         """The same for a tile sheet drawn by several screen maps: each place on each map gets its own tile."""
         self.tiles, self.px, self.places = self.px, [], {}
+        self.first = {}  # map -> tile numbers of the original
         for name, d in self.maps.items():
             size, = struct.unpack_from("<I", d, 0x20)
             self.places[name] = []
+            self.first[name] = {e & 1023 for (e,) in struct.iter_unpack("<H", d[0x24:0x24 + size])}
             for (e,) in struct.iter_unpack("<H", d[0x24:0x24 + size]):
                 self.places[name].append((e, len(self.px)))
                 self.px += self.tiles[(e & 1023) * 64:(e & 1023) * 64 + 64]
@@ -92,33 +99,53 @@ class Asset:
                 n = (y0 + y) * 32 + x0 + x
                 self.px[places[n][1]:places[n][1] + 64] = px
                 places[n] = e, places[n][1]
+        self.seen.pop(which, None)
 
     def repack_maps(self):
         """Tiles and maps. Changed places only use letter tiles that nothing else shows: the game may write to the
-        sheet's empty ones."""
-        tiles, keep, todo = list(self.tiles), set(), []
-        for name, places in self.places.items():
-            for n, (e, first) in enumerate(places):
-                now = tuple(self.px[first:first + 64])
-                struct.pack_into("<H", self.maps[name], 0x24 + n * 2, e)  # copy_tiles may have changed it
-                if list(now) == self.tiles[(e & 1023) * 64:(e & 1023) * 64 + 64]:
-                    keep.add(e & 1023)
-                else:
-                    todo.append((name, n, e, now))
-        seen = keep | {e & 1023 for _, _, e, _ in todo}
-        free = sorted(seen - keep)
-        free += [t for t in range(len(tiles) // 64) if t not in seen and set(tiles[t * 64:t * 64 + 64]) in KANA]
-        where = {tuple(tiles[t * 64:t * 64 + 64]): t for t in keep}
-        start = len(where)
-        maps = {name: bytearray(d) for name, d in self.maps.items()}
-        for name, n, e, now in todo:
-            if now not in where:
-                if not free:
-                    raise ValueError(f"{self.path}: out of tiles after {len(where) - start} new ones; say less")
-                where[now] = free.pop(0)
-                tiles[where[now] * 64:where[now] * 64 + 64] = now
-            struct.pack_into("<H", maps[name], 0x24 + n * 2, e & ~1023 | where[now])
-        return tiles, {f"2d/{name}.CNSC": bytes(d) for name, d in maps.items()}
+        sheet's empty ones. The game draws some maps with several sheets (the profile shows a lab map with its own
+        sheet), so a map whose tiles are the same on another sheet of the group gets its new ones there too."""
+        if self.maps_packed:
+            return self.maps_packed
+        family = self.family or [self]
+        sheet = {a: [tuple(a.tiles[i:i + 64]) for i in range(0, len(a.tiles), 64)] for a in family}
+        keep, freed, todo = {a: set() for a in family}, {a: set() for a in family}, []
+        maps = {a: {name: bytearray(d) for name, d in a.maps.items()} for a in family}
+        for a in family:
+            for name, places in a.places.items():
+                on = [b for b in family if b is a or all(t < len(sheet[b]) and sheet[a][t] == sheet[b][t]
+                                                         for t in a.first[name] if any(sheet[a][t]))]
+                for n, (e, first) in enumerate(places):
+                    now, t = tuple(a.px[first:first + 64]), e & 1023
+                    same = now == sheet[a][t]
+                    for b in on:
+                        (keep if same else freed)[b].add(t)
+                    struct.pack_into("<H", maps[a][name], 0x24 + n * 2, e)  # copy_tiles may have changed it
+                    if not same:
+                        todo.append((a, name, n, e, now, on))
+        free = {a: {t for t, px in enumerate(sheet[a]) if t not in keep[a] and (t in freed[a] or set(px) in KANA)}
+                for a in family}
+        where = {}  # tile -> its numbers
+        for a in family:
+            for t in keep[a]:
+                where.setdefault(sheet[a][t], set()).add(t)
+        for a, name, n, e, now, on in sorted(todo, key=lambda r: -len(r[5])):  # the ones with least choice first
+            t = min((t for t in where.get(now, ()) if all(t < len(sheet[b]) and sheet[b][t] == now and t not in free[b]
+                                                          for b in on)), default=None)
+            if t is None:
+                t = min(set.intersection(*(free[b] for b in on)), default=None)
+                if t is None:
+                    raise ValueError(f"{a.path}: out of tiles at {name} {n % 32 * 8},{n // 32 * 8}; say less")
+                where.setdefault(now, set()).add(t)
+                for b in on:
+                    free[b].remove(t)
+                    sheet[b][t] = now
+            struct.pack_into("<H", maps[a][name], 0x24 + n * 2, e & ~1023 | t)
+        out = {a: ([v for px in sheet[a] for v in px], {f"2d/{name}.CNSC": bytes(d) for name, d in maps[a].items()})
+               for a in family}
+        for a in self.family or []:  # edit() is over, so the answer stays right
+            a.maps_packed = out[a]
+        return out[self]
 
     def unshare(self):
         """Give each object of each cell its own copy of its pixels; packed() puts equal ones back on shared tiles."""
@@ -196,7 +223,9 @@ class Asset:
         return out
 
     def surface(self, which):
-        out = {}
+        if which in self.seen:
+            return self.seen[which]
+        out = self.seen[which] = {}
 
         def tile_block(x0, y0, w, h, first, hf, vf, bank):
             for y in range(h):
@@ -231,14 +260,14 @@ class Asset:
     def put(self, surf, which, new):
         """Write {(x, y): index} into the topmost object at each place, all or nothing. A later row may draw over an
         earlier one at the same place, but one tile shown at two places can't get two pictures."""
-        done = dict(self.done)
+        done = {}
         for p, v in new.items():
             i = surf[p][0]
-            was, at = done.get(i, (v, None))
+            was, at = done.get(i) or self.done.get(i, (v, None))
             if was != v and at != (which, p):
                 raise ValueError(f"pixel {p} is shared with an edit at {at} that wants index {was}, not {v}")
             done[i] = v, (which, p)
-        self.done = done
+        self.done.update(done)
         for p, v in new.items():
             self.px[surf[p][0]] = v
 
@@ -275,7 +304,9 @@ def letters(text, font):
     import fonts
     from nftr import Font
     name, bold = FONTS[font]
-    glyphs = letters.cache.setdefault(name, Font(fonts.BUILDERS[name](nds_gfx.files()[name])))
+    if name not in letters.cache:
+        letters.cache[name] = Font(fonts.BUILDERS[name](nds_gfx.files()[name]))
+    glyphs = letters.cache[name]
     if font == "lc12b" and "bold" not in letters.cache:
         letters.cache["bold"] = fonts.read_art(ROOT / "fonts" / "lc12_bold.txt")
     dots, x = set(), 0
@@ -304,6 +335,15 @@ def draw_row(asset, row):
         asset.touched.add(which)
         if row["font"] == "copy":
             asset.copy_tiles(which, row["rect"], text)
+            continue
+        if row["font"] == "paste":
+            cell, _, at = text.partition(":")
+            sx, sy, sw, sh = map(int, at.split(","))
+            if (sw, sh) != (w, h):
+                raise ValueError(f"paste {text}: source and rect differ in size")
+            src = asset.surface(int(cell))
+            asset.put(asset.surface(which), which, {(x0 + x, y0 + y): asset.get(src.get((sx + x, sy + y), []))
+                                                    for y in range(h) for x in range(w)})
             continue
         surf = asset.surface(which)
         area = [(x, y) for y in range(y0, y0 + h) for x in range(x0, x0 + w)]
@@ -370,6 +410,9 @@ def edit(files, group):
             draw_row(asset, row)
         except (ValueError, KeyError, IndexError) as e:
             bad.append(f"{path.name}:{n}: {row['asset']} {row['surface']}: {e!r}")
+    family = [a for a in assets.values() if a.maps]
+    for a in family:
+        a.family = family
     return assets, bad
 
 
@@ -379,7 +422,7 @@ def groups():
 
 def patch(rom):
     files = {f"2d/{name}": rom.getFileByName(f"2d/{name}") for name in rom.filenames["2d"].files}
-    seen = {}
+    seen, new = {}, {}
     for group in groups():
         assets, bad = edit(files, group)
         if bad:
@@ -388,8 +431,9 @@ def patch(rom):
             if name in seen:
                 raise ValueError(f"{name} is in both {seen[name]}.tsv and {group}.tsv")
             seen[name] = group
-            for path, data in asset.packed().items():
-                rom.setFileByName(path, ndspy.lz10.compress(data))
+            new.update(asset.packed())
+    for path, data in new.items():
+        rom.setFileByName(path, ndspy.lz10.compress(data))
 
 
 def pages(asset, wanted=None):

@@ -223,7 +223,7 @@
    "group": 6,
    "box": "mission_desc",
    "jp": "「ツチオニ」を見つけたわ！{nl}こいつのコア元素が発明に{nl}ひつようだから{nl}クロウを上手に使って{nl}トウバツしてきてちょうだい♪",
-   "en": "I found Tsuchioni! I need its core{nl}element for an invention, so make{nl}good use of your Claw and go hunt it{nl}down for me, okay?♪",
+   "en": "I found Tsuchioni! I need its core{nl}element for my invention, so make{nl}good use of your Claw and go hunt it{nl}down for me, okay?♪",
    "status": "done",
    "notes": ""
   },
@@ -283,7 +283,7 @@
    "group": 9,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}このミッションにかんしては{nl}上からきょかをもらうまで{nl}受けることをきんしする",
-   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Taking this mission is forbidden until{nl}permission is granted from higher-ups.",
+   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Taking this mission is forbidden until{nl}permission is granted from the{nl}higher-ups.",
    "status": "done",
    "notes": ""
   },
@@ -343,7 +343,7 @@
    "group": 12,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ハジシ」の{nl}大量発生をかくにん{nl}バリアユニットをかいじょすると{nl}ＱＥＸがあらわれることがある{nl}バリアユニットを見つけ出して{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! A swarm of Hajishi has been{nl}sighted. QEX may appear when a{nl}Barrier Unit is deactivated. Find the{nl}Barrier Units. Hunt them down at once.",
+   "en": "QE Alert! A swarm of Hajishi has been{nl}sighted. QEX may appear when a{nl}Barrier Unit is deactivated. Find the{nl}Barrier Units and hunt the Hajishi{nl}down at once.",
    "status": "done",
    "notes": ""
   },
@@ -483,7 +483,7 @@
    "group": 19,
    "box": "mission_desc",
    "jp": "「ツチオニ」を見つけたわ！{nl}こいつのコア元素が発明に{nl}ひつようだから{nl}クロウを上手に使って{nl}トウバツしてきてちょうだい♪",
-   "en": "I found Tsuchioni! I need its core{nl}element for an invention, so make{nl}good use of your Claw and go hunt it{nl}down for me, okay?♪",
+   "en": "I found Tsuchioni! I need its core{nl}element for my invention, so make{nl}good use of your Claw and go hunt it{nl}down for me, okay?♪",
    "status": "done",
    "notes": ""
   },

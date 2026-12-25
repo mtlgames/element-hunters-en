@@ -930,7 +930,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "わかってるって",
-   "en": "Yeah, yeah, I see it.",
+   "en": "Yeah, yeah, I know!",
    "status": "done",
    "notes": ""
   },
@@ -2013,7 +2013,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "しょうがないでしょ{nl}サポートしてあげるって{nl}やくそくしちゃったんだから{page}",
-   "en": "Well, what else could I do? I{nl}went and promised I'd{nl}support you.{page}",
+   "en": "Well, what else could I do?{nl}I went and promised I'd{nl}back you up.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2045,7 +2045,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "サンキュ！　カノン{nl}やっぱ　いいやつだな{nl}お前",
-   "en": "Thanks, Kanon! I knew it. You{nl}really are all right!",
+   "en": "Thanks, Kanon! I knew it. You{nl}really are nice!",
    "status": "done",
    "notes": ""
   },
@@ -2725,7 +2725,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "だから　これからも{nl}よろしくな！{nl}ケイン",
-   "en": "So I'm looking forward to{nl}working with you, Kane!",
+   "en": "So let's work together from{nl}now on, Kane!",
    "status": "done",
    "notes": ""
   },
@@ -2937,7 +2937,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "２ひき目のドングウに{nl}とどめをさし{nl}２人を助けたケインくん",
-   "en": "Kane-kun dealt the finishing{nl}blow to the second Dongu and{nl}saved the other two.",
+   "en": "...dealing the finishing blow to{nl}the second Dongu and saving{nl}the other two: Kane-kun.",
    "status": "done",
    "notes": ""
   },
@@ -3181,7 +3181,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "だれかと　なれあいたいなら{nl}他をあたってくれないか",
-   "en": "If you're looking for someone{nl}to get chummy with, would you{nl}mind trying somebody else?",
+   "en": "If you're looking for someone{nl}to get friendly with, would you{nl}mind looking elsewhere?",
    "status": "done",
    "notes": ""
   },
@@ -3381,7 +3381,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "わたしの頭のうに{nl}あんたの行動力がくわわれば{nl}こわいものなし{page}",
-   "en": "Put my brains together with{nl}your drive, and we've got{nl}nothing to fear.{page}",
+   "en": "Put my brains together with{nl}your knack for action, and{nl}we've got nothing to fear.{page}",
    "status": "done",
    "notes": ""
   },
@@ -4325,7 +4325,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "ここはバリアユニットを{nl}強いゾクセイでたたくと{nl}スイッチが入るわ",
-   "en": "To turn on the switch here,{nl}you have to hit the Barrier{nl}Unit with a strong attribute.",
+   "en": "Not this time. Here, you have{nl}to hit the Barrier Unit with a{nl}strong attribute.",
    "status": "done",
    "notes": ""
   },
@@ -4431,7 +4431,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "わからなかったら{nl}とにかく目の前の{nl}ＱＥＸをたおして！{page}",
-   "en": "If you're not sure, just beat{nl}the QEX right in front of you!{page}",
+   "en": "If you don't get it, just beat{nl}the QEX right in front of you!{page}",
    "status": "done",
    "notes": ""
   },
@@ -4600,7 +4600,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "わかった{nl}何度もすまないな",
-   "en": "Got it. Sorry to keep{nl}troubling you.",
+   "en": "Got it. Sorry to keep{nl}bothering you.",
    "status": "done",
    "notes": ""
   },
@@ -4632,7 +4632,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "じゃなくて{nl}このＱＥＸは頭が弱点{page}",
-   "en": "I mean! This QEX's weak point{nl}is its head.{page}",
+   "en": "I mean, never mind that! This{nl}QEX's weak point is its head.{page}",
    "status": "done",
    "notes": ""
   },
@@ -5152,7 +5152,7 @@
    "box": "dialogue",
    "speaker": "シン",
    "jp": "たぶん…{nl}ポータルルームのシステムを{nl}いじったんだと思う{page}",
-   "en": "Probably... I think she messed{nl}with the Portal Room's system.{page}",
+   "en": "Well... I think she probably{nl}messed with the Portal{nl}Room's system.{page}",
    "status": "done",
    "notes": ""
   },
@@ -6072,7 +6072,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "…わかってるわよ{nl}でも　どうしようも{nl}ないんだもん…",
-   "en": "...I do understand, you know.{nl}But there's just nothing else{nl}I can do...",
+   "en": "...I do understand. But there's{nl}just nothing else I can do...",
    "status": "done",
    "notes": ""
   },
@@ -6273,7 +6273,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "それは…………から",
-   "en": "It's because............",
+   "en": "............that's why.",
    "status": "done",
    "notes": ""
   },
@@ -6537,7 +6537,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "海とフユノリュウが持つ{nl}ウンウントリウムに{nl}なんのかんけいがあるんだ？",
-   "en": "What's the connection between{nl}the sea and the ununtrium{nl}Fuyunoryu has?",
+   "en": "What's the connection between{nl}the sea and Fuyunoryu's{nl}ununtrium?",
    "status": "done",
    "notes": ""
   },
@@ -6558,7 +6558,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "あれがあれば{nl}止められるかもしれないの！{nl}元素消失を！",
-   "en": "If I have it, I might be able to{nl}stop it! Element loss!",
+   "en": "With that, I might be able to{nl}stop it! Element loss!",
    "status": "done",
    "notes": ""
   },
@@ -7658,7 +7658,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "まったく…{nl}万が一のことがあったら{nl}どうするつもりだったんだ？{page}",
-   "en": "Honestly... What were you{nl}going to do if the worst{nl}had happened?{page}",
+   "en": "Really... What were you{nl}going to do if the worst{nl}had happened?{page}",
    "status": "done",
    "notes": ""
   },
@@ -8263,7 +8263,7 @@
    "box": "dialogue",
    "speaker": "ダリオ",
    "jp": "エンリョするな　ケイン{nl}これからは　オレに{nl}何でも　うちあけろ！",
-   "en": "Don't hold back, Kane!{nl}From now on, ya can tell{nl}me anything!",
+   "en": "Don't hold back, Kane!{nl}From now on, you can tell{nl}me anything!",
    "status": "done",
    "notes": ""
   },
@@ -8326,7 +8326,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "地球にはいなくても{nl}ここにはいるよな",
-   "en": "Maybe there's nobody{nl}on Earth. But there is{nl}here, right?",
+   "en": "Maybe you don't have{nl}anyone on Earth. But you{nl}do here, right?",
    "status": "done",
    "notes": ""
   },
@@ -8389,7 +8389,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "ああ{nl}そうかもしれないな…",
-   "en": "Yeah... Maybe you're right...",
+   "en": "Yes... Maybe you're right...",
    "status": "done",
    "notes": ""
   },
@@ -8631,7 +8631,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "カノンにかよ",
-   "en": "Chosen by Kanon, huh...",
+   "en": "Wait, chosen by you, Kanon?",
    "status": "done",
    "notes": ""
   },
@@ -9045,7 +9045,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "そいつが元素消失を{nl}起こしてると{nl}わたしは　にらんでるのよね",
-   "en": "And I'm pretty sure that's what{nl}is causing element loss.",
+   "en": "And I'm pretty sure that's{nl}what's causing element loss.",
    "status": "done",
    "notes": ""
   },
@@ -9087,7 +9087,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "あ…うん…！{nl}ナイス食いつき{page}",
-   "en": "Uh... yeah...! Wow, you really{nl}bit on that one.{page}",
+   "en": "Uh... yeah...! Wow, you really{nl}jumped on that one.{page}",
    "status": "done",
    "notes": ""
   },
@@ -9140,7 +9140,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "う～ん…{nl}その虫との話しあい次第だと{nl}思うけど",
-   "en": "Hmmm... I guess that depends{nl}on how our little talk with{nl}the bug goes.",
+   "en": "Hmmm... I guess that depends{nl}on how our little talk with the{nl}worm goes.",
    "status": "done",
    "notes": ""
   },
@@ -9457,7 +9457,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "ああ…{nl}ただいま…",
-   "en": "Yeah... I'm back...",
+   "en": "Right... I'm back...",
    "status": "done",
    "notes": ""
   },
@@ -9604,7 +9604,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "ああ…",
-   "en": "Yeah...",
+   "en": "Right...",
    "status": "done",
    "notes": ""
   },
@@ -9699,7 +9699,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "オレたちが　よび出し？{nl}ついに１１次元での{nl}ミッションか！？",
-   "en": "They're calling for us? Are we{nl}finally getting a mission in the{nl}11th Dimension!?",
+   "en": "We're being called in? Are we{nl}finally getting a mission in the{nl}11th Dimension!?",
    "status": "done",
    "notes": ""
   },
@@ -10121,7 +10121,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "やっと光がみえたっていうのに",
-   "en": "But I'd finally seen a ray{nl}of light...",
+   "en": "Just when I could finally see a{nl}ray of light...",
    "status": "done",
    "notes": ""
   },
@@ -10142,7 +10142,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "ゆっくり休んでくれ{nl}だれかケインくんを{nl}つれていってやれ",
-   "en": "Get some proper rest.{nl}Someone, please take{nl}Kane-kun away.",
+   "en": "Get some proper rest.{nl}Someone, escort Kane-kun out.",
    "status": "done",
    "notes": ""
   },
@@ -10544,7 +10544,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "カタキをうつどころか…{nl}フユノリュウにさえ勝てず…{nl}もうすぐ…リミットが…",
-   "en": "Forget about revenge... I{nl}couldn't even beat{nl}Fuyunoryu... And soon...{nl}my limit...",
+   "en": "I couldn't get my{nl}revenge... I couldn't even{nl}beat Fuyunoryu... And{nl}soon... my limit...",
    "status": "done",
    "notes": ""
   },
@@ -11327,7 +11327,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "…わかった！{nl}その言葉をしんじるわ{page}",
-   "en": "...Okay! I'll take your{nl}word for it.{page}",
+   "en": "...Okay! I'll trust your word.{page}",
    "status": "done",
    "notes": ""
   },
@@ -11793,7 +11793,7 @@
    "box": "dialogue",
    "speaker": "リック",
    "jp": "あいつが待ってる？{nl}…そんなの　お前の{nl}勝手な思いこみだろ？",
-   "en": "He's waiting? ...That's{nl}just your own wishful{nl}thinking, isn't it?",
+   "en": "He's waiting? ...That's just{nl}what you want to believe.",
    "status": "done",
    "notes": ""
   },
@@ -11952,7 +11952,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "だったら　もう１回{nl}あいつをバラバラにして{nl}組み立てなおせばいいのよ{page}",
-   "en": "So all we have to do is take him{nl}apart one more time, then put{nl}him back together.{page}",
+   "en": "So all we have to do is take him{nl}apart, then put him back{nl}together again.{page}",
    "status": "done",
    "notes": ""
   },
@@ -12292,7 +12292,7 @@
    "box": "dialogue",
    "speaker": "リック",
    "jp": "そっとしといてやれよ{nl}ヒーローはヒーローのまま…{nl}それでいいじゃねえか{page}",
-   "en": "Just let him be. Let the hero{nl}stay a hero... Isn't that{nl}good enough?{page}",
+   "en": "Just leave him be. Let a hero{nl}stay a hero... What's wrong{nl}with that?{page}",
    "status": "done",
    "notes": ""
   },
@@ -12546,7 +12546,7 @@
    "box": "dialogue",
    "speaker": "ダリオ",
    "jp": "だけど　お前ら{nl}兄弟でもねえのに　何で{nl}そんなに　がんばれるんだ？",
-   "en": "But you ain't even brothers!{nl}So how come you can go this{nl}far for him?",
+   "en": "But he ain't even your brother!{nl}So how come you can go this{nl}far for him?",
    "status": "done",
    "notes": ""
   },
@@ -13011,7 +13011,7 @@
    "box": "dialogue",
    "speaker": "ルカ",
    "jp": "助けられるものなら{nl}助けたいってね",
-   "en": "If there is any way to save{nl}him, they want to save him.",
+   "en": "If there's any way to save him,{nl}they want to save him.",
    "status": "done",
    "notes": ""
   },
@@ -13879,7 +13879,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "元素を食ってたやつは{nl}お前のおかげで{nl}どこかへ行った{page}",
-   "en": "The thing that was eating the{nl}elements went away{nl}somewhere, thanks to you.{page}",
+   "en": "That monster eating the{nl}elements ran off somewhere,{nl}thanks to you.{page}",
    "status": "done",
    "notes": ""
   },
@@ -13911,7 +13911,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "…………{nl}やっぱり　もうとどかないのか{nl}オレの声は…！",
-   "en": "............So it's true. My voice{nl}can't get through to you{nl}anymore...!",
+   "en": "............No... My voice really{nl}can't get through to you{nl}anymore...!",
    "status": "done",
    "notes": ""
   },
@@ -14143,7 +14143,7 @@
    "box": "dialogue",
    "speaker": "リョウ",
    "jp": "君はいつもボクの話を{nl}聞いてくれた…{nl}ねえ　早く帰ってきてよ！",
-   "en": "You always listened to me{nl}talk... Hey, hurry up and come{nl}back, won't you!?",
+   "en": "You always listened to me{nl}talk... Come back soon,{nl}won't you!?",
    "status": "done",
    "notes": ""
   },
@@ -14483,7 +14483,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "間に合わなかったのか…{nl}オレは　あいつを{nl}すくえなかったのか…？",
-   "en": "Was I too late...? Did I... fail to{nl}save him...?",
+   "en": "Was I too late...? Couldn't I...{nl}save him...?",
    "status": "done",
    "notes": ""
   },
@@ -14833,7 +14833,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "ここも　かわっていくんだな…{nl}ケインがいなくなったことも{nl}何もなかったように…",
-   "en": "So this place is gonna keep{nl}on changing too... Like{nl}nothing even happened{nl}after Kane left...",
+   "en": "This place is changing too,{nl}huh... Just moving on like Kane{nl}being gone means nothing...",
    "status": "done",
    "notes": ""
   },
@@ -14980,7 +14980,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "ボクが{nl}その新しい作戦司令部チーフだ",
-   "en": "The chief of the new{nl}Operations Command... is me.",
+   "en": "I'm the chief of the new{nl}Operations Command.",
    "status": "done",
    "notes": ""
   },
@@ -15117,7 +15117,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "へへッ{nl}んじゃ　またいっしょだな{nl}よろしくな　ケイン",
-   "en": "Heheh. Then we're together{nl}again. Good to have you{nl}with us, Kane.",
+   "en": "Heheh. Then we're together{nl}again. Good to have you{nl}back, Kane.",
    "status": "done",
    "notes": ""
   },
@@ -15159,7 +15159,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "少しなれなれしくないか？{nl}ボクは君たちの{nl}上役になったんだぞ",
-   "en": "Aren't you being a little too{nl}familiar? I'm your superior{nl}now, you know.",
+   "en": "Aren't you two being a little{nl}too familiar? Remember, I'm{nl}your superior now.",
    "status": "done",
    "notes": ""
   },

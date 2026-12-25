@@ -21,6 +21,9 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 
 ## Not a fault here
 - `{nl}` sits where the box is full. Honorifics, romanised creature names and `Arms` (singular too) are rulings.
+- `BQEX` in a mission goal (38 px box, abbreviated in the Japanese too); `♪` `☆` `⌒` where the Japanese has them; spaces
+  around compound formulas; "Crowbar"; the credit order "Element Notes: Masato Murakami" / "Shibaura Institute of Technology".
+- Wording that works. A line is Important only when it breaks one of the four points above; do not re-word for taste.
 
 ## Report
 ### Issues

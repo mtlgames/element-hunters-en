@@ -956,7 +956,7 @@
    "group": 8,
    "box": "arms_desc",
    "jp": "刃（は）が大きく短い剣{nl}前へ進みながら{nl}左右へ大きく剣をふり回し{nl}前方にいるＱＥＸをなぎはらう",
-   "en": "A short sword with a big blade.{nl}Advance while swinging wide to the{nl}left and right, mowing down the QEX in{nl}front of you.",
+   "en": "A short sword with a big blade. It{nl}advances while swinging wide to the{nl}left and right, mowing down the QEX in{nl}front of you.",
    "status": "done",
    "notes": ""
   },
@@ -1016,7 +1016,7 @@
    "group": 8,
    "box": "arms_desc",
    "jp": "軽くてすばやくふれる剣{nl}前へ進みながら{nl}すばやいこうげきをくり出す{nl}元素は見つけにくい",
-   "en": "A light sword you can swing{nl}quickly. Advance while unleashing{nl}a flurry of fast attacks. Its{nl}element is hard to find.",
+   "en": "A light sword you can swing quickly.{nl}It advances while unleashing a{nl}flurry of fast attacks. Its element{nl}is hard to find.",
    "status": "done",
    "notes": ""
   },

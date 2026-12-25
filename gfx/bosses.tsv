@@ -1,0 +1,143 @@
+# Boss banners: the drawn QEX stays; the name (cells 2-4) and Breakdown! (5-7) are relettered after it.
+boss01	2-4	49,0,72,16		lc12b	2	15	0	l
+boss01	2-4	49,2,72,14	Oniyoroi	lc12b	2	15	keep	l
+boss01	5-7	49,0,72,16		lc12b	5	15	0	l
+boss01	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss02	2-4	49,0,56,16		lc12b	2	15	0	l
+boss02	2-4	49,2,56,14	Mizugami	lc12	2	15	keep	l
+boss02	5-7	49,0,72,16		lc12b	5	15	0	l
+boss02	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss02_c	2-4	49,0,56,16		lc12b	2	15	0	l
+boss02_c	2-4	49,2,56,14	Kokegami	lc12	2	15	keep	l
+boss02_c	5-7	49,0,72,16		lc12b	5	15	0	l
+boss02_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss03	2-4	49,0,88,16		lc12b	2	15	0	l
+boss03	2-4	49,2,88,14	Daioabu	lc12b	2	15	keep	l
+boss03	5-7	49,0,72,16		lc12b	5	15	0	l
+boss03	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss03_c	2-4	49,0,96,16		lc12b	2	15	0	l
+boss03_c	2-4	49,2,96,14	Daimyoabu	lc12b	2	15	keep	l
+boss03_c	5-7	49,0,72,16		lc12b	5	15	0	l
+boss03_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss04	2-4	49,0,56,16		lc12b	2	15	0	l
+boss04	2-4	49,2,56,14	Dongu	lc12b	2	15	keep	l
+boss04	5-7	49,0,72,16		lc12b	5	15	0	l
+boss04	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss04_c	2-4	49,0,56,16		lc12b	2	15	0	l
+boss04_c	2-4	49,2,56,14	Gingu	lc12b	2	15	keep	l
+boss04_c	5-7	49,0,72,16		lc12b	5	15	0	l
+boss04_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss05	2-4	49,0,64,16		lc12b	2	15	0	l
+boss05	2-4	49,2,64,14	Onsoku	lc12b	2	15	keep	l
+boss05	5-7	49,0,72,16		lc12b	5	15	0	l
+boss05	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss06	2-4	49,0,72,16		lc12b	2	15	0	l
+boss06	2-4	49,2,72,14	Nibinokami	lc12b	2	15	keep	l
+boss06	5-7	49,0,72,16		lc12b	5	15	0	l
+boss06	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss07	2-4	49,0,80,16		lc12b	2	15	0	l
+boss07	2-4	49,2,80,14	Fuyunoryu	lc12b	2	15	keep	l
+boss07	5-7	49,0,72,16		lc12b	5	15	0	l
+boss07	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss07_c	2-4	49,0,112,16		lc12b	2	15	0	l
+boss07_c	2-4	49,2,112,14	Fuyunoryujin	lc12b	2	15	keep	l
+boss07_c	5-7	49,0,72,16		lc12b	5	15	0	l
+boss07_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss08	2-4	49,0,63,16		lc12b	2	15	0	l
+boss08	2-4	49,2,63,14	Tsuchioni	lc12	2	15	keep	l
+boss08	5-7	49,0,72,16		lc12b	5	15	0	l
+boss08	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss09	2-4	49,0,96,16		lc12b	2	15	0	l
+boss09	2-4	49,2,96,14	Jigennoryu	lc12b	2	15	keep	l
+boss09	5-7	49,0,72,16		lc12b	5	15	0	l
+boss09	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss10	2-4	49,0,112,16		lc12b	2	15	0	l
+boss10	2-4	49,2,112,14	Okazenoryu	lc12b	2	15	keep	l
+boss10	5-7	49,0,72,16		lc12b	5	15	0	l
+boss10	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss11	2-4	49,0,56,16		lc12b	2	15	0	l
+boss11	2-4	49,2,56,14	Enyu	lc12b	2	15	keep	l
+boss11	5-7	49,0,72,16		lc12b	5	15	0	l
+boss11	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss12	2-4	49,0,64,16		lc12b	2	15	0	l
+boss12	2-4	49,2,64,14	Kaio	lc12b	2	15	keep	l
+boss12	5-7	49,0,72,16		lc12b	5	15	0	l
+boss12	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss13	2-4	49,0,72,16		lc12b	2	15	0	l
+boss13	2-4	49,2,72,14	Mushabuka	lc12b	2	15	keep	l
+boss13	5-7	49,0,72,16		lc12b	5	15	0	l
+boss13	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+boss13_c	2-4	49,0,88,16		lc12b	2	15	0	l
+boss13_c	2-4	49,2,88,14	Samuraibuka	lc12b	2	15	keep	l
+boss13_c	5-7	49,0,72,16		lc12b	5	15	0	l
+boss13_c	5-7	49,2,72,14	Breakdown!	lc12	5	15	keep	l
+# Scan cards: the name on the striped grey card, above the rule.
+scan_boss01	4	2,4,37,10		lc8	13	-	row	l
+scan_boss01	4	2,4,37,10	Oniyoroi	lc8	13	-	keep	l
+scan_boss02	4	2,4,37,10		lc8	13	-	row	l
+scan_boss02	4	2,4,37,10	Mizugami	lc8	13	-	keep	l
+scan_boss02_c	4	2,4,37,10		lc8	13	-	row	l
+scan_boss02_c	4	1,4,37,10	Kokegami	lc8	13	-	keep	l
+scan_boss03	4	2,4,37,10		lc8	13	-	row	l
+scan_boss03	4	2,4,37,10	Daioabu	lc8	13	-	keep	l
+scan_boss04	4	2,4,37,10		lc8	13	-	row	l
+scan_boss04	4	2,4,37,10	Dongu	lc8	13	-	keep	l
+scan_boss04_c	4	2,4,37,10		lc8	13	-	row	l
+scan_boss04_c	4	2,4,37,10	Gingu	lc8	13	-	keep	l
+scan_boss05	4	2,4,37,10		lc8	13	-	row	l
+scan_boss05	4	2,4,37,10	Onsoku	lc8	13	-	keep	l
+scan_boss08	4	2,4,37,10		lc8	13	-	row	l
+scan_boss08	4	1,4,37,10	Tsuchioni	lc8	13	-	keep	l
+scan_boss11	4	2,4,37,10		lc8	13	-	row	l
+scan_boss11	4	2,4,37,10	Enyu	lc8	13	-	keep	l
+scan_boss12	4	2,4,37,10		lc8	13	-	row	l
+scan_boss12	4	2,4,37,10	Kaio	lc8	13	-	keep	l
+# Names too wide for the card: stats moved down 6 px, name on two lines.
+scan_boss03_c	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss03_c	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss03_c	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss03_c	4	2,4,36,16		lc8	13	-	row	l
+scan_boss03_c	4	2,4,37,8	Daimyo	lc8	13	-	keep	l
+scan_boss03_c	4	2,12,37,8	abu	lc8	13	-	keep	l
+scan_boss06	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss06	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss06	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss06	4	2,4,36,16		lc8	13	-	row	l
+scan_boss06	4	2,4,37,8	Nibino	lc8	13	-	keep	l
+scan_boss06	4	2,12,37,8	kami	lc8	13	-	keep	l
+scan_boss07	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss07	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss07	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss07	4	2,4,36,16		lc8	13	-	row	l
+scan_boss07	4	2,4,37,8	Fuyuno	lc8	13	-	keep	l
+scan_boss07	4	2,13,37,8	ryu	lc8	13	-	keep	l
+scan_boss07_c	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss07_c	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss07_c	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss07_c	4	2,4,36,16		lc8	13	-	row	l
+scan_boss07_c	4	2,4,37,8	Fuyuno	lc8	13	-	keep	l
+scan_boss07_c	4	2,12,37,8	ryujin	lc8	13	-	keep	l
+scan_boss09	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss09	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss09	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss09	4	2,4,36,16		lc8	13	-	row	l
+scan_boss09	4	2,4,37,8	Jigenno	lc8	13	-	keep	l
+scan_boss09	4	2,13,37,8	ryu	lc8	13	-	keep	l
+scan_boss10	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss10	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss10	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss10	4	2,4,36,16		lc8	13	-	row	l
+scan_boss10	4	2,4,37,8	Okazeno	lc8	13	-	keep	l
+scan_boss10	4	2,13,37,8	ryu	lc8	13	-	keep	l
+scan_boss13	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss13	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss13	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss13	4	2,4,36,16		lc8	13	-	row	l
+scan_boss13	4	2,4,37,8	Musha	lc8	13	-	keep	l
+scan_boss13	4	2,12,37,8	buka	lc8	13	-	keep	l
+scan_boss13_c	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
+scan_boss13_c	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
+scan_boss13_c	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
+scan_boss13_c	4	2,4,36,16		lc8	13	-	row	l
+scan_boss13_c	4	2,4,37,8	Samurai	lc8	13	-	keep	l
+scan_boss13_c	4	2,12,37,8	buka	lc8	13	-	keep	l

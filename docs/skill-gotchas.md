@@ -7,3 +7,8 @@
 - emulator-qa.md: a debug menu's list of modes (title, results, ending) points to a "current mode" word: dump RAM in 6-8 known screens, keep small words that differ in each, xref the writer, swap its argument.
 - pipeline.md: a filled marker build also finds fixed text buffers: a short marker passed where the filled one hung at the next screen change (heap block after the buffer overwritten). Then build one ROM per text file to find the string.
 - pipeline.md: fill marker lines to the measured limit and close them with "]": a bracket missing on screen disproves the limit. Routes need waits, because longer text takes longer to type.
+- graphics.md: a survey that renders each tile sheet through the screen map of the same name misses words that only a second map shows (load panel). Also render each sheet's tiles that its map never uses, and every map without a sheet of its name.
+- graphics.md: a screen map can be drawn with a sister sheet that holds the same tiles at the same numbers (profile = lab map + command-menu sheet). New tiles for a shared map must get the same numbers on every such sheet; only a cold boot showed it.
+- graphics.md: full-screen 4-bit pictures with a palette bank per tile need colour matching per bank; a constant index changes colour at tile borders.
+- pipeline.md: `dict.setdefault(key, expensive())` runs the call every time; re-reading a font per row that way made the build 4x slower.
+- translation.md: filter work files by exact name: a glob meant to skip prompt files (`*prompt*`) also hid the chapter "screens_and_prompts" from the gate.

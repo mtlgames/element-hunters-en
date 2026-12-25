@@ -170,7 +170,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アグ",
-   "en": "Ag",
+   "en": "Agu",
    "status": "done",
    "notes": ""
   },
@@ -280,7 +280,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "クロウバランス",
-   "en": "Crow Balance",
+   "en": "Crowbar Lance",
    "status": "done",
    "notes": ""
   },
@@ -530,7 +530,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ロキソード",
-   "en": "Roxord",
+   "en": "Loki Sword",
    "status": "done",
    "notes": ""
   },
@@ -540,7 +540,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ファウルバティ",
-   "en": "Foul Bati",
+   "en": "Farbauti",
    "status": "done",
    "notes": ""
   },
@@ -910,7 +910,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シルトバズーカ",
-   "en": "Silt Bazooka",
+   "en": "Schild Bazooka",
    "status": "done",
    "notes": ""
   },
@@ -920,7 +920,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "シルトバズーカＲ",
-   "en": "Silt Bazooka R",
+   "en": "Schild Bazooka R",
    "status": "done",
    "notes": ""
   },
@@ -2790,7 +2790,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "アックス",
-   "en": "Ax",
+   "en": "Axe",
    "status": "done",
    "notes": ""
   },
@@ -4150,7 +4150,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "ハァンマ",
-   "en": "Hanma",
+   "en": "Hamma",
    "status": "done",
    "notes": ""
   },
@@ -4160,7 +4160,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "デスハァンマ",
-   "en": "Death Hanma",
+   "en": "Death Hamma",
    "status": "done",
    "notes": ""
   },
@@ -4460,7 +4460,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "レントヴァレリ",
-   "en": "Roentga Valkyrie",
+   "en": "Roent Valeri",
    "status": "done",
    "notes": ""
   },
@@ -4480,7 +4480,7 @@
    "group": 0,
    "box": "arms_name",
    "jp": "モラ・モラガン",
-   "en": "Mora Mora Gun",
+   "en": "Mola Mola Gun",
    "status": "done",
    "notes": ""
   },
