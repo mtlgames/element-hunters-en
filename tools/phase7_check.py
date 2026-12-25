@@ -42,7 +42,8 @@ def stray_writes(orig, new):
            if a.files[i] != b.files[i] and not any(fnmatch(name_of.get(i, ""), p) for p in allowed)]
     out += [f"{k} changed" for k in ("arm7", "arm9OverlayTable", "arm7OverlayTable", "iconBanner")
             if getattr(a, k) != getattr(b, k)]
-    words = {addr for addr, _, _ in code_patches.PATCHES}
+    # 0x02000BB4: the module params' end of the compressed arm9, which moves when a patched arm9 packs differently.
+    words = {addr for addr, _, _ in code_patches.PATCHES} | {0x02000BB4}
     for x, y in zip(a.loadArm9().sections, b.loadArm9().sections, strict=True):
         if len(x.data) != len(y.data):
             out.append(f"arm9 section {x.ramAddress:08X} changed size")

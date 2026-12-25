@@ -68,11 +68,16 @@ Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045
   (verified). `tools/code_patches.py` enlarges the record: the description holds 447. Everything else is drawn straight
   from the loaded file, which gets as much memory as it needs (verified: all files at 2-3 times their size).
 - Mission info and report place the field after a label by its character count, not its width: count x 14 px (`0x02123EBC`,
-  `0x021242E0`), x 12 (`0x021241DC`), x 7 (`0x021238F8`, `0x02124394`). `tools/code_patches.py` sets the name factors
-  to 6 px (shot: mission info); the two x 7 sites already fit. Strings come from `0x02008F70(mgr, group, index, file)`;
-  file 4 = MessEvent, 8 = MessName.
-- Name-entry key rows (`MessMode:164-173`) are half-width ASCII, so typed names are too; the grid and the name field
-  draw one character per cell (verified).
+  `0x021242E0`), x 12 (`0x021241DC`), x 7 (`0x021238F8`, `0x02124394`). A normal QEX hunt's target line has its own
+  three sites (`0x021239BC` quote, `0x02123A1C`/`0x02123A2C` name). `tools/code_patches.py` sets the quote to 5 px and
+  the names to 6 px (shot: mission info; the QEX-hunt line with the mission type forced); the two x 7 sites already fit.
+  Strings come from `0x02008F70(mgr, group, index, file)`; file 4 = MessEvent, 8 = MessName.
+- Name entry: each unselected key row (`MessMode:164-173`) is drawn as ONE string at a 21 px pitch, so keys must be
+  full-width (13 px) glyphs; only the highlighted key is drawn alone. The append method `0x0211C484` (thumb, class of
+  the keyboard) is patched to store half-width (FFxx -> ASCII, U+3000 and the Space key -> U+0020), on all four pages.
+  The name field is one string too, so a half-width name sits left of the cells' centres (cosmetic).
+- Related name code: the blank check (`0x0211BBC0`), the blank-name default (length hardcoded at `0x0211BC3C`, = length
+  of `MessMode:191`: change both together) and the default loader `0x0211B930` (length = bytes / 2, rounded up now).
 - Box limits: `docs/boxes.tsv`, checked by `tools/boxmap.py`.
 
 ## Code

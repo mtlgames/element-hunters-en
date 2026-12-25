@@ -1,4 +1,5 @@
 """The phase-7 write check must see a change no build step makes."""
+import struct
 import sys
 from pathlib import Path
 
@@ -18,3 +19,23 @@ def test_stray_writes_are_reported():
     rom = ndspy.rom.NintendoDSRom(orig)
     rom.arm7 = bytes([rom.arm7[0] ^ 1]) + rom.arm7[1:]
     assert phase7_check.stray_writes(orig, rom.save()) == ["arm7 changed"]
+
+
+def test_english_build_writes_only_what_it_means_to(tmp_path):
+    orig = build.ORIG_ROM.read_bytes()
+    texts = {e["id"]: e["en"] for e in build.entries() if e["en"]}
+    new = build.build(tmp_path / "en.nds", texts=texts)
+    assert phase7_check.stray_writes(orig, new) == []
+    # ndsrom.save's header invariants: same size, the word at 0x1000, the header CRC
+    assert len(new) == len(orig)
+    assert new[0x1000:0x1004] == orig[0x1000:0x1004]
+    assert struct.unpack_from("<H", new, 0x15E)[0] == crc16(new[:0x15E])
+
+
+def crc16(data):
+    crc = 0xFFFF
+    for byte in data:
+        crc ^= byte
+        for _ in range(8):
+            crc = crc >> 1 ^ (0xA001 if crc & 1 else 0)
+    return crc

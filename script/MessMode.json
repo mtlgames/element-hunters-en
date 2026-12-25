@@ -1729,7 +1729,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "゛あかさたなはまやらわ",
-   "en": "　ABCDEFGHIJ",
+   "en": "　ＡＢＣＤＥＦＧＨＩＪ",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1739,7 +1739,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "゜いきしちにひみゆりを",
-   "en": "　KLMNOPQRST",
+   "en": "　ＫＬＭＮＯＰＱＲＳＴ",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1749,7 +1749,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "小うくすつぬふむよるん",
-   "en": "　UVWXYZabcd",
+   "en": "　ＵＶＷＸＹＺａｂｃｄ",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1759,7 +1759,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "ーえけせてねへめ！れ、",
-   "en": "efghijklmno",
+   "en": "ｅｆｇｈｉｊｋｌｍｎｏ",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1769,7 +1769,7 @@
    "group": 46,
    "box": "name_entry_grid",
    "jp": "～おこそとのほも？ろ。",
-   "en": "pqrstuvwxyz",
+   "en": "ｐｑｒｓｔｕｖｗｘｙｚ",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1779,7 +1779,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "゛アカサタナハマヤラワ",
-   "en": "　1234567890",
+   "en": "　１２３４５６７８９０",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1789,7 +1789,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "゜イキシチニヒミユリヲ",
-   "en": "　.,’:;!?~#&",
+   "en": "　．，＇：；！？～＃＆",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1799,7 +1799,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "小ウクスツヌフムヨルン",
-   "en": "　+-×÷=<>$%＠",
+   "en": "　＋－×÷＝＜＞＄％＠",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1809,7 +1809,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "ーエケセテネヘメ！レ、",
-   "en": "(　　　　　　　　　)",
+   "en": "（　　　　　　　　　）",
    "status": "done",
    "notes": "name-entry-grid"
   },
@@ -1819,7 +1819,7 @@
    "group": 47,
    "box": "name_entry_grid",
    "jp": "～オコソトノホモ？ロ。",
-   "en": "「　　　　　　　　　」",
+   "en": "［　　　　　　　　　］",
    "status": "done",
    "notes": "name-entry-grid"
   },

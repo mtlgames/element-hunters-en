@@ -3,9 +3,10 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator, not started. Last build: `build/element-hunters_en.nds` (sha1
-  `5c1c0969ccb8dc3a411841190dc76116d31c24c8`, smoke ok).
-- **Phase 7 done** (`tools/phase7_check.py`): polish list ticked, story pass `ok` on the new text, name entry types
-  half-width letters, mission info places names by 6 px per character. The check compares NitroFS files and arm9 words
+  `6996ee1c5472236d6b8d6b7035873abeb3d2afe6`, smoke ok).
+- **Phase 7 done** (`tools/phase7_check.py`), its review findings fixed: polish list ticked, story pass `ok` on the new
+  text, name entry keys aligned and stored half-width (`docs/re/text.md`), mission info (both target kinds) places names
+  by 6 px per character, `tools/check.py` runs lint, widths and the built-ROM write test. The check compares NitroFS files and arm9 words
   (a rebuilt NitroFS makes `romdiff.py`'s byte ranges useless). `work/qa/story/d/rereview.py` and `verdicts.py` redo
   story reviews.
 - **Done:** phases 0-5 (setup, recon, debug tool, identity build, extract, fonts and measured boxes). Phase 6 (translate):
@@ -15,8 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `gfx/gen_tut1.py` and `gen_tut3.py`: edit the script, not the table.
   - Seen in cold boots: title, character creation, name entry, lobby menu, profile, lab storage, mission counter, report,
     load, field HUD (Info/Scan/Combine).
-- **Next:** phase 8: QA tour, visual verdicts (review agent), agent playtest later. The original `a/1` and `A/1` name
-  pages still type full-width (D12 left them unchanged).
+- **Next:** phase 8: QA tour, visual verdicts (review agent), agent playtest later. Include a real normal QEX-hunt
+  mission box (only checked with the mission type forced).
 - **Not seen in the game yet (phase 8):** tutorial pictures, boss and area banners, battle guide, scan cards, the round
   Set/Scan/Cancel buttons, element-code screen, the results screen (the `result_*_dummy` pictures are kept Japanese as unused
   mock-ups; not proven). Five object sheets grew (colony, game_info, elebile_ver8, savelord, charamaking): watch for

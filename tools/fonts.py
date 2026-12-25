@@ -54,6 +54,10 @@ def english(data):
             w = ink_width(g.rows)
             font.set(chr(code), Glyph(g.rows, 1, w, w + 1))
     font.set(" ", Glyph([[0] * font.w for _ in range(font.h)], 0, 0, SPACE))
+    for wide in "＇［］":  # name-entry keys the Japanese fonts lack: the ASCII art centred in a full-width cell
+        g = font.get(chr(ord(wide) - 0xFEE0))
+        if g:
+            font.set(wide, Glyph(g.rows, (13 - g.width) // 2, g.width, 13))
     return font.build()
 
 
