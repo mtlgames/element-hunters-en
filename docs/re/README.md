@@ -14,4 +14,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | text.md | files, encoding, string tables, control codes, fonts | container verified; control codes guessed |
 | graphics.md | formats and the graphics-text survey | formats verified; readings unverified |
+| scripts.md | scene numbers, warp hooks, text expander | verified by the debug tool |
 | prior-work.md | earlier fan patch, official names | from web pages |

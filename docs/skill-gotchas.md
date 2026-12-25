@@ -1,0 +1,3 @@
+- emulator-qa.md: `scene_states.py regen` cannot pass `--debugger` to emu.py, and DeSmuME exec hooks miss under JIT; wrap `emu_run` (tools/debug/regen.py).
+- emulator-qa.md: DeSmuME Lua `setregister("arm9.r15")` does nothing; to call a function, set r14 at a function's entry and fix the arguments in an exec hook at the target.
+- emulator-qa.md: with `scene_states.py` there is no `--mash`: the warp's own route must press every confirm.

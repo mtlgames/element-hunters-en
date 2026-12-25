@@ -1,0 +1,37 @@
+# Cold boot, new game, face and name confirmed. The first scene load (where warp.lua swaps the scene) comes at ~2677.
+700 -
+6 start
+300 -
+6 a
+300 -
+8 t126,174
+200 -
+6 a
+100 -
+6 a
+60 -
+6 a
+60 -
+6 a
+60 -
+6 a
+60 -
+6 a
+60 -
+6 a
+60 -
+8 t190,178
+150 -
+6 a
+100 -
+# "make new hunter data?" and "saved": yes, OK
+6 a
+100 -
+6 a
+100 -
+6 a
+100 -
+6 a
+100 -
+6 a
+100 -

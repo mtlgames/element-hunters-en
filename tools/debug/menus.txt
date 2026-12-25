@@ -1,0 +1,22 @@
+# Menu and flow scenes for warp.lua. "name MAP <script>": new game, then start on that map. "name <frames> <keys>":
+# route steps (after the new game when there is a MAP line, else from power-on).
+title 700 -
+title 6 start
+title 300 -
+charamake 700 -
+charamake 6 start
+charamake 300 -
+charamake 6 a
+charamake 300 -
+nameentry 700 -
+nameentry 6 start
+nameentry 300 -
+nameentry 6 a
+nameentry 300 -
+nameentry 8 t126,174
+nameentry 200 -
+nameentry 6 a
+nameentry 200 -
+info MAP sc_a00_s001
+info 8 t28,14
+info 200 -
