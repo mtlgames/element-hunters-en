@@ -31,6 +31,7 @@ def main():
     edited = {row[0] for g in groups for row in csv.reader(open(ROOT / f"gfx/{g}.tsv", encoding="utf-8"), delimiter="\t",
                                                           quoting=csv.QUOTE_NONE) if row and not row[0].startswith("#")}
     subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "chapters"], cwd=ROOT, check=True,
+                   stdin=subprocess.DEVNULL,  # the harness has no valid stdin: inheriting it raises WinError 6
                    stdout=subprocess.DEVNULL)  # the verdicts are compared with today's text
     jobs = [["tools/batches.py", "lint"], ["tools/boxmap.py"],
             [str(Path(SKILL) / "scripts/qa_gate.py"), "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"]]
@@ -38,7 +39,7 @@ def main():
 
     def run(job):
         r = subprocess.run([sys.executable, "-X", "utf8", *job], cwd=ROOT, encoding="utf-8", errors="replace",
-                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                           stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         name = " ".join([Path(job[0]).name, *job[1:]])
         print(f"{'FAIL' if r.returncode else 'ok  '} {name}" + (f"\n{r.stdout}" if r.returncode else ""), flush=True)
         return r.returncode

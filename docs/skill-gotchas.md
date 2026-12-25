@@ -12,3 +12,4 @@
 - graphics.md: full-screen 4-bit pictures with a palette bank per tile need colour matching per bank; a constant index changes colour at tile borders.
 - pipeline.md: `dict.setdefault(key, expensive())` runs the call every time; re-reading a font per row that way made the build 4x slower.
 - translation.md: filter work files by exact name: a glob meant to skip prompt files (`*prompt*`) also hid the chapter "screens_and_prompts" from the gate.
+- pipeline.md: a harness on Windows may start a check with no valid stdin; `subprocess.run` that redirects only stdout then raises WinError 6. Pass `stdin=subprocess.DEVNULL` in every check script.
