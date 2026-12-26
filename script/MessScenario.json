@@ -1685,7 +1685,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "ここからは　１人じゃ{nl}心細いだろうし　わたしが{nl}サポートしてあげるね",
-   "en": "You'd probably get nervous{nl}going on all by yourself{nl}from here,{nl}so I'll back you up, okay?",
+   "en": "You'd probably get nervous{nl}out here all alone, so I'll back{nl}you up, okay?",
    "status": "done",
    "notes": ""
   },
@@ -2884,7 +2884,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "おさなくしてハカセ号を取り{nl}その知力をいかんなく発きした{nl}プロフェッサー＝カノン",
-   "en": "Professor Kanon,{nl}who earned a doctorate at a{nl}tender age and put that{nl}intellect to full use.",
+   "en": "A doctorate at a tender age,{nl}and an intellect put to full{nl}use: Professor Kanon.",
    "status": "done",
    "notes": ""
   },
@@ -4378,7 +4378,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "今ならバリアユニットが{nl}レアメタルぞくせいだから{nl}メタルぞくせいね{page}",
-   "en": "Right now, this Barrier Unit has{nl}the Rare Metal attribute,{nl}so you want the{nl}Metal attribute.{page}",
+   "en": "Right now, this Barrier Unit is{nl}Rare Metal, so you want the{nl}Metal attribute.{page}",
    "status": "done",
    "notes": ""
   },
@@ -7893,7 +7893,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "今も　たくさんの友だちが{nl}そうやって地球で{nl}毎日　おびえてくらしてる{page}",
-   "en": "Right now, lots of my{nl}friends are still living like{nl}that on Earth,{nl}scared every single day.{page}",
+   "en": "Right now, lots of my friends{nl}live like that on Earth, scared{nl}every single day.{page}",
    "status": "done",
    "notes": ""
   },
@@ -8917,7 +8917,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "そんなこんなで　いい感じに{nl}なってきたから　ふたりにも{nl}教えてあげようと思ったの{page}",
-   "en": "Anyway, one thing led to{nl}another and it's coming{nl}along nicely,{nl}so I thought I'd let you two in{nl}on it.{page}",
+   "en": "Anyway, it's coming along{nl}nicely, so I thought I'd let you{nl}two in on it.{page}",
    "status": "done",
    "notes": ""
   },
@@ -8939,7 +8939,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "まず　このフィフスには{nl}エイミー・カー　ハカセの{nl}元素消失についての考究を…",
-   "en": "First of all,{nl}Fifth here contains Dr. Aimee{nl}Carr's study of element{nl}loss, which...",
+   "en": "First, Fifth here contains{nl}Dr. Aimee Carr's study{nl}of element loss, which...",
    "status": "done",
    "notes": ""
   },
@@ -9098,7 +9098,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "で　これは　その１１次元の{nl}時空虫を発見して{nl}近づくための発明ってわけ",
-   "en": "So this is an invention for{nl}finding that Space-Time Worm{nl}in the 11th Dimension and{nl}getting close to it.",
+   "en": "So this is for finding and{nl}reaching that Space-Time{nl}Worm in the 11th Dimension.",
    "status": "done",
    "notes": ""
   },
@@ -9878,7 +9878,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "代わりのメンバーが入るまで{nl}ふたりはみんなと力を合わせ{nl}このピンチを乗り切ってくれ",
-   "en": "Until a replacement joins us,{nl}I ask you two to work together{nl}with everyone and get us{nl}through this crisis.",
+   "en": "Until a replacement joins{nl}us, work with everyone and{nl}see us through this crisis.",
    "status": "done",
    "notes": ""
   },
@@ -11021,7 +11021,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "ここで生きぬいて{nl}時空虫をうつために{nl}この世界の生物になる！！",
-   "en": "I'll survive in this place, and{nl}to strike down the{nl}Space-Time Worm,{nl}I'll become a creature of{nl}this world!!",
+   "en": "I'll survive here, and I'll strike{nl}down the Space-Time Worm!{nl}To do it, I'll become a creature{nl}of this world!!",
    "status": "done",
    "notes": ""
   },
@@ -11507,7 +11507,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "しかも場所は　われわれのいる{nl}３次元とは　大きくことなる{nl}１１次元だ",
-   "en": "What is more, it is in the{nl}11th Dimension,{nl}a place vastly different from{nl}our own three dimensions.",
+   "en": "What is more, it lies in the{nl}11th Dimension, a place{nl}nothing like our own three.",
    "status": "done",
    "notes": ""
   },
@@ -12069,7 +12069,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "元素をブンカイして{nl}組み立てただけじゃ{nl}ただの人形と同じってこと{page}",
-   "en": "If all we do is break down{nl}the elements and put them{nl}back together,{nl}he'll be no different from{nl}a doll.{page}",
+   "en": "If all we do is break down and{nl}rebuild the elements, he'll be{nl}no different from a doll.{page}",
    "status": "done",
    "notes": ""
   },
@@ -13274,7 +13274,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "大切な　なかまの１人も{nl}助けられないで{nl}地球を再生できるかよ！",
-   "en": "If I can't even save one friend{nl}who matters to me,{nl}how am I supposed to{nl}restore Earth!?",
+   "en": "If I can't save even one friend{nl}who matters to me, how can I{nl}restore Earth!?",
    "status": "done",
    "notes": ""
   },
@@ -13454,7 +13454,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "だが　そのカクゴと{nl}君たち全員の力があれば{nl}なしとげられるかもしれない",
-   "en": "However, with that resolve,{nl}and with the strength of{nl}every one of you, it may just{nl}be possible.",
+   "en": "However, with that resolve and{nl}the strength of all of you, it{nl}may just be possible.",
    "status": "done",
    "notes": ""
   },
@@ -13696,7 +13696,7 @@
    "box": "dialogue",
    "speaker": "リック",
    "jp": "オレもついてってやりたいけど{nl}時空の安定がどうのこうのって{nl}カノンのやつがよ…{page}",
-   "en": "I'd go with you if I could,{nl}but Kanon keeps going on{nl}about space-time stability{nl}or whatever...{page}",
+   "en": "I'd go with you, but Kanon{nl}keeps on about space-time{nl}stability or whatever...{page}",
    "status": "done",
    "notes": ""
   },
@@ -13794,7 +13794,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "あんたは　ケインをつれて{nl}かならず　ここに{nl}帰ってくるんだから…",
-   "en": "Because you're going to bring{nl}Kane with you,{nl}and you're going to come back{nl}here, no matter what...",
+   "en": "Because you're going to bring{nl}Kane back here with you, no{nl}matter what...",
    "status": "done",
    "notes": ""
   },
@@ -15054,7 +15054,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "とにかく勉強に勉強をかさねて{nl}スタッフとして{nl}帰ってくることにしたんだ",
-   "en": "So I studied, and studied{nl}some more,{nl}and decided to come back as a{nl}member of the staff.",
+   "en": "So I studied and studied,{nl}and decided to come back{nl}as a member of the staff.",
    "status": "done",
    "notes": ""
   },

@@ -2926,7 +2926,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "ネガアースの生物に消失{nl}した地球の元素が５コいじょう{nl}むすびついたものがＱＥＸよ{page}",
-   "en": "When five or more of Earth's{nl}lost elements bond to a{nl}creature of Nega Earth,{nl}it becomes a QEX.{page}",
+   "en": "A QEX is a Nega Earth creature{nl}bonded with five or more{nl}of Earth's lost elements.{page}",
    "status": "done",
    "notes": ""
   },
@@ -4247,7 +4247,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "やっと研究できると思ったら{nl}まさか新セクションの{nl}チーフになっちゃうなんて…",
-   "en": "Just when I thought I could{nl}finally research him,{nl}he goes and becomes Chief of{nl}the new section...",
+   "en": "Just when I could finally study{nl}him, he goes and becomes Chief{nl}of the new section...",
    "status": "done",
    "notes": ""
   },
@@ -4721,7 +4721,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "カノンは頭いいんだけど{nl}カーッとなると{nl}まわりが見えなくなるんだ{page}",
-   "en": "Kanon's really smart, but when{nl}she gets worked up,{nl}she can't see anything else{nl}around her.{page}",
+   "en": "Kanon's really smart, but when{nl}she gets worked up, she can't{nl}see anything around her.{page}",
    "status": "done",
    "notes": ""
   },
@@ -5798,7 +5798,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "たたかえなくなってもいいけど{nl}ここの　ごはんが{nl}食べられないのはイヤだな…",
-   "en": "I wouldn't mind not being able{nl}to fight,{nl}but not getting to eat the{nl}food here would be awful...",
+   "en": "I wouldn't mind not being able{nl}to fight, but giving up the{nl}food here would be awful...",
    "status": "done",
    "notes": ""
   },
@@ -7963,7 +7963,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "まあ　なんだかんだあったけど{nl}ようやく落ちついて{nl}元の研究にうちこめそうだよ{page}",
-   "en": "Well, all sorts of{nl}things happened,{nl}but it looks like I can{nl}finally settle back into my{nl}old research.{page}",
+   "en": "Well, a lot happened, but it{nl}looks like I can finally settle{nl}back into my old research.{page}",
    "status": "done",
    "notes": ""
   },
@@ -7974,7 +7974,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "あ！　{player}くん{nl}さっそくだけど１１次元の話{nl}つづきを聞かせてくれないか",
-   "en": "Oh! {player}-kun, sorry to{nl}jump right in,{nl}but could you tell me the{nl}rest of your story about the{nl}11th Dimension?",
+   "en": "Oh! {player}-kun! Quick,{nl}let me hear more about{nl}the 11th Dimension!",
    "status": "done",
    "notes": ""
   },
@@ -8777,7 +8777,7 @@
    "box": "dialogue",
    "speaker": "シン",
    "jp": "あいかわらず{nl}なやんでばかりの毎日だけど{nl}少しだけ前に進めた気がする{page}",
-   "en": "I still spend every day{nl}worrying, same as always,{nl}but I feel like I've moved{nl}forward a little.{page}",
+   "en": "As always, I spend every day{nl}worrying, but I feel I've moved{nl}forward a little.{page}",
    "status": "done",
    "notes": ""
   },
@@ -9580,7 +9580,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "人間が　自分勝手に{nl}生きてきたから　神さまが{nl}ばつを下したんだな…",
-   "en": "We humans have lived so{nl}selfishly that God has handed{nl}down a punishment,{nl}I suppose...",
+   "en": "We humans lived so selfishly{nl}that God sent down a{nl}punishment, I suppose...",
    "status": "done",
    "notes": ""
   },
@@ -10522,7 +10522,7 @@
    "box": "dialogue",
    "speaker": "オリガ",
    "jp": "ウワサにふりまわされるより{nl}自分の気持ちに{nl}すなおになろうと思ってね",
-   "en": "Rather than let rumors push{nl}me around,{nl}I thought I'd be honest about{nl}my own feelings.",
+   "en": "Rather than let rumors push{nl}me around, I thought I'd be{nl}honest about my feelings.",
    "status": "done",
    "notes": ""
   },
@@ -11323,7 +11323,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "おたがいに自分のできることを{nl}がんばること{nl}それが地球を再生する近道よ",
-   "en": "When we each give our best at{nl}what we can do,{nl}that's the shortcut to{nl}restoring Earth, you know.",
+   "en": "When we each give our best,{nl}that's the shortcut to{nl}restoring Earth, you know.",
    "status": "done",
    "notes": ""
   },
@@ -12683,7 +12683,7 @@
    "box": "dialogue",
    "speaker": "ダリオ",
    "jp": "オレは　小学５年のときに{nl}開き直ることを　おぼえたが{nl}ふつうのヤツはツラいはずだ",
-   "en": "Me, I learned to quit carin'{nl}back in fifth grade,{nl}but it's gotta be rough on a{nl}normal guy!",
+   "en": "I quit carin' back in fifth{nl}grade, but it's gotta be{nl}rough on a normal guy!",
    "status": "done",
    "notes": ""
   },
@@ -13959,7 +13959,7 @@
    "box": "dialogue",
    "speaker": "ルカ",
    "jp": "兄さんの気合いが{nl}空回りしないように{nl}ボクはマイペースにいきます",
-   "en": "I'll go at my own pace,{nl}so that my brother's{nl}enthusiasm doesn't just spin{nl}its wheels.",
+   "en": "I'll go at my own pace, so my{nl}brother's enthusiasm doesn't{nl}just spin its wheels.",
    "status": "done",
    "notes": ""
   },
@@ -14455,7 +14455,7 @@
    "box": "dialogue",
    "speaker": "ユア",
    "jp": "道草　食いすぎて{nl}おなか　こわして{nl}のたうち回っとるんちゃうか",
-   "en": "Maybe he ate one loaf too{nl}many, got a bellyache,{nl}an' now he's rollin' around on{nl}the ground.",
+   "en": "Maybe he had one loaf{nl}too many an' is rollin'{nl}around with a bellyache.",
    "status": "done",
    "notes": ""
   },
@@ -16699,7 +16699,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ＨＰボールの右上に{nl}なにかマークがでてたら{nl}じょうたいいじょうの合図よ",
-   "en": "If a mark shows up at the top{nl}right of the HP Ball,{nl}that's the sign you've got a{nl}status effect.",
+   "en": "If a mark shows at the top{nl}right of the HP Ball, you've{nl}got a status effect.",
    "status": "done",
    "notes": ""
   },
@@ -17790,7 +17790,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ときどき強さがアップしたり{nl}変身時間がアップする{nl}ことがあるの",
-   "en": "...sometimes you'll{nl}get stronger,{nl}or your transformation will{nl}last longer.",
+   "en": "...sometimes you get{nl}stronger, or stay{nl}transformed longer.",
    "status": "done",
    "notes": ""
   },
@@ -17843,7 +17843,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "同じ元素か　同じゾクセイの{nl}元素を　２コか３コそろえた時{nl}なんかになるのよ{page}",
-   "en": "It happens at times like when{nl}you line up two or three of the{nl}same element,{nl}or elements of the{nl}same attribute.{page}",
+   "en": "It happens when you line up{nl}two or three of one element,{nl}or of one attribute.{page}",
    "status": "done",
    "notes": ""
   },
@@ -17865,7 +17865,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "決まった元素の組み合わせで{nl}変身すると　もっと強く{nl}なることがあるのよ！",
-   "en": "...if you transform with{nl}certain combinations of{nl}elements,{nl}you can get even stronger!",
+   "en": "...if you transform with{nl}certain element combinations,{nl}you get even stronger!",
    "status": "done",
    "notes": ""
   },
@@ -20404,7 +20404,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "もぐっている時は{nl}こうげきが　できないから{nl}出てくる時をねらって！",
-   "en": "You can't attack them while{nl}they're underground,{nl}so go for them when they{nl}come out!",
+   "en": "You can't attack them{nl}underground, so go for{nl}them when they come out!",
    "status": "done",
    "notes": ""
   },
@@ -20872,7 +20872,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ミッションに持っていきたい{nl}元素があれば　ここでそうび{nl}していくことができるのよ",
-   "en": "If there are elements you want{nl}to take on a mission,{nl}you can equip them here{nl}before you go.",
+   "en": "If there are elements you want{nl}for a mission, you can equip{nl}them here before you go.",
    "status": "done",
    "notes": ""
   },
@@ -20925,7 +20925,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "チームミッションの時に{nl}ともだちにあげたい　元素や{nl}アームズを出し入れできるの",
-   "en": "On Team Missions,{nl}you can use it to put in and{nl}take out elements and Arms{nl}for your friends.",
+   "en": "On Team Missions, it holds{nl}the elements and Arms you{nl}want to give to friends.",
    "status": "done",
    "notes": ""
   },
