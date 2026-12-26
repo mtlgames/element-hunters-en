@@ -8673,7 +8673,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "……なにが？",
-   "en": "......What is?",
+   "en": "......What's amazing?",
    "status": "done",
    "notes": ""
   },
@@ -8705,7 +8705,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "ヒューマノイド型{nl}エレメントユニット　{nl}『フィフス』よ",
-   "en": "...in a humanoid Element Unit.{nl}Meet 'Fifth'!",
+   "en": "...in a humanoid Element Unit.{nl}Meet \"Fifth\"!",
    "status": "done",
    "notes": ""
   },
@@ -8790,7 +8790,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "あんたたちに　こっそり{nl}元素を集めさせた{nl}かいがあったってもんよ",
-   "en": "It was so worth secretly{nl}making you two collect all{nl}those elements.",
+   "en": "Secretly making you two{nl}collect all those elements{nl}really paid off.",
    "status": "done",
    "notes": ""
   },

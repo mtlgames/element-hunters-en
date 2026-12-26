@@ -165,8 +165,15 @@ class Tour:
     def go(self, name):
         out = self.cover / name
         if name in self.say:
-            shots, bad = view.show(self.rows(name), self.rom, out, self.event)
-            shots = [p for ps in shots.values() for p in ps]
+            rows = self.rows(name)
+            shots, bad = view.show(rows, self.rom, out, self.event)
+            if bad:  # one shot per page can miss the blinking arrow: a second, shifted pass must catch what the first did not
+                again, bad2 = view.show(rows[1:] + rows[:1], self.rom, out / "again", self.event)
+                first, second = (set(re.findall(r"'([^']+)'", b)) for b in (bad, bad2))
+                if first and first <= again.keys() and not first & second:
+                    shots |= {i: again[i] for i in first}
+                    bad = ""
+            shots =[p for ps in shots.values() for p in ps]
             args = ("--crop", view.BOX, "--zoom", 2, "--cols", 1 if len(shots) <= 13 else 2, "--max", 26)
         elif name in self.lists:
             n, part = self.lists[name]

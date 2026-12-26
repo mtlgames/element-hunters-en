@@ -13,13 +13,14 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story, tutorial and NPC dialogue | Translated |
+| Menus, items, elements, missions, system messages | Translated (the debug menu stays Japanese) |
+| Graphics with text | Translated (the title logo and copyright line stay) |
+| Name entry | English letters, digits and symbols |
+| Ending text and credits | Translated |
+| Songs and any voice clips | Unchanged |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Tested in DeSmuME only, mostly by warping to scenes. Known issues: see [Issues](../../issues).
 
 ## What's here
 
