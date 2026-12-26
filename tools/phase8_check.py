@@ -6,11 +6,11 @@ lists the ones no player can see); every redrawn picture was opened in a run; ce
 (docs/centred.tsv); every text fits its box (boxmap.py).
 
 After a new tour, before the reviews (S = the skill's scripts/, Q = work/qa/phase8):
-    qa_gate.py init Q/manifest.tsv Q/tour --glob "*.png" --build build/element-hunters_en.nds --text-src "script/**"
+    qa_gate.py init work/qa/manifest.tsv Q/tour --glob "*.png" --build build/element-hunters_en.nds --text-src "script/**"
         --export build/text.tsv --cover Q/cover --strings build/strings.tsv --ignore "docs/**" "work/**" "tests/**" "*.md"
         ".*/**" "tools/debug/**" tools/phase8_check.py
-    qa_gate.py todo Q/manifest.tsv Q/verdicts --size 24 --out-dir Q/chunks
-    vqa.py AGENT Q/chunks/*.txt --verdicts Q/verdicts --batch 6 --jobs 8      (no --jp: full-screen pairs get shrunk)
+    qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --size 24 --out-dir Q/chunks
+    vqa.py AGENT Q/chunks/*.txt --verdicts work/qa/verdicts --batch 6 --jobs 8 (no --jp: full-screen pairs get shrunk)
 """
 import re
 import subprocess
@@ -59,7 +59,7 @@ def main():
     step("tools/check.py")
     step("tools/boxmap.py")
     step("tools/debug/qa_tour.py", "--check")
-    step(f"{SCRIPTS}/qa_gate.py", "check", QA / "manifest.tsv", QA / "verdicts")
+    step(f"{SCRIPTS}/qa_gate.py", "check", ROOT / "work/qa/manifest.tsv", ROOT / "work/qa/verdicts")
     step(f"{SCRIPTS}/textcover.py", QA / "cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv")
     for args in centred():
         step(f"{SCRIPTS}/inkbox.py", *args)

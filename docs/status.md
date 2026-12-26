@@ -9,7 +9,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/gfx.py`; `tut1.tsv` and `tut3.tsv` are written by `gfx/gen_tut1.py` and `gen_tut3.py`: edit the script, not the table.
 - **Phase 8 QA:** the tour (`tools/debug/qa_tour.py`: every dialogue text, menu text, menu route, scene, area card and
   boss card), the coverage of strings (`docs/text_unshown.tsv` = never drawn) and of pictures (`UNUSED` in
-  `tools/phase8_check.py` = never loaded) are in `tools/phase8_check.py`.
+  `tools/phase8_check.py` = never loaded) are in `tools/phase8_check.py`. Gate state: `work/qa/manifest.tsv`,
+  `work/qa/verdicts/` (the harness checks that path).
 - **After any new build:** `qa_tour.py`, `qa_gate.py init` (command in `tools/phase8_check.py`), `vqa.py` verdicts, then
   `release.py --version X.Y`. Reviewer flags on mid-sentence page breaks are the game's own (Japanese `{page}`).
 - **Next:** publishing is the owner's call (D6). Nobody has played the game through: QA reached scenes by warping.
