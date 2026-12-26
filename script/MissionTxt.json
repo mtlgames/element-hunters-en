@@ -103,7 +103,7 @@
    "group": 0,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ドングウ」の{nl}しゅつげんをかくにん{nl}せなかに上手く乗って{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Dongu has been sighted.{nl}Find a good moment to get on its back.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Dongu has been sighted. Find a{nl}good moment to get on its back.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -143,7 +143,7 @@
    "group": 2,
    "box": "mission_desc",
    "jp": "取ってきてほしい元素があるの{nl}白いラインをしたＱＥＸが持つ{nl}「レアメタル」ぞくせいが{nl}発明にひつようだから{nl}取ってきてちょうだい♪",
-   "en": "There's an element I want you to grab{nl}for me. QEX with white lines have the{nl}Rare Metal attribute, and I need it for{nl}my invention, so go get it, okay?♪",
+   "en": "There's an element I want you to grab{nl}for me. QEX with white lines have{nl}the Rare Metal attribute, and I need{nl}it for my invention, so go get it,{nl}okay?♪",
    "status": "done",
    "notes": ""
   },
@@ -163,7 +163,7 @@
    "group": 3,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing{nl}parts of its body. Find a part that{nl}is not glowing.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -283,7 +283,7 @@
    "group": 9,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}このミッションにかんしては{nl}上からきょかをもらうまで{nl}受けることをきんしする",
-   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Taking this mission is forbidden until{nl}permission is granted from the{nl}higher-ups.",
+   "en": "QE Alert! Fuyunoryu has been{nl}sighted. Taking this mission is{nl}forbidden until permission is{nl}granted from the higher-ups.",
    "status": "done",
    "notes": ""
   },
@@ -303,7 +303,7 @@
    "group": 10,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing{nl}parts of its body. Find a part that{nl}is not glowing.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -323,7 +323,7 @@
    "group": 11,
    "box": "mission_desc",
    "jp": "地球にて元素の消失をかくにん{nl}青いラインをしたＱＥＸが持つ{nl}「リキッド」ぞくせいを{nl}すみやかにカイシュウせよ",
-   "en": "Element loss confirmed on Earth.{nl}QEX with blue lines have the Liquid{nl}attribute.{nl}Collect it at once.",
+   "en": "Element loss confirmed on Earth.{nl}QEX with blue lines have the{nl}Liquid attribute.{nl}Collect it at once.",
    "status": "done",
    "notes": ""
   },
@@ -363,7 +363,7 @@
    "group": 13,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}水中を泳ぐＱＥＸタイプ{nl}「コケガミ」の{nl}しゅつげんをかくにん{nl}ミズベに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Kokegami has been sighted.{nl}It is a type of QEX that swims{nl}underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Kokegami has been sighted.{nl}It is a type of QEX that{nl}swims underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -383,7 +383,7 @@
    "group": 14,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「コセキリュウ」の{nl}大量発生をかくにん{nl}マップのおくへと進み{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! A swarm of Kosekiryu has{nl}been sighted. Head deep into the map.{nl}Hunt them down at once.",
+   "en": "QE Alert! A swarm of Kosekiryu has{nl}been sighted. Head deep into the{nl}map. Hunt them down at once.",
    "status": "done",
    "notes": ""
   },
@@ -403,7 +403,7 @@
    "group": 15,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}海中を泳ぐＱＥＸタイプ{nl}「カイオウ」の{nl}しゅつげんをかくにん{nl}大きな口に気をつけて{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in the{nl}sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in{nl}the sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -463,7 +463,7 @@
    "group": 18,
    "box": "mission_desc",
    "jp": "地球にて{nl}元素の消失をかくにん{nl}メタルぞくせい{nl}「Cd元素（カドミウム）」を{nl}すみやかにカイシュウせよ",
-   "en": "Element loss confirmed on Earth.{nl}Collect the Metal-attribute element Cd{nl}(Cadmium) at once.",
+   "en": "Element loss confirmed on Earth.{nl}Collect the Metal-attribute element{nl}Cd (Cadmium) at once.",
    "status": "done",
    "notes": ""
   },
@@ -543,7 +543,7 @@
    "group": 22,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「ギングウ」と{nl}コケガミから進化したＱＥＸ{nl}「ミズガミ」の{nl}しゅつげんをかくにん{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Gingu and Mizugami have been sighted.{nl}Mizugami is a QEX evolved from{nl}Kokegami.{nl}Hunt them down at once.",
+   "en": "QE Alert!{nl}Gingu and Mizugami have been{nl}sighted. Mizugami is a QEX evolved{nl}from Kokegami.{nl}Hunt them down at once.",
    "status": "done",
    "notes": ""
   },
@@ -563,7 +563,7 @@
    "group": 23,
    "box": "mission_desc",
    "jp": "発明に必要な元素{nl}「C元素（タンソ）」が{nl}このミッションにあるわ！{nl}一方通行のところにいる{nl}ＱＥＸが入手しやすいから{nl}さがしてみて",
-   "en": "An element I need for my invention, C{nl}(Carbon), is in this mission! It's easiest{nl}to get from the QEX in the one-way{nl}area, so try looking there!",
+   "en": "An element I need for my invention, C{nl}(Carbon), is in this mission! It's{nl}easiest to get from the QEX in the{nl}one-way area, so try looking there!",
    "status": "done",
    "notes": ""
   },
@@ -583,7 +583,7 @@
    "group": 24,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Find where you can attack it. Hunt it{nl}down at once.",
+   "en": "QE Alert! Fuyunoryu has been{nl}sighted. Find where you can attack{nl}it.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -723,7 +723,7 @@
    "group": 31,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}海中を泳ぐＱＥＸタイプ{nl}「カイオウ」の{nl}しゅつげんをかくにん{nl}大きな口に気をつけて{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in the{nl}sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in{nl}the sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -843,7 +843,7 @@
    "group": 37,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can{nl}attack it. Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -923,7 +923,7 @@
    "group": 41,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can{nl}attack it. Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -943,7 +943,7 @@
    "group": 42,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing{nl}parts of its body. Find a part that{nl}is not glowing.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1003,7 +1003,7 @@
    "group": 45,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「オニヨロイ」の{nl}しゅつげんをかくにん{nl}光っている体はこうげきしても{nl}はじかれてしまう{nl}光っていないところを見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing parts{nl}of its body. Find a part that is not{nl}glowing.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Oniyoroi has been sighted.{nl}Attacks bounce off the glowing{nl}parts of its body. Find a part that{nl}is not glowing.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1023,7 +1023,7 @@
    "group": 46,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}水中を泳ぐＱＥＸタイプ{nl}「コケガミ」の{nl}しゅつげんをかくにん{nl}ミズベに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Kokegami has been sighted.{nl}It is a type of QEX that swims{nl}underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Kokegami has been sighted.{nl}It is a type of QEX that{nl}swims underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1103,7 +1103,7 @@
    "group": 50,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}水中を泳ぐＱＥＸタイプ{nl}「ミズガミ」の{nl}しゅつげんをかくにん{nl}ミズベに気をつけて{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Mizugami has been sighted.{nl}It is a type of QEX that swims{nl}underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Mizugami has been sighted.{nl}It is a type of QEX that{nl}swims underwater.{nl}Take care at the water's edge.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1203,7 +1203,7 @@
    "group": 55,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryu has been sighted.{nl}Find where you can attack it. Hunt it{nl}down at once.",
+   "en": "QE Alert! Fuyunoryu has been{nl}sighted. Find where you can attack{nl}it.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1223,7 +1223,7 @@
    "group": 56,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}海中を泳ぐＱＥＸタイプ{nl}「カイオウ」の{nl}しゅつげんをかくにん{nl}大きな口に気をつけて{nl}すみやかにトウバツせよ",
-   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in the{nl}sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Kaio has been sighted.{nl}It is a type of QEX that swims in{nl}the sea.{nl}Beware of its huge mouth.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1283,7 +1283,7 @@
    "group": 59,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can{nl}attack it. Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1363,7 +1363,7 @@
    "group": 63,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}フユノリュウから進化したＱＥＸ{nl}「フユノリュウジン」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can attack{nl}it. Hunt it down at once.",
+   "en": "QE Alert! Fuyunoryujin has been{nl}sighted. It is a QEX evolved from{nl}Fuyunoryu. Find where you can{nl}attack it. Hunt it down at once.",
    "status": "done",
    "notes": ""
   },

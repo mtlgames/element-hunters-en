@@ -1,0 +1,39 @@
+MessEvent:97	the colon of the play time on the load screen, drawn before the log starts; seen in box_load
+MessEvent:98	the % of Elements Found on the load screen, drawn before the log starts; seen in box_load
+MessMenu:4	info header: no screen reached draws it (docs/boxes.tsv, group unused)
+MessMenu:5	info header: no screen reached draws it (docs/boxes.tsv, group unused)
+MessMenu:143	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:144	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:145	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:146	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:147	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:148	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:149	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:150	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:151	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:152	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:153	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:154	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:155	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:156	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:157	guide wording: the Show Guide screen and the field draw it as pictures (box_guide); no screen shows the text
+MessMenu:158	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:159	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:160	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:161	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:162	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:163	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:164	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:165	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:166	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:167	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:168	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:169	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:170	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:171	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:172	key config: no menu opens it in the game (docs/boxes.tsv, group unused)
+MessMenu:173	mailbox button, only with a second console over DS Wireless; same button and width as the Command Menu (box_command)
+MessMenu:174	mailbox button, only with a second console over DS Wireless; same button and width as the Command Menu (box_command)
+MessMenu:175	mailbox button, only with a second console over DS Wireless; same button and width as the Command Menu (box_command)
+MessMode:0	placeholder (Dummy), in the Japanese too; no screen shows it
+MessMode:98	mission info header: that header is a picture (box_mission_desc)

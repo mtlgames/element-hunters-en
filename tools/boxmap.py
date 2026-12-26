@@ -12,6 +12,7 @@ import sys
 
 import build
 import fonts
+import mess
 from check_rom import ROOT
 from skill import SCRIPTS
 
@@ -83,6 +84,8 @@ def widths(text, box):
 
 def lint(entry, text, box):
     """Problems of one English string in its box."""
+    if entry["box"] == "dialogue" and len(pages := mess.pages(text, box["lines"])) > 1:
+        return [p for page in pages for p in lint(entry, page, box)]
     try:
         px = widths(text, box)
     except KeyError as e:

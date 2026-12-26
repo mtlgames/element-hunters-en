@@ -124,6 +124,14 @@ def test_codec_edge_cases():
     assert mess.decode(cases[1]) == "[0007]A[001F]B"
 
 
+def test_pages():
+    assert mess.pages("a{nl}b{nl}c{page}") == ["a{nl}b{nl}c{page}"]
+    assert mess.pages("a{nl}b{nl}c.{nl}d{page}") == ["a{nl}b{nl}c.{page}", "d{page}"]  # at the sentence end
+    assert mess.pages("a{nl}b,{nl}c{nl}d") == ["a{nl}b,{page}", "c{nl}d"]
+    assert mess.pages("a{nl}{col14}b{nl}c{/col}{nl}d") == ["a{page}", "{col14}b{nl}c{/col}{nl}d"]  # no page inside a colour
+    assert [len(p.split("{nl}")) for p in mess.pages("{nl}".join("abcdefgh"))] == [3, 2, 3]
+
+
 def test_extract_refuses_overwrite_without_force(tmp_path):
     extract.extract_all(orig_path=ORIG, out_dir=tmp_path, lang="en", force=False, verify_rom=False)
     with pytest.raises(FileExistsError):

@@ -23,6 +23,7 @@ import argparse
 import csv
 import struct
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import ndspy.lz10
@@ -423,17 +424,22 @@ def groups():
 def patch(rom):
     files = {f"2d/{name}": rom.getFileByName(f"2d/{name}") for name in rom.filenames["2d"].files}
     seen, new = {}, {}
-    for group in groups():
-        assets, bad = edit(files, group)
-        if bad:
-            raise ValueError("\n".join(bad))
-        for name, asset in assets.items():
-            if name in seen:
-                raise ValueError(f"{name} is in both {seen[name]}.tsv and {group}.tsv")
-            seen[name] = group
-            new.update(asset.packed())
+    with ProcessPoolExecutor(6) as ex:  # one process per group: drawing is pure Python, and the slowest part of a build
+        for group, (drawn, bad) in zip(groups(), ex.map(packed_group, [files] * len(groups()), groups()), strict=True):
+            if bad:
+                raise ValueError("\n".join(bad))
+            for name, packed in drawn.items():
+                if name in seen:
+                    raise ValueError(f"{name} is in both {seen[name]}.tsv and {group}.tsv")
+                seen[name] = group
+                new.update(packed)
     for path, data in new.items():
         rom.setFileByName(path, ndspy.lz10.compress(data))
+
+
+def packed_group(files, group):
+    assets, bad = edit(files, group)
+    return {} if bad else {name: asset.packed() for name, asset in assets.items()}, bad
 
 
 def pages(asset, wanted=None):

@@ -60,7 +60,11 @@ Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045
 - LC8 draws the element names beside the atomic number (bank, viewer, recipes) (verified). Other screens use the 12 px fonts.
 - Menus draw letters 1 px tighter than the font says (`gap=-1` in `docs/boxes.tsv`) (measured).
 - The dialogue box wraps by itself at the pixel width, mid-word, so breaks must be stored; after 3 lines it waits for a
-  button and scrolls on, so a message can be longer than the Japanese (verified).
+  button and scrolls on, but the scrolled page cuts off the top pixels of its first line (verified). No Japanese message is
+  longer than 3 lines, so the build splits longer English ones into pages (`mess.pages`): after `{page}` the game draws the
+  next string in the file, so the parts are stored back to back under one id.
+- `{num}` is written by `0x02017778` in full-width digits; `tools/code_patches.py` calls its half-width twin
+  `0x020177F4` instead (r2 value, [sp] digits, 0 = as many as needed).
 - `{col12}` is green, `{col14}` red (verified).
 - The player name holds 8 characters; a longer default name (`MessMode:191`) ends in a black screen (verified).
 - The current mission's title and description are copied into a 0x680-byte heap record with 0x100 bytes for each (title

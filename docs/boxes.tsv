@@ -27,7 +27,7 @@ target_label	px	72	docs/re/boxes/box_mission.png	lines=1 gap=-1 text before a ta
 target_boss	px	38	docs/re/boxes/box_mission.png	lines=1 gap=-1 text before a target boss, which sits at a fixed x
 mission_type	px	90	docs/re/boxes/box_mission.png	lines=1 gap=-1 right-aligned beside MISSION-NN
 mission_title	px	180	docs/re/boxes/box_mission.png	lines=1 gap=-1
-mission_desc	px	190	docs/re/boxes/box_mission_desc.png	lines=8 gap=-1 clipped at x=224
+mission_desc	px	186	docs/re/boxes/box_mission_desc.png	lines=8 gap=-1 wider lines touch the right frame
 area_name	px	124	docs/re/boxes/box_area.png	lines=1 gap=-1 centred over the map
 counter_label	px	90	docs/re/boxes/box_counter_tab.png	lines=1 gap=-1
 report_label	px	94	docs/re/boxes/box_report_news.png	lines=1 gap=-1

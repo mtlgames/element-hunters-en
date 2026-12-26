@@ -3,7 +3,7 @@
     python -X utf8 tools/build.py --marker --out work/marker.nds
     python -X utf8 tools/debug/boxshots.py work/marker.nds work/qa/boxes          writes OUT/<scene>.png
 Used to measure docs/boxes.tsv: in a marker build every line must show its closing "]". The slow part, the warp to a
-map or mode, is played once each and kept as a state per ROM; the key presses then run from it, without the debugger.
+map or mode, is played once each and kept as a state per ROM; the key presses then run from it, with the text log.
 """
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -40,11 +40,12 @@ def start_state(rom, out, base, start):
     return state
 
 
-def shoot(rom, out, state, name, keys):
+def shoot(rom, out, state, name, keys, *extra):
     route = out / f"{name}.txt"
     held = [(k.split("@") + ["8"])[:2] for k in keys]
     route.write_text("".join(f"{n} {'-' if k == '.' else k}\n62 -\n" for k, n in held), "utf-8", newline="\n")
-    r = run("emu.py", rom, "--out", out / name, "--state-in", state, "--route", route, "--shot-every", 62)
+    r = run("emu.py", rom, "--out", out / name, "--state-in", state, "--route", route, "--shot-every", 62,
+            "--script", ROOT / "tools/debug/textlog.lua", "--debugger", *extra)
     final = out / name / "final.png"
     if r.returncode or not final.is_file():
         return name, f"FAIL {r.stdout[-200:]}"

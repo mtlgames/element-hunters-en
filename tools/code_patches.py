@@ -19,6 +19,19 @@ PATCHES = [
     (0x021239BC, 0xE3A0100E, 0xE3A01005),  # mov r1, #14 -> #5          the opening quote
     (0x02123A1C, 0xE3A0100E, 0xE3A01006),  # mov r1, #14 -> #6          QEX name
     (0x02123A2C, 0xE2400006, 0xE2400000),  # sub r0, r0, #6 -> #0       its tuck under the next glyph
+    # The same on the mission counter (thumb), for a boss, a QEX hunt and an element.
+    (0x020FB2CC, 0x8829220C, 0x88292206),  # movs r2, #12 -> #6         boss name
+    (0x020FA550, 0x220C1C01, 0x22051C01),  # movs r2, #12 -> #5         the opening quote
+    (0x020FA594, 0x88E8220C, 0x88E82206),  # movs r2, #12 -> #6         QEX name
+    (0x020FA5D4, 0x88E8220C, 0x88E82209),  # movs r2, #12 -> #9         '"x', 17 px
+    (0x020FA890, 0x80E8300C, 0x80E83005),  # adds r0, #12 -> #5         the opening quote
+    (0x020FA8C8, 0x220C1C01, 0x22061C01),  # movs r2, #12 -> #6         element name
+    # {num} in a text (expander 0x02008FF8) wrote full-width digits ("slot 0 ."): call the half-width twin 0x020177F4.
+    (0x020091C0, 0xEB00396C, 0xEB00398B),  # bl 0x02017778 -> 0x020177F4
+    (0x02009230, 0xEB003950, 0xEB00396F),
+    # The mark after an arms name in a list: x = 74 + characters x 12.
+    (0x020BB34C, 0x230C2002, 0x23062002),  # movs r3, #12 -> #6
+    (0x021338C0, 0x435E260C, 0x435E2606),  # movs r6, #12 -> #6
     # Name entry. The keys are full-width (the keyboard row is one string at a 21 px pitch, so only 13 px glyphs line up);
     # the append method (thumb, 0x0211C484) stores them half-width: FFxx -> xx+0x20, U+3000 (also the Space key) -> U+0020.
     #   ldrh r1,[r4]; lsls r2,r1,#20; bne 1f; movs r1,#0x20; 1: lsrs r2,r1,#8; cmp r2,#0xFF; bne 2f

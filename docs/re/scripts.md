@@ -44,6 +44,12 @@ Change mode `0x0201CF40(manager, r1 = mode, r2 = argument)`; next mode `0x021888
 them; setting all of them turns the top screen black). START is tested at `0x0201D1xx`; a new game also locks it with bit 3
 of the byte at `[0x021888C4] + 0x181` (warp.lua clears it).
 
+## Save data in memory (verified: tools/debug/stress.lua fills it, the menus show it)
+Pointer at `0x021888C4`. +0x16A player name (8 UTF-16 units); +0x1A0 Arms storage, 8 bytes a slot (u8 in use, u8 ability
+bits, u16 resolve points, u16 element, u16 0); +0x4C0 element bank, 4 bytes an element (u8 found, u8 grams; getter
+`0x020C39B4`). Made-up ability bits draw garbled icons, in the original too: leave them 0.
+The mode argument of `0x0201CF40` is kept at `0x021888A4`. Mode 17 is a tutorial picture page, 21 the element code screen.
+
 ## Unverified
 - Talk scripts (`sc_tk*`) called over a map show empty or garbled boxes, in the dump too: they read their strings on from a
   pointer the call does not set. Reach talk text by talking to the characters, or with the string viewer.

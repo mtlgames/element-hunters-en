@@ -43,7 +43,11 @@ if route then
 end
 if mode then
   L.on_exec(0x0201CF40, function()  -- change mode(manager, r1 = mode, r2 = argument)
-    if mode then memory.setregister("arm9.r1", mode); mode = nil end
+    if mode then
+      memory.setregister("arm9.r1", mode)
+      if MODE_ARG then memory.setregister("arm9.r2", MODE_ARG) end
+      mode = nil
+    end
   end)
 end
 

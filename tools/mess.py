@@ -119,6 +119,25 @@ def encode(text):
     return struct.pack(f"<{len(units)}H", *units)
 
 
+def pages(text, lines=3):
+    """Dialogue longer than the box as pages of at most `lines` lines, each but the last ending in {page}.
+
+    The game can scroll a longer message, but cuts off the top pixels of the line that ends up first; no Japanese
+    message is longer. Stored back to back, the pages read as one message: after {page} the game draws the next string."""
+    rows = text.split("{nl}")
+    if len(rows) <= lines:
+        return [text]
+
+    def cost(k):
+        head = "{nl}".join(rows[:k])
+        end = re.sub(r"\{[^}]*\}", "", rows[k - 1]).rstrip("\"')")[-1:]
+        open_colour = head.count("{col") != head.count("{/col}")
+        return open_colour, 0 if end in ".!?…" else 1 if end in ",;:—-" else 2, abs(len(rows) / 2 - k)
+
+    k = min(range(min(lines, max(1, len(rows) - lines)), lines + 1), key=cost)
+    return ["{nl}".join(rows[:k]) + "{page}", *pages("{nl}".join(rows[k:]), lines)]
+
+
 def unpack(data):
     """Return (strings, groups) where strings is a list of raw UTF-16LE bytes (incl. terminator)."""
     a, b, c = struct.unpack_from("<3I", data)

@@ -12,6 +12,18 @@ Bold forms of the letters whose gaps close when tools/gfx.py doubles the strokes
 ##...##
 ##...##
 
+= V 0
+##...##
+##...##
+##...##
+##...##
+##...##
+.##.##.
+.##.##.
+.##.##.
+..###..
+..###..
+
 = W 0
 ##...##
 ##...##

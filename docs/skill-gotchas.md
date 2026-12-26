@@ -17,4 +17,15 @@
 - translation.md: the file-edit tool also drops trailing full-width blanks (U+3000) from a line: end fixed-length rows in a visible character.
 - pipeline.md: NDS builds that rebuild NitroFS move every offset, so `romdiff.py` ranges can't gate them: compare files
   one by one and arm9 sections word by word.
+- emulator-qa.md: vqa.py builds the EN|JP pairs one at a time before its first review call: 500 sheets take ~25 min. Start one
+  vqa.py per few chunks instead of one for all.
+- emulator-qa.md: `qa_gate.py init` stamps new sheets with the time of the init, so verdicts written before the first init never
+  count: run init before the first review, not after.
+- emulator-qa.md: a string viewer that shows every text in one box makes texts of a wider box look clipped: give each box kind its
+  own screen (`tools/debug/lists.py`: swap the ids a menu asks for).
+- emulator-qa.md: hooking "open file by number" (and swapping the number) shows every redrawn picture without a route to each one,
+  and the log against the list of changed files proves none was missed.
+- pipeline.md: a dialogue box that scrolls a fourth line may cut the scrolled line's top pixels; if the original never has four
+  lines, split the text into pages in the build.
+- platform-nds.md: number placeholders may be written in full-width digits by a flag; look for the half-width twin function.
 - platform-nds.md: a name-entry grid may bind keys by position (dakuten, small kana), so a replaced letter there shows but types nothing: press every key of the special column.

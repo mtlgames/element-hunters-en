@@ -311,7 +311,7 @@
    "group": 0,
    "box": "info_desc",
    "jp": "古くからドウとの合金である{nl}しんちゅうとして使われてきた{nl}屋根などに使われるトタンは{nl}うすいテツの板にアエンでメッキ{nl}をしたもののことを言う{nl}他には　電池の中にも{nl}使われている",
-   "en": "Long used in brass, its alloy with{nl}copper. The galvanized iron used for{nl}things like roofs is a thin sheet of{nl}iron plated with zinc. It's also used in{nl}batteries.",
+   "en": "Long used in brass, its alloy with{nl}copper. The galvanized iron used for{nl}things like roofs is a thin sheet of{nl}iron plated with zinc. It's also used{nl}in batteries.",
    "status": "done",
    "notes": ""
   },
@@ -961,7 +961,7 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}アメリカにちなんで名前が{nl}つけられた元素{nl}人工てきに作られて発見された{nl}作り出すことが　むずかしいため{nl}とても高価（こうか）である",
-   "en": "One of the elements called actinides.{nl}It's named after America. It was first{nl}discovered by creating it artificially.{nl}It's hard to make, so it's very{nl}expensive.",
+   "en": "One of the elements called actinides.{nl}It's named after America. It was first{nl}discovered by creating it artificially.{nl}It's hard to make, so it's{nl}very expensive.",
    "status": "done",
    "notes": ""
   },
@@ -991,7 +991,7 @@
    "group": 0,
    "box": "info_desc",
    "jp": "アクチニドとよばれる{nl}元素のなかま{nl}人工てきに作られた元素{nl}発見された場所の{nl}カリフォルニアにちなんで名前が{nl}つけられた",
-   "en": "One of the elements called actinides.{nl}It was made artificially. It's named{nl}after California, the place it was{nl}discovered.",
+   "en": "One of the elements called actinides.{nl}It was made artificially. It's named{nl}after California, the place it{nl}was discovered.",
    "status": "done",
    "notes": ""
   },

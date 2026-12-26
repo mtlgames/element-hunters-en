@@ -226,7 +226,9 @@ def encodable(char):
     return " " <= char <= "~" or char in "×é←↑→↓♪αβγ●　□－" + CUES
 
 
-CUES = "☆♪⌒"  # opening and credits: marks at a line's end time the scroll and the music, so they must survive
+# opening and credits: marks at a line's end time the scroll and the music, so they must survive. Not ⌒: the credits font
+# draws it as the kanji 寛 (Kan Naito)
+CUES = "☆♪"
 # ---- end of ADAPTER ----
 
 
@@ -278,6 +280,8 @@ def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
     if not en.strip():
+        if en and entry.get("notes", "").startswith("blank: "):  # left out on purpose, with the reason
+            return []
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
     plain = TOKEN.sub("", en)

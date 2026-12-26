@@ -1056,7 +1056,7 @@
    "box": "dialogue",
    "speaker": "ミオ",
    "jp": "あまり　お気を{nl}わずらわせないよう{nl}ご注意ください",
-   "en": "Please take care not to{nl}trouble him more than{nl}necessary.",
+   "en": "Please take care not to{nl}trouble him more{nl}than necessary.",
    "status": "done",
    "notes": ""
   },
@@ -1151,7 +1151,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "ケインくんが{nl}いまだ　もどらないようだね…{page}",
-   "en": "It seems Kane-kun has still not{nl}returned...{page}",
+   "en": "It seems Kane-kun has still{nl}not returned...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1321,7 +1321,7 @@
    "box": "dialogue",
    "speaker": "ミオ",
    "jp": "ケインの体調については{nl}一度　くわしく{nl}調べた方がよさそうですね{page}",
-   "en": "It would seem wise to have{nl}Kane's health examined{nl}thoroughly.{page}",
+   "en": "It would seem wise to have{nl}Kane's health{nl}examined thoroughly.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1427,7 +1427,7 @@
    "box": "dialogue",
    "speaker": "マウロ",
    "jp": "ごくろうだったな{nl}とりあえず　ケインもお前も{nl}ゆっくり休むことだ",
-   "en": "Good work out there. For{nl}now, you and Kane both{nl}get yourselves some{nl}proper rest.",
+   "en": "Good work out there.{nl}For now, you and Kane both{nl}get yourselves some{nl}proper rest.",
    "status": "done",
    "notes": ""
   },
@@ -1448,7 +1448,7 @@
    "box": "dialogue",
    "speaker": "司令官",
    "jp": "カレを守るためには{nl}こうするよりほかなかったんだ{nl}わかってくれるね？",
-   "en": "There was no other way to{nl}protect him. Surely you{nl}understand?",
+   "en": "There was no other way to{nl}protect him. Surely{nl}you understand?",
    "status": "done",
    "notes": ""
   },
@@ -1711,7 +1711,7 @@
    "box": "dialogue",
    "speaker": "マウロ",
    "jp": "あれは　しょうがないことだ{nl}司令官をあまりせめるなよ",
-   "en": "That couldn't be helped, kiddo.{nl}Don't be too hard on the{nl}Commander.",
+   "en": "That couldn't be helped, kiddo.{nl}Don't be too hard on{nl}the Commander.",
    "status": "done",
    "notes": ""
   },
@@ -2587,7 +2587,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "ケインよりマウロさんの方が{nl}司令官に近いと思うよ{nl}（立ってる場所だけは…）",
-   "en": "I think you're closer to the{nl}Commander than Kane is,{nl}Mauro-san. (Where you're{nl}standing, anyway...)",
+   "en": "I think you're closer to{nl}the Commander than Kane{nl}is, Mauro-san.{nl}(Where you're{nl}standing, anyway...)",
    "status": "done",
    "notes": ""
   },
@@ -2926,7 +2926,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "ネガアースの生物に消失{nl}した地球の元素が５コいじょう{nl}むすびついたものがＱＥＸよ{page}",
-   "en": "When five or more of Earth's{nl}lost elements bond to a{nl}creature of Nega Earth, it{nl}becomes a QEX.{page}",
+   "en": "When five or more of Earth's{nl}lost elements bond to a{nl}creature of Nega Earth,{nl}it becomes a QEX.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3222,7 +3222,7 @@
    "box": "dialogue",
    "speaker": "リョウ",
    "jp": "カレが　帰ってこられないほど{nl}むずかしいエリアだったら{nl}オープンされてるわけがない",
-   "en": "If an area were so hard{nl}that even he couldn't come{nl}back, they'd never have{nl}opened it.",
+   "en": "If an area were so hard that{nl}even he couldn't come back,{nl}they'd never open it.",
    "status": "done",
    "notes": ""
   },
@@ -3370,7 +3370,7 @@
    "box": "dialogue",
    "speaker": "リョウ",
    "jp": "ケインのようになったら{nl}もうリアクターエッヂも{nl}使えなくなるんだよな…",
-   "en": "If you end up like Kane, you{nl}can't even use a Reactor Edge{nl}anymore...",
+   "en": "If you end up like Kane, you{nl}can't even use a Reactor{nl}Edge anymore...",
    "status": "done",
    "notes": ""
   },
@@ -3528,7 +3528,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "どうやら　フユノリュウは{nl}次元をこえるのうりょくを{nl}持っているようね{page}",
-   "en": "It appears Fuyunoryu has the{nl}ability to cross between{nl}dimensions.{page}",
+   "en": "It appears Fuyunoryu has the{nl}ability to cross{nl}between dimensions.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3550,7 +3550,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "あ…{nl}コホン…{nl}おそろしいわ……",
-   "en": "Oh... Ahem... I mean, how{nl}dreadful...",
+   "en": "Oh... Ahem... I mean,{nl}how dreadful...",
    "status": "done",
    "notes": ""
   },
@@ -3571,7 +3571,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "あなたたちも{nl}フユノリュウには{nl}気をつけるのよ！！",
-   "en": "All of you, do be careful of{nl}Fuyunoryu!!",
+   "en": "All of you, do be careful{nl}of Fuyunoryu!!",
    "status": "done",
    "notes": ""
   },
@@ -3603,7 +3603,7 @@
    "box": "dialogue",
    "speaker": "リョウ",
    "jp": "それが本人ののぞみなんだから{nl}ボクたちが口出しするべきじゃ{nl}ないと思うけどね…",
-   "en": "It's what he wanted, so I don't{nl}think it's our place to{nl}interfere...",
+   "en": "It's what he wanted, so I don't{nl}think it's our place{nl}to interfere...",
    "status": "done",
    "notes": ""
   },
@@ -3698,7 +3698,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "そんなミッションを{nl}あなたたちにまかせるわけには{nl}いかないわ…",
-   "en": "We simply can't entrust a{nl}mission like that to you{nl}children...",
+   "en": "We simply can't entrust a{nl}mission like that to{nl}you children...",
    "status": "done",
    "notes": ""
   },
@@ -3804,7 +3804,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "わたしたちは　あのＱＥＸを{nl}ジゲンノリュウと{nl}よぶことにしたわ…",
-   "en": "We've decided to call that QEX{nl}Jigennoryu...",
+   "en": "We've decided to call that{nl}QEX Jigennoryu...",
    "status": "done",
    "notes": ""
   },
@@ -3983,7 +3983,7 @@
    "box": "dialogue",
    "speaker": "リョウ",
    "jp": "ちなみに君には教わらないよ{nl}君のような使い方は{nl}ボクにはマネできないからね",
-   "en": "I won't be taking lessons{nl}from you, by the way. I{nl}could never copy the way{nl}you use yours.",
+   "en": "I won't be taking lessons from{nl}you, by the way.{nl}I could never copy the way you{nl}use yours.",
    "status": "done",
    "notes": ""
   },
@@ -4162,7 +4162,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "フユノリュウと合体した{nl}ケインくん…{page}",
-   "en": "Kane-kun, who merged with{nl}Fuyunoryu...{page}",
+   "en": "Kane-kun, who merged{nl}with Fuyunoryu...{page}",
    "status": "done",
    "notes": ""
   },
@@ -4236,7 +4236,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "フユノリュウと合体した{nl}ケインくん…{page}",
-   "en": "Kane-kun, who merged with{nl}Fuyunoryu...{page}",
+   "en": "Kane-kun, who merged{nl}with Fuyunoryu...{page}",
    "status": "done",
    "notes": ""
   },
@@ -4247,7 +4247,7 @@
    "box": "dialogue",
    "speaker": "エルサ",
    "jp": "やっと研究できると思ったら{nl}まさか新セクションの{nl}チーフになっちゃうなんて…",
-   "en": "Just when I thought I could{nl}finally research him, he goes{nl}and becomes Chief of the{nl}new section...",
+   "en": "Just when I thought I could{nl}finally research him,{nl}he goes and becomes Chief of{nl}the new section...",
    "status": "done",
    "notes": ""
   },
@@ -4700,7 +4700,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "それは　それとして{nl}今日のばんごはん{nl}なんなんだろうな～",
-   "en": "Anyway, never mind that... I{nl}wonder what's for dinner{nl}tonight...",
+   "en": "Anyway, never mind that... I{nl}wonder what's for{nl}dinner tonight...",
    "status": "done",
    "notes": ""
   },
@@ -4721,7 +4721,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "カノンは頭いいんだけど{nl}カーッとなると{nl}まわりが見えなくなるんだ{page}",
-   "en": "Kanon's really smart, but{nl}when she gets worked up, she{nl}can't see anything else{nl}around her.{page}",
+   "en": "Kanon's really smart, but when{nl}she gets worked up,{nl}she can't see anything else{nl}around her.{page}",
    "status": "done",
    "notes": ""
   },
@@ -4995,7 +4995,7 @@
    "box": "dialogue",
    "speaker": "ケイン",
    "jp": "ここにいることが{nl}すごく心地いいんだ…",
-   "en": "Being here feels so{nl}comfortable...",
+   "en": "Being here feels{nl}so comfortable...",
    "status": "done",
    "notes": ""
   },
@@ -5449,7 +5449,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "ケインくんの様子が{nl}おかしかった…？{page}",
-   "en": "Kane-kun was acting{nl}strangely...?{page}",
+   "en": "Kane-kun was{nl}acting strangely...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -5555,7 +5555,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "きっと　ボクの{nl}思いすごしさ…",
-   "en": "I'm sure it's just my{nl}imagination...",
+   "en": "I'm sure it's just{nl}my imagination...",
    "status": "done",
    "notes": ""
   },
@@ -5798,7 +5798,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "たたかえなくなってもいいけど{nl}ここの　ごはんが{nl}食べられないのはイヤだな…",
-   "en": "I wouldn't mind not being{nl}able to fight, but not{nl}getting to eat the food{nl}here would be awful...",
+   "en": "I wouldn't mind not being able{nl}to fight,{nl}but not getting to eat the{nl}food here would be awful...",
    "status": "done",
    "notes": ""
   },
@@ -6148,7 +6148,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "まちがった道を行ったら{nl}まちがってると教えてやる{nl}それが　なかまってモンだろ",
-   "en": "When a friend goes down{nl}the wrong path, you tell him{nl}it's wrong. That's what{nl}friends do!",
+   "en": "When a friend goes down{nl}the wrong path, you tell him{nl}it's wrong.{nl}That's what friends do!",
    "status": "done",
    "notes": ""
   },
@@ -6359,7 +6359,7 @@
    "box": "dialogue",
    "speaker": "アイラ",
    "jp": "心ではわり切れないことも{nl}頭で理かいする…{nl}それが大人というものよ",
-   "en": "Even when your heart can't{nl}accept a thing, your head{nl}understands it... That's{nl}what being an adult is.",
+   "en": "Even when your heart can't{nl}accept a thing, your head{nl}understands it...{nl}That's what being an adult is.",
    "status": "done",
    "notes": ""
   },
@@ -6433,7 +6433,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "ボクたち　大人には{nl}君たちを守るセキニンがある{nl}わかってくれ…",
-   "en": "We adults have a responsibility{nl}to protect you. Please{nl}understand...",
+   "en": "We adults have a responsibility{nl}to protect you.{nl}Please understand...",
    "status": "done",
    "notes": ""
   },
@@ -6930,7 +6930,7 @@
    "box": "dialogue",
    "speaker": "ジミー",
    "jp": "オイラだって　少しは{nl}何かの役に立つとこを{nl}見せてやろうと思ってね",
-   "en": "Figured it's time I showed ya{nl}that even I can be good for{nl}somethin'.",
+   "en": "Figured it's time I showed ya{nl}that even I can be good{nl}for somethin'.",
    "status": "done",
    "notes": ""
   },
@@ -7541,7 +7541,7 @@
    "box": "dialogue",
    "speaker": "リック",
    "jp": "こうなったら　オレは{nl}司令官をめざすしかねえな",
-   "en": "If that's how it is, I've got no{nl}choice but to aim for{nl}Commander.",
+   "en": "If that's how it is, I've got no{nl}choice but to aim{nl}for Commander.",
    "status": "done",
    "notes": ""
   },
@@ -7678,7 +7678,7 @@
    "box": "dialogue",
    "speaker": "ロイド",
    "jp": "心と食よくは{nl}つながってるんだね…{page}",
-   "en": "So your heart and your{nl}appetite really are{nl}connected...{page}",
+   "en": "So your heart and your{nl}appetite really{nl}are connected...{page}",
    "status": "done",
    "notes": ""
   },
@@ -7963,7 +7963,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "まあ　なんだかんだあったけど{nl}ようやく落ちついて{nl}元の研究にうちこめそうだよ{page}",
-   "en": "Well, all sorts of things{nl}happened, but it looks like I{nl}can finally settle back into{nl}my old research.{page}",
+   "en": "Well, all sorts of{nl}things happened,{nl}but it looks like I can{nl}finally settle back into my{nl}old research.{page}",
    "status": "done",
    "notes": ""
   },
@@ -7974,7 +7974,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "あ！　{player}くん{nl}さっそくだけど１１次元の話{nl}つづきを聞かせてくれないか",
-   "en": "Oh! {player}-kun, sorry to{nl}jump right in, but could you{nl}tell me the rest of your{nl}story about the 11th{nl}Dimension?",
+   "en": "Oh! {player}-kun, sorry to{nl}jump right in,{nl}but could you tell me the{nl}rest of your story about the{nl}11th Dimension?",
    "status": "done",
    "notes": ""
   },
@@ -8016,7 +8016,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "さあさあ早く{nl}１１次元の話を聞かせてくれよ",
-   "en": "Come on, come on, hurry up and{nl}tell me about the 11th{nl}Dimension!",
+   "en": "Come on, come on, hurry up and{nl}tell me about the{nl}11th Dimension!",
    "status": "done",
    "notes": ""
   },
@@ -8090,7 +8090,7 @@
    "box": "dialogue",
    "speaker": "シン",
    "jp": "リアクターエッヂも{nl}けっきょく　どれがいいのか…{nl}なやむよな～",
-   "en": "And which Reactor Edge is the{nl}best one, anyway...? I{nl}dunno... I can't stop{nl}worrying about it...",
+   "en": "And which Reactor Edge is the{nl}best one, anyway...?{nl}I dunno... I can't stop worrying{nl}about it...",
    "status": "done",
    "notes": ""
   },
@@ -8122,7 +8122,7 @@
    "box": "dialogue",
    "speaker": "シン",
    "jp": "わがままだし　ジコチューだし{nl}ボクも　何度{nl}なやまされたことか…",
-   "en": "She's spoiled, and she only{nl}thinks of herself... I dunno{nl}how many times she's{nl}stressed me out...",
+   "en": "She's spoiled, and she only{nl}thinks of herself...{nl}I dunno how many times she's{nl}stressed me out...",
    "status": "done",
    "notes": ""
   },
@@ -8344,7 +8344,7 @@
    "box": "dialogue",
    "speaker": "シン",
    "jp": "なぐさめの言葉は{nl}かえってキズつけそうだし…{nl}なやむよな～",
-   "en": "What if I try to comfort him{nl}and only hurt him more...? I{nl}dunno... I can't stop{nl}worrying about it...",
+   "en": "What if I try to comfort him{nl}and only hurt him more...?{nl}I dunno... I can't stop worrying{nl}about it...",
    "status": "done",
    "notes": ""
   },
@@ -8513,7 +8513,7 @@
    "box": "dialogue",
    "speaker": "シン",
    "jp": "ケインを助けたくない{nl}わけじゃないんだ…{nl}わかってくれよ…",
-   "en": "It's not that I don't want to{nl}save Kane... Please{nl}understand...",
+   "en": "It's not that I don't want to{nl}save Kane...{nl}Please understand...",
    "status": "done",
    "notes": ""
   },
@@ -8777,7 +8777,7 @@
    "box": "dialogue",
    "speaker": "シン",
    "jp": "あいかわらず{nl}なやんでばかりの毎日だけど{nl}少しだけ前に進めた気がする{page}",
-   "en": "I still spend every day{nl}worrying, same as always, but{nl}I feel like I've moved{nl}forward a little.{page}",
+   "en": "I still spend every day{nl}worrying, same as always,{nl}but I feel like I've moved{nl}forward a little.{page}",
    "status": "done",
    "notes": ""
   },
@@ -9009,7 +9009,7 @@
    "box": "dialogue",
    "speaker": "オリガ",
    "jp": "ねえねえ　聞いた？{nl}あのカノンって子　部屋で{nl}何か作ってるらしいわよ{page}",
-   "en": "Hey, hey, have you{nl}heard? Rumor has it that{nl}Kanon girl is making{nl}something in her room.{page}",
+   "en": "Hey, hey, have you heard?{nl}That Kanon girl's making{nl}something in her room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -9210,7 +9210,7 @@
    "box": "dialogue",
    "speaker": "チャーリー",
    "jp": "このまま　地球は{nl}消えちまうのかな{nl}オレたちの思い出とともに",
-   "en": "Is Earth just gonna vanish like{nl}this? Along with all our{nl}memories...",
+   "en": "Is Earth just gonna vanish like{nl}this? Along with all{nl}our memories...",
    "status": "done",
    "notes": ""
   },
@@ -9231,7 +9231,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "オレたちが取りもどすよ{nl}チャーリーさんの{nl}思い出もいっしょに",
-   "en": "We'll take it back. And your{nl}memories along with it,{nl}Charlie-san.",
+   "en": "We'll take it back. And your{nl}memories along with{nl}it, Charlie-san.",
    "status": "done",
    "notes": ""
   },
@@ -9305,7 +9305,7 @@
    "box": "dialogue",
    "speaker": "チャーリー",
    "jp": "オレのアニキも　そうだった{nl}１５の時　とび出したまま{nl}それっきりさ…",
-   "en": "My big brother was the same.{nl}Ran off when he was{nl}fifteen, and that was the{nl}last of him...",
+   "en": "My big brother was the same.{nl}He ran off at fifteen, and{nl}that was the last of him...",
    "status": "done",
    "notes": ""
   },
@@ -9527,7 +9527,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "元素消失がすすむと{nl}どうなるんだろうね…{page}",
-   "en": "What will happen if element{nl}loss keeps on spreading, I{nl}wonder...?{page}",
+   "en": "What will happen if element{nl}loss keeps on spreading,{nl}I wonder...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -9580,7 +9580,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "人間が　自分勝手に{nl}生きてきたから　神さまが{nl}ばつを下したんだな…",
-   "en": "We humans have lived so{nl}selfishly that God has handed{nl}down a punishment, I{nl}suppose...",
+   "en": "We humans have lived so{nl}selfishly that God has handed{nl}down a punishment,{nl}I suppose...",
    "status": "done",
    "notes": ""
   },
@@ -9633,7 +9633,7 @@
    "box": "dialogue",
    "speaker": "チャーリー",
    "jp": "ぜいたくだよなあ{nl}帰れる場所があるってことは{nl}それだけで幸せなことなのに",
-   "en": "Some folks don't know how{nl}good they've got it. Just{nl}having a place to go home{nl}to is happiness enough.",
+   "en": "Some folks don't know how{nl}good they've got it.{nl}Just having a place to go home{nl}to is happiness enough.",
    "status": "done",
    "notes": ""
   },
@@ -9697,7 +9697,7 @@
    "box": "dialogue",
    "speaker": "チャーリー",
    "jp": "だが　いくら消しても{nl}なやみは　つきねえ…{nl}それが人生ってもんだ",
-   "en": "But wipe out all you want,{nl}there's always more trouble...{nl}That's life, kid.",
+   "en": "But wipe 'em out all you want,{nl}there's always more trouble...{nl}That's life, kid.",
    "status": "done",
    "notes": ""
   },
@@ -9908,7 +9908,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "君たちは　まだ子どもだけど{nl}地球の明日をたくされた{nl}エレメントハンターなんだ",
-   "en": "You may still be children,{nl}but you're Element{nl}Hunters. Earth's tomorrow{nl}is in your hands.",
+   "en": "You may still be children, but{nl}you're Element Hunters.{nl}Earth's tomorrow is in{nl}your hands.",
    "status": "done",
    "notes": ""
   },
@@ -10194,7 +10194,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "理想が大きいのはいいことだよ{nl}でも事実を受け止めなきゃ{nl}いけない時もあるんだ",
-   "en": "It's good to have big ideals.{nl}But there are times when{nl}you have to face the{nl}facts, too.",
+   "en": "It's good to have big ideals.{nl}But sometimes you have to{nl}face the facts, too.",
    "status": "done",
    "notes": ""
   },
@@ -10247,7 +10247,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "オレは　あきらめないよ{nl}この気持ちを　あいつ自身に{nl}ぶつけるまでは…！",
-   "en": "I'm not giving up! Not till I've{nl}told him how I feel,{nl}face-to-face...!",
+   "en": "I'm not giving up! Not till I've{nl}told him how I{nl}feel, face-to-face...!",
    "status": "done",
    "notes": ""
   },
@@ -10268,7 +10268,7 @@
    "box": "dialogue",
    "speaker": "チャーリー",
    "jp": "男はあきらめがカンジンだ{nl}そうやって　少しずつ{nl}人生を前に進んでいくんだ",
-   "en": "A man's gotta know when{nl}to give up, kid. That's how{nl}you move ahead in life,{nl}bit by bit.",
+   "en": "A man's gotta know when to{nl}give up, kid.{nl}That's how you move ahead in{nl}life, bit by bit.",
    "status": "done",
    "notes": ""
   },
@@ -10363,7 +10363,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "地球での元素消失が止まった…{nl}あの子は　自分と引きかえに{nl}地球をすくったんだよ{page}",
-   "en": "The element loss on Earth{nl}has stopped... That boy{nl}gave himself in exchange{nl}for Earth.{page}",
+   "en": "The element loss on Earth{nl}has stopped...{nl}That boy gave himself in{nl}exchange for Earth.{page}",
    "status": "done",
    "notes": ""
   },
@@ -10522,7 +10522,7 @@
    "box": "dialogue",
    "speaker": "オリガ",
    "jp": "ウワサにふりまわされるより{nl}自分の気持ちに{nl}すなおになろうと思ってね",
-   "en": "Rather than let rumors{nl}push me around, I thought{nl}I'd be honest about my{nl}own feelings.",
+   "en": "Rather than let rumors push{nl}me around,{nl}I thought I'd be honest about{nl}my own feelings.",
    "status": "done",
    "notes": ""
   },
@@ -10585,7 +10585,7 @@
    "box": "dialogue",
    "speaker": "オリガ",
    "jp": "帰ったら　１１次元の話{nl}ゆっくり聞かせてね{page}",
-   "en": "When you get back, sit down{nl}and tell me all about the 11th{nl}Dimension.{page}",
+   "en": "When you get back, sit down{nl}and tell me all about the{nl}11th Dimension.{page}",
    "status": "done",
    "notes": ""
   },
@@ -10659,7 +10659,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "ケインの命も大切だが{nl}君の帰りを待ってる人が{nl}いることも　おぼえててくれ",
-   "en": "Kane's life is precious. But{nl}please remember there are{nl}people waiting for you to{nl}come back, too.",
+   "en": "Kane's life is precious.{nl}But please remember there are{nl}people waiting for you to come{nl}back, too.",
    "status": "done",
    "notes": ""
   },
@@ -10722,7 +10722,7 @@
    "box": "dialogue",
    "speaker": "チャーリー",
    "jp": "いいか　大の大人が{nl}てめえのワガママに{nl}つきあってやってるんだ{page}",
-   "en": "Listen up, pal. You've got{nl}full-grown adults here going{nl}along with your selfish{nl}little whim.{page}",
+   "en": "Listen up, pal.{nl}You've got full-grown adults{nl}here going along with your{nl}selfish little whim.{page}",
    "status": "done",
    "notes": ""
   },
@@ -10944,7 +10944,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "もちろん　人の命をはじめ{nl}すべてを元通りには{nl}できないけど…{page}",
-   "en": "Of course, we can't put{nl}everything back the way it{nl}was. Least of all the lives{nl}that were lost...{page}",
+   "en": "Of course, we can't put{nl}everything back the way{nl}it was.{nl}Least of all the lives that{nl}were lost...{page}",
    "status": "done",
    "notes": ""
   },
@@ -10997,7 +10997,7 @@
    "box": "dialogue",
    "speaker": "レベント",
    "jp": "まだまだ　うばわれた元素が{nl}たくさんのこってるんだ{nl}これからも　がんばってくれ",
-   "en": "There are still plenty of{nl}stolen elements left out{nl}there. Please keep up the{nl}good work.",
+   "en": "There are still plenty{nl}of stolen elements left{nl}out there.{nl}Please keep up the good work.",
    "status": "done",
    "notes": ""
   },
@@ -11050,7 +11050,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "チャーリーさん{nl}ミュージシャンめざしてたの？",
-   "en": "You wanted to be a musician,{nl}Charlie-san?",
+   "en": "You wanted to be a{nl}musician, Charlie-san?",
    "status": "done",
    "notes": ""
   },
@@ -11260,7 +11260,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "研究のジャマしないでね{nl}いろいろあったせいで{nl}おくれ気味なんだから",
-   "en": "Don't bother me while I'm{nl}researching, okay? After{nl}everything that's happened,{nl}I'm running behind.",
+   "en": "Don't bother me while I'm{nl}researching, okay?{nl}After everything that's{nl}happened, I'm running behind.",
    "status": "done",
    "notes": ""
   },
@@ -11281,7 +11281,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "何か　手つだおうか？",
-   "en": "Want me to help with{nl}something?",
+   "en": "Want me to help{nl}with something?",
    "status": "done",
    "notes": ""
   },
@@ -11323,7 +11323,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "おたがいに自分のできることを{nl}がんばること{nl}それが地球を再生する近道よ",
-   "en": "When we each give our best at{nl}what we can do, that's the{nl}shortcut to restoring{nl}Earth, you know.",
+   "en": "When we each give our best at{nl}what we can do,{nl}that's the shortcut to{nl}restoring Earth, you know.",
    "status": "done",
    "notes": ""
   },
@@ -12021,7 +12021,7 @@
    "box": "dialogue",
    "speaker": "フィフス",
    "jp": "わたしを　作りかえてまで{nl}行くのですから　それなりに{nl}がんばってください",
-   "en": "You are going so far as to{nl}have me rebuilt for this{nl}trip. Please make a{nl}reasonable effort.",
+   "en": "You are going so far as to{nl}have me rebuilt for this trip.{nl}Please make a{nl}reasonable effort.",
    "status": "done",
    "notes": ""
   },
@@ -12126,7 +12126,7 @@
    "box": "dialogue",
    "speaker": "カノン",
    "jp": "とりあえず　司令官のところに{nl}行ってみましょ",
-   "en": "Let's just go and see the{nl}Commander.",
+   "en": "Let's just go and see{nl}the Commander.",
    "status": "done",
    "notes": ""
   },
@@ -12221,7 +12221,7 @@
    "box": "dialogue",
    "speaker": "フィフス",
    "jp": "司令官によばれたのに{nl}こんなところで{nl}油を売ってていいのですか？",
-   "en": "The Commander has called{nl}for you. Is it all right to{nl}be wasting time in a place{nl}like this?",
+   "en": "The Commander has called{nl}for you.{nl}Is it all right to be wasting{nl}time in a place like this?",
    "status": "done",
    "notes": ""
   },
@@ -12242,7 +12242,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "べつに油を売ってるわけじゃ{nl}ないけど…",
-   "en": "It's not like I'm wasting time or{nl}anything...",
+   "en": "It's not like I'm wasting time{nl}or anything...",
    "status": "done",
    "notes": ""
   },
@@ -12515,7 +12515,7 @@
    "box": "dialogue",
    "speaker": "ルカ",
    "jp": "ボクは　ふたごの弟　ルカ{nl}暑苦しい兄ともども{nl}よろしくおねがいします",
-   "en": "I'm Luca, the younger of the{nl}twins. I hope you'll put up with{nl}both me and my overly{nl}intense brother.",
+   "en": "I'm Luca, the younger of{nl}the twins.{nl}I hope you'll put up with{nl}both me and my overly{nl}intense brother.",
    "status": "done",
    "notes": ""
   },
@@ -12683,7 +12683,7 @@
    "box": "dialogue",
    "speaker": "ダリオ",
    "jp": "オレは　小学５年のときに{nl}開き直ることを　おぼえたが{nl}ふつうのヤツはツラいはずだ",
-   "en": "Me, I learned to quit carin'{nl}back in fifth grade, but{nl}it's gotta be rough on a{nl}normal guy!",
+   "en": "Me, I learned to quit carin'{nl}back in fifth grade,{nl}but it's gotta be rough on a{nl}normal guy!",
    "status": "done",
    "notes": ""
   },
@@ -12809,7 +12809,7 @@
    "box": "dialogue",
    "speaker": "ルカ",
    "jp": "ときどき　兄さんの{nl}気楽なセイカクが{nl}うらやましくなるよ",
-   "en": "Sometimes I find myself{nl}envying my brother's carefree{nl}personality.",
+   "en": "Sometimes I find myself{nl}envying my brother's{nl}carefree personality.",
    "status": "done",
    "notes": ""
   },
@@ -12914,7 +12914,7 @@
    "box": "dialogue",
    "speaker": "ダリオ",
    "jp": "役に立てないまま{nl}みんなのやっかいになる方が{nl}ずっと　つらいだろ",
-   "en": "Bein' no use to anybody{nl}and just draggin'{nl}everybody down... That'd{nl}hurt way worse.",
+   "en": "Bein' no use to anybody{nl}and just draggin'{nl}everybody down...{nl}That'd hurt way worse.",
    "status": "done",
    "notes": ""
   },
@@ -13167,7 +13167,7 @@
    "box": "dialogue",
    "speaker": "ダリオ",
    "jp": "お前に力をかすかどうかは{nl}これからのお前を見て決める…{nl}それでいいな！",
-   "en": "I'm gonna watch what ya do{nl}from here, and then I'll{nl}decide if I'm lendin' ya a{nl}hand... Got that!?",
+   "en": "I'm gonna watch what ya do{nl}from here, and then I'll decide{nl}if I'm lendin' ya a hand...{nl}Got that!?",
    "status": "done",
    "notes": ""
   },
@@ -13959,7 +13959,7 @@
    "box": "dialogue",
    "speaker": "ルカ",
    "jp": "兄さんの気合いが{nl}空回りしないように{nl}ボクはマイペースにいきます",
-   "en": "I'll go at my own pace, so{nl}that my brother's{nl}enthusiasm doesn't just{nl}spin its wheels.",
+   "en": "I'll go at my own pace,{nl}so that my brother's{nl}enthusiasm doesn't just spin{nl}its wheels.",
    "status": "done",
    "notes": ""
   },
@@ -14234,7 +14234,7 @@
    "box": "dialogue",
    "speaker": "ユア",
    "jp": "はよ　助けに行かな{nl}思いつめたオトメは{nl}何しでかすか　わからんで",
-   "en": "Best get goin' an' help her.{nl}When a maiden's been broodin'{nl}that hard, there ain't no{nl}tellin' what she'll do.",
+   "en": "Best get goin' an' help her.{nl}When a maiden's been broodin'{nl}that hard, there ain't no tellin'{nl}what she'll do.",
    "status": "done",
    "notes": ""
   },
@@ -14276,7 +14276,7 @@
    "box": "dialogue",
    "speaker": "ユア",
    "jp": "はよ　助けに行かな{nl}思いつめたオトメは{nl}何しでかすか　わからんで",
-   "en": "Best get goin' an' help her.{nl}When a maiden's been broodin'{nl}that hard, there ain't no{nl}tellin' what she'll do.",
+   "en": "Best get goin' an' help her.{nl}When a maiden's been broodin'{nl}that hard, there ain't no tellin'{nl}what she'll do.",
    "status": "done",
    "notes": ""
   },
@@ -14455,7 +14455,7 @@
    "box": "dialogue",
    "speaker": "ユア",
    "jp": "道草　食いすぎて{nl}おなか　こわして{nl}のたうち回っとるんちゃうか",
-   "en": "Maybe he ate one loaf too{nl}many, got a bellyache, an'{nl}now he's rollin' around on{nl}the ground.",
+   "en": "Maybe he ate one loaf too{nl}many, got a bellyache,{nl}an' now he's rollin' around on{nl}the ground.",
    "status": "done",
    "notes": ""
   },
@@ -14687,7 +14687,7 @@
    "box": "dialogue",
    "speaker": "ユア",
    "jp": "ネガアースで{nl}次元フィルター・ローブが{nl}切れんかっただけでも{page}",
-   "en": "Just the fact his{nl}Dimension Filter Lobe{nl}didn't give out while he was{nl}on Nega Earth...{page}",
+   "en": "Just the fact his Dimension{nl}Filter Lobe held out while{nl}he was on Nega Earth...{page}",
    "status": "done",
    "notes": ""
   },
@@ -15068,7 +15068,7 @@
    "box": "dialogue",
    "speaker": "ココネ",
    "jp": "みんなが　わかってくれて{nl}よかったね",
-   "en": "I'm so glad everyone{nl}understood.",
+   "en": "I'm so glad{nl}everyone understood.",
    "status": "done",
    "notes": ""
   },
@@ -15574,7 +15574,7 @@
    "box": "dialogue",
    "speaker": "ユア",
    "jp": "ええやん　そのツッコミ！{nl}あんた　相方{nl}してくれへんかな？",
-   "en": "Now that's a great{nl}straight-man line! Say,{nl}how's about bein' my{nl}comedy partner?",
+   "en": "Now that's a great{nl}straight-man line!{nl}Say, how's about bein' my{nl}comedy partner?",
    "status": "done",
    "notes": ""
   },
@@ -15595,7 +15595,7 @@
    "box": "dialogue",
    "speaker": "ユア",
    "jp": "うちは　わらいで{nl}地球を再生するんや！！",
-   "en": "I'm gonna restore Earth with{nl}laughter!!",
+   "en": "I'm gonna restore Earth{nl}with laughter!!",
    "status": "done",
    "notes": ""
   },
@@ -16699,7 +16699,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ＨＰボールの右上に{nl}なにかマークがでてたら{nl}じょうたいいじょうの合図よ",
-   "en": "If a mark shows up at the top{nl}right of the HP Ball, that's{nl}the sign you've got a{nl}status effect.",
+   "en": "If a mark shows up at the top{nl}right of the HP Ball,{nl}that's the sign you've got a{nl}status effect.",
    "status": "done",
    "notes": ""
   },
@@ -16953,7 +16953,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "そこから　右にのびている{nl}ゲージがなくなると{nl}変身かいじょになるの{page}",
-   "en": "There's a gauge stretching to{nl}the right of it. When that runs{nl}out, your transformation{nl}wears off.{page}",
+   "en": "There's a gauge stretching to{nl}the right of it.{nl}When that runs out, your{nl}transformation wears off.{page}",
    "status": "done",
    "notes": ""
   },
@@ -17006,7 +17006,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "変身のせつめいは{nl}これでおしまいよ{page}",
-   "en": "And that's all there is to{nl}transforming!{page}",
+   "en": "And that's all there is{nl}to transforming!{page}",
    "status": "done",
    "notes": ""
   },
@@ -17610,7 +17610,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "変身した時に{nl}ついかアビリティがもう１つ{nl}自分の力として身につくの{page}",
-   "en": "...you'll gain one extra Ability{nl}as your own power when you{nl}transform!{page}",
+   "en": "...you'll gain one extra Ability{nl}as your own power when{nl}you transform!{page}",
    "status": "done",
    "notes": ""
   },
@@ -17779,7 +17779,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "エレバイルの元素が{nl}２コいじょうあるときに{nl}変身すると{page}",
-   "en": "When you transform with two{nl}or more elements in your{nl}Elebile...{page}",
+   "en": "When you transform with two{nl}or more elements in{nl}your Elebile...{page}",
    "status": "done",
    "notes": ""
   },
@@ -17790,7 +17790,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ときどき強さがアップしたり{nl}変身時間がアップする{nl}ことがあるの",
-   "en": "...sometimes you'll get{nl}stronger, or your{nl}transformation will{nl}last longer.",
+   "en": "...sometimes you'll{nl}get stronger,{nl}or your transformation will{nl}last longer.",
    "status": "done",
    "notes": ""
   },
@@ -17843,7 +17843,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "同じ元素か　同じゾクセイの{nl}元素を　２コか３コそろえた時{nl}なんかになるのよ{page}",
-   "en": "It happens at times like when{nl}you line up two or three of the{nl}same element, or elements{nl}of the same attribute.{page}",
+   "en": "It happens at times like when{nl}you line up two or three of the{nl}same element,{nl}or elements of the{nl}same attribute.{page}",
    "status": "done",
    "notes": ""
   },
@@ -17865,7 +17865,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "決まった元素の組み合わせで{nl}変身すると　もっと強く{nl}なることがあるのよ！",
-   "en": "...if you transform with{nl}certain combinations of{nl}elements, you can get{nl}even stronger!",
+   "en": "...if you transform with{nl}certain combinations of{nl}elements,{nl}you can get even stronger!",
    "status": "done",
    "notes": ""
   },
@@ -18023,7 +18023,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "あ　{col12}Ａボタン{/col}と{col12}Ｘボタン{/col}を{nl}同時におすとできるやつね{nl}これはわかってるよね？",
-   "en": "Oh, that's what you do by{nl}pressing the {col12}A Button{/col} and the{nl}{col12}X Button{/col} together. You{nl}know that, right?",
+   "en": "Oh, that's what you do by{nl}pressing the {col12}A Button{/col} and the{nl}{col12}X Button{/col} together.{nl}You know that, right?",
    "status": "done",
    "notes": ""
   },
@@ -19917,7 +19917,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ＱＥＸにふっとばされた時は{nl}うまく{col12}Ｂボタン{/col}をおすと{nl}地面に落ちないですむのよ",
-   "en": "When a QEX sends you{nl}flying, press the {col12}B Button{/col}{nl}just right, and you won't{nl}hit the ground!",
+   "en": "When a QEX sends you flying,{nl}press the {col12}B Button{/col} just right{nl}to avoid hitting the ground!",
    "status": "done",
    "notes": ""
   },
@@ -20393,7 +20393,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "地面にもぐるＱＥＸについてよ{page}",
-   "en": "It's about QEX that burrow{nl}underground.{page}",
+   "en": "It's about QEX that{nl}burrow underground.{page}",
    "status": "done",
    "notes": ""
   },
@@ -20404,7 +20404,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "もぐっている時は{nl}こうげきが　できないから{nl}出てくる時をねらって！",
-   "en": "You can't attack them{nl}while they're{nl}underground, so go for{nl}them when they come out!",
+   "en": "You can't attack them while{nl}they're underground,{nl}so go for them when they{nl}come out!",
    "status": "done",
    "notes": ""
   },
@@ -20744,7 +20744,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "これは　集めた元素で{nl}新しいアームズを作ることが{nl}できるの{page}",
-   "en": "This lets you make new Arms{nl}from the elements you've{nl}collected.{page}",
+   "en": "This lets you make new Arms{nl}from the elements{nl}you've collected.{page}",
    "status": "done",
    "notes": ""
   },
@@ -20872,7 +20872,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ミッションに持っていきたい{nl}元素があれば　ここでそうび{nl}していくことができるのよ",
-   "en": "If there are elements you{nl}want to take on a mission,{nl}you can equip them here{nl}before you go.",
+   "en": "If there are elements you want{nl}to take on a mission,{nl}you can equip them here{nl}before you go.",
    "status": "done",
    "notes": ""
   },
@@ -20925,7 +20925,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "チームミッションの時に{nl}ともだちにあげたい　元素や{nl}アームズを出し入れできるの",
-   "en": "On Team Missions, you can{nl}use it to put in and take{nl}out elements and Arms for{nl}your friends.",
+   "en": "On Team Missions,{nl}you can use it to put in and{nl}take out elements and Arms{nl}for your friends.",
    "status": "done",
    "notes": ""
   },
@@ -20988,7 +20988,7 @@
    "box": "dialogue",
    "speaker": "{player}",
    "jp": "ハカセは　めざしてないから",
-   "en": "Hey, I'm not trying to be a{nl}professor!",
+   "en": "Hey, I'm not trying to be{nl}a professor!",
    "status": "done",
    "notes": ""
   },
@@ -21306,7 +21306,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "チームミッションは{nl}チームメイトといっしょに{nl}さんかするミッションね{page}",
-   "en": "Team Missions are missions you{nl}join together with your{nl}teammates.{page}",
+   "en": "Team Missions are missions you{nl}join together with{nl}your teammates.{page}",
    "status": "done",
    "notes": ""
   },
@@ -22017,7 +22017,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "エレメントビューアーは{nl}かいしゅうした元素を{nl}かくにんできるの{page}",
-   "en": "The Element Viewer lets you{nl}check the elements you've{nl}collected.{page}",
+   "en": "The Element Viewer lets you{nl}check the elements{nl}you've collected.{page}",
    "status": "done",
    "notes": ""
   },
@@ -22612,7 +22612,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "｛緑：ＬやＲボタン｝でカメラを回転{nl}これでＱＥＸなんかの　いちを{nl}かくにんできるよ",
-   "en": "Turn the camera with the L or{nl}R Button. That lets you check{nl}where the QEX and other{nl}things are.",
+   "en": "Turn the camera with the L or{nl}R Button.{nl}That lets you check where the{nl}QEX and other things are.",
    "status": "done",
    "notes": ""
   },
@@ -22736,7 +22736,7 @@
    "group": 956,
    "box": "talk_ui",
    "jp": "集めた元素を使って{nl}アームズを作るシステムを{nl}立ち上げます{prompt}",
-   "en": "This will start the system for making{nl}Arms from the elements you have{nl}collected.{prompt}",
+   "en": "This will start the system for making{nl}Arms from the elements you{nl}have collected.{prompt}",
    "status": "done",
    "notes": ""
   },
@@ -22756,7 +22756,7 @@
    "group": 957,
    "box": "talk_ui",
    "jp": "新しいシステム{nl}「アームズの強化」が{nl}できるようになりました{page}",
-   "en": "A new system, \"Arms Upgrade\", is now{nl}available.{page}",
+   "en": "A new system, \"Arms Upgrade\", is{nl}now available.{page}",
    "status": "done",
    "notes": ""
   },
@@ -22926,7 +22926,7 @@
    "group": 969,
    "box": "talk_ui",
    "jp": "あなたのヘアスタイルを{nl}かえることができます{nl}ヘアスタイルをかえますか？",
-   "en": "You can change your hairstyle.{nl}Would you like to change your{nl}hairstyle?",
+   "en": "You can change your hairstyle.{nl}Would you like to change{nl}your hairstyle?",
    "status": "done",
    "notes": ""
   },

@@ -38,5 +38,11 @@ groups). `tools/translate_check.py` fails while a name below is in no group and 
 | logo_BK, titleBG_multi, Prt_title, bg_rogo, title_downOBJ (logo part) | エレメントハンター logo | title | kept: D5, D9, no official English game logo; the art already carries "ELEMENTHUNTERS" |
 | Prt_title, Prt_titleOBJ | ©バンダイナムコゲームス | copyright line | kept: legal line, D13 |
 
+Never loaded (no code holds their file numbers, and no route in phase 8 opened them; redrawn all the same):
+`mode_selectOBJ`, `game_info`, `keyconfig.CNSC`, `labo_down_bg02.CNSC`. Every other redrawn picture was opened in a
+phase-8 run and read in English (`tools/phase8_check.py` compares the file log with the list of changed pictures).
+Files are opened by number at `0x0214D5C4` (r2 = NitroFS file number): `textlog.lua` logs it as `FILE n`, and its
+`FILESWAP` opens another picture in its place (area cards, boss scans, tutorial backgrounds: `PICTURES` in `qa_tour.py`).
+
 No Japanese seen: the other 39 EH_TUT_EV_* pictures (gameplay shots and element charts with symbols only; checked by
 eye in phase 7), op*, ed*, combine_button_*, area maps, staff_roll_BG, EDcopyright, name_entry*, periodic_table*.

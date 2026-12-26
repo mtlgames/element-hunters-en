@@ -1426,9 +1426,9 @@
    "group": 10,
    "box": "menu_unit",
    "jp": "回",
-   "en": "times",
+   "en": " ",
    "status": "done",
-   "notes": ""
+   "notes": "blank: the count ends where a 12 px unit starts, and 'Arms Made 3' needs no counter word"
   },
   {
    "id": "MessMenu:141",
@@ -1436,9 +1436,9 @@
    "group": 10,
    "box": "menu_unit",
    "jp": "体",
-   "en": "QEX",
+   "en": " ",
    "status": "done",
-   "notes": ""
+   "notes": "blank: see MessMenu:140; the label already says Boss QEX"
   },
   {
    "id": "MessMenu:142",

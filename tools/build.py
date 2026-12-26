@@ -8,11 +8,14 @@ Checks rom.sha1 before reading the dump.
 import argparse
 import hashlib
 import json
+import os
+import struct
 import sys
 import time
 from pathlib import Path
 
 import ndspy.rom
+from ndspy import _lzCommon
 
 from check_rom import ROOT, check as check_rom
 import mess
@@ -20,6 +23,31 @@ import ndsrom
 
 ORIG_ROM = ROOT / "rom" / "Element Hunters (Japan).nds"
 OUT_ROM = ROOT / "build" / "element-hunters_en.nds"
+# the game's own numbers for the text files (arm9 table 0x0217A8F0)
+FILE_NO = {n: i for i, n in enumerate(("MessDeBug", "MessMenu", "MessMode", "MessEvent", "MessScenario", "MessTalk",
+                                       "MissionTxt", "MessName", "MessInfo", "MessOPED"), 1)}
+
+
+def cache_compression(folder=ROOT / "work" / "cache" / "lz"):
+    """Keep every LZ result on disk, named by the hash of its input: half the build time is compressing the same data."""
+    compress = _lzCommon.compress
+
+    def cached(data, *args):
+        path = folder / hashlib.sha1(repr(args).encode() + data).hexdigest()
+        try:
+            raw = path.read_bytes()
+            return raw[8:], *struct.unpack_from("<2I", raw)
+        except (FileNotFoundError, struct.error):
+            out, plain, packed = compress(data, *args)
+            folder.mkdir(parents=True, exist_ok=True)
+            tmp = path.with_suffix(f".{os.getpid()}")  # builds may run side by side: never leave half a file under the name
+            tmp.write_bytes(struct.pack("<2I", plain, packed) + out)
+            tmp.replace(path)
+            return out, plain, packed
+    _lzCommon.compress = cached
+
+
+cache_compression()
 
 
 def iter_files(folder, prefix=""):
@@ -35,7 +63,7 @@ def entries():
 
 
 def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
-    """texts = {id: tagged text}; None = the identity build (no text, font or code change)."""
+    """texts = {id: tagged text, or the list of its pages (mess.pages)}; None = the identity build (no text, font or code change)."""
     if verify_rom:
         check_rom()
     orig = Path(orig_path).read_bytes()
@@ -47,7 +75,7 @@ def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
             for i in range(len(strings)):
                 text = left.pop(f"{Path(path).stem}:{i}", None)
                 if text is not None:
-                    strings[i] = mess.encode(text)
+                    strings[i] = b"".join(map(mess.encode, text if isinstance(text, list) else [text]))
             rom.files[fid] = bytearray(mess.pack(strings, groups))
     if left:
         raise KeyError(f"no such string id: {', '.join(left)}")
@@ -65,6 +93,14 @@ def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
     return data
 
 
+def write_tables(rows, texts):
+    """For the coverage and re-tour gates: strings.tsv (id, the number textlog.lua logs) and text.tsv (id, group, jp, en)."""
+    ids = [f'{e["id"]}\t{(FILE_NO[e["id"].split(":")[0]] << 16) + e["idx"]:X}\n' for e in rows if e["status"] != "data"]
+    (OUT_ROM.parent / "strings.tsv").write_text("".join(ids), "utf-8", newline="\n")
+    lines = ["\t".join((e["id"], e["box"], e["jp"], texts.get(e["id"], ""))) + "\n" for e in rows]
+    (OUT_ROM.parent / "text.tsv").write_text("id\tgroup\tjp\ten\n" + "".join(lines), "utf-8", newline="\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=OUT_ROM, type=Path, help="output .nds path")
@@ -79,8 +115,12 @@ def main():
         import marker
         texts = {e["id"]: marker.text(e) for e in rows if e["status"] != "data"} | texts
     texts |= dict(q.split("=", 1) for q in args.qa)
-    data = build(args.out, args.orig, verify_rom=True, texts=texts)
+    dialogue = {e["id"] for e in rows if e["box"] == "dialogue"}
+    data = build(args.out, args.orig, verify_rom=True,
+                 texts={i: mess.pages(t) if i in dialogue else t for i, t in texts.items()})
     sha1 = hashlib.sha1(data).hexdigest()
+    if args.out == OUT_ROM:
+        write_tables(rows, texts)
     print(f"built {args.out} ({len(data)} bytes, sha1 {sha1}) in {time.monotonic() - t0:.2f}s")
     return 0
 

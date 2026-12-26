@@ -243,7 +243,7 @@
    "group": 12,
    "box": "event_prompt",
    "jp": "あなたがリーダーとなり{nl}チームメイトといっしょに{nl}ミッションを受けることができます",
-   "en": "You can become the leader and{nl}accept a mission together with your{nl}teammates.",
+   "en": "You can become the leader and{nl}accept a mission together with{nl}your teammates.",
    "status": "done",
    "notes": ""
   },
@@ -573,7 +573,7 @@
    "group": 36,
    "box": "event_label",
    "jp": "BQEX「",
-   "en": "BQEX \"",
+   "en": "BQEX:",
    "status": "done",
    "notes": ""
   },
@@ -583,9 +583,9 @@
    "group": 36,
    "box": "event_label",
    "jp": "」",
-   "en": "\"",
+   "en": " ",
    "status": "done",
-   "notes": ""
+   "notes": "blank: the label is \"BQEX: name\", the quotes sat at uneven gaps"
   },
   {
    "id": "MessEvent:50",
@@ -593,7 +593,7 @@
    "group": 36,
    "box": "event_label",
    "jp": "メイン元素「",
-   "en": "Main Element \"",
+   "en": "Main Element:",
    "status": "done",
    "notes": ""
   },
@@ -603,9 +603,9 @@
    "group": 36,
    "box": "event_label",
    "jp": "」",
-   "en": "\"",
+   "en": " ",
    "status": "done",
-   "notes": ""
+   "notes": "blank: as MessEvent:49"
   },
   {
    "id": "MessEvent:52",
@@ -623,7 +623,7 @@
    "group": 37,
    "box": "event_label",
    "jp": "「",
-   "en": "\"",
+   "en": ":",
    "status": "done",
    "notes": ""
   },
@@ -633,7 +633,7 @@
    "group": 37,
    "box": "event_label",
    "jp": "」×",
-   "en": "\"×",
+   "en": " ×",
    "status": "done",
    "notes": ""
   },
@@ -653,9 +653,9 @@
    "group": 39,
    "box": "event_label",
    "jp": "「",
-   "en": "\"",
+   "en": " ",
    "status": "done",
-   "notes": ""
+   "notes": "blank: as MessEvent:49"
   },
   {
    "id": "MessEvent:57",
@@ -663,7 +663,7 @@
    "group": 39,
    "box": "event_label",
    "jp": "」元素",
-   "en": "\" Element",
+   "en": "  Element",
    "status": "done",
    "notes": ""
   },

@@ -839,7 +839,7 @@
    "group": 15,
    "box": "mode",
    "jp": "{num}コ目にセットする元素を{nl}えらんでください{nl}{nl}セットする元素のじゅんばんは{nl}元素をキュウシュウする時と同じです",
-   "en": "Choose the element to set in slot{nl}{num}.{nl}{nl}Elements are set in the same order as{nl}when you absorb them.",
+   "en": "Choose the element for slot {num}.{nl}{nl}Elements are set in the same order as{nl}when you absorb them.",
    "status": "done",
    "notes": ""
   },
@@ -1079,7 +1079,7 @@
    "group": 19,
    "box": "mode",
    "jp": "分",
-   "en": "minutes",
+   "en": " minutes",
    "status": "done",
    "notes": ""
   },
@@ -1099,9 +1099,9 @@
    "group": 20,
    "box": "mode",
    "jp": "回",
-   "en": "times",
+   "en": " ",
    "status": "done",
-   "notes": ""
+   "notes": "blank: see MessMenu:140, the count is drawn where the unit would start; 'Times Cleared 3' needs none"
   },
   {
    "id": "MessMode:102",
@@ -1829,8 +1829,8 @@
    "group": 48,
    "box": "name_entry_grid",
    "jp": "１２３４５６７８９０「",
-   "en": "",
-   "status": "data",
+   "en": "１２３４５６７８９０！",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1839,8 +1839,8 @@
    "group": 48,
    "box": "name_entry_grid",
    "jp": "ａｂｃｄｅｆｇｈｉｊ」",
-   "en": "",
-   "status": "data",
+   "en": "ａｂｃｄｅｆｇｈｉｊ？",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1879,8 +1879,8 @@
    "group": 49,
    "box": "name_entry_grid",
    "jp": "１２３４５６７８９０「",
-   "en": "",
-   "status": "data",
+   "en": "１２３４５６７８９０！",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1889,8 +1889,8 @@
    "group": 49,
    "box": "name_entry_grid",
    "jp": "ＡＢＣＤＥＦＧＨＩＪ」",
-   "en": "",
-   "status": "data",
+   "en": "ＡＢＣＤＥＦＧＨＩＪ？",
+   "status": "done",
    "notes": "name-entry-grid"
   },
   {
@@ -1929,7 +1929,7 @@
    "group": 50,
    "box": "mode",
    "jp": "一字消す",
-   "en": "Delete",
+   "en": "  Delete",
    "status": "done",
    "notes": ""
   },
@@ -1939,7 +1939,7 @@
    "group": 51,
    "box": "mode",
    "jp": "スペース",
-   "en": "Space",
+   "en": "  Space",
    "status": "done",
    "notes": ""
   },
@@ -1979,7 +1979,7 @@
    "group": 55,
    "box": "mode",
    "jp": "ａ/１",
-   "en": "a/1",
+   "en": " a/1",
    "status": "done",
    "notes": ""
   },
@@ -1989,7 +1989,7 @@
    "group": 56,
    "box": "mode",
    "jp": "Ａ/１",
-   "en": "A/1",
+   "en": " A/1",
    "status": "done",
    "notes": ""
   },

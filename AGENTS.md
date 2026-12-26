@@ -13,6 +13,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Text:     `python -X utf8 tools/batches.py lint|fit|fix|chapters` (fixes only through `fix FILE`); reviews: `tools/review.py`
 - Graphics: `python -X utf8 tools/gfx.py draw GROUP` (rows in `gfx/<group>.tsv`; before/after in `gfx/out/`)
 - Phase 6:  `python -X utf8 tools/translate_check.py` (lint, widths, story verdicts, graphics)
+- QA tour:  `python -X utf8 tools/debug/qa_tour.py [GLOB..] [--jp] [--check] [--list]` (sheets in `work/qa/phase8/tour`; redoes only stale ones); menus: `tools/debug/menus.txt`, `lists.py`
+- Phase 8:  `python -X utf8 tools/phase8_check.py` (build, smoke, tests, tour, verdicts, string and picture coverage)
 - States:   `python -X utf8 tools/debug/regen.py [--resume]` (every scene; `gen_scenes.py` rewrites the list)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

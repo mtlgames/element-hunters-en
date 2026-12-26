@@ -24,7 +24,7 @@ spellings and stub lines: judge translation quality. Return the report as your f
 - `{nl}` sits where the box is full, not where the Japanese breaks. Honorifics (-san, -kun, -chan) stay by ruling.
 - `MessMode:164-173` are the name-entry keys, not text: the kana pages became Latin letters (164-168, tab `Aa`) and digits
   and symbols (169-173, tab `1/#`). Judge only whether tabs `MessMode:187-190` match their pages.
-- Creature names and `Arms` (plural form for one weapon too) are rulings. ☆ ♪ ⌒ at a line's end in the credits are cues.
+- Creature names and `Arms` (plural form for one weapon too) are rulings. ☆ ♪ at a line's end in the credits are cues; ⌒ is the kanji 寛.
 - Kanji readings in brackets (元素（げんそ）) are dropped on purpose. The credits' name readings can't be checked: skip them.
 
 ## Report

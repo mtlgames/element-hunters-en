@@ -1,0 +1,9 @@
+# Texts the original centres, measured by tools/phase8_check.py on work/qa/phase8/cover/<run>/final.png with inkbox.py.
+# run	x,y,w,h inside the box (right of the button's icon)	text colour R,G,B	what
+box_storage	71,238,42,18	214,222,206	No button
+box_storage	158,238,43,18	214,222,206	Yes button
+box_report	115,238,37,18	189,189,189	OK button
+cold_title	62,290,132,20	255,255,33	New Game
+cold_title	62,316,131,18	0,0,66	Element Code
+box_code	56,346,54,20	214,222,206	Delete 1
+box_code	151,346,54,20	214,222,206	OK (element code)

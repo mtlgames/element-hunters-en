@@ -97,47 +97,47 @@ scan_boss03_c	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss03_c	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss03_c	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss03_c	4	2,4,36,16		lc8	13	-	row	l
-scan_boss03_c	4	2,4,37,8	Daimyo	lc8	13	-	keep	l
+scan_boss03_c	4	2,4,37,8	Daimyo-	lc8	13	-	keep	l
 scan_boss03_c	4	2,12,37,8	abu	lc8	13	-	keep	l
 scan_boss06	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss06	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss06	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss06	4	2,4,36,16		lc8	13	-	row	l
-scan_boss06	4	2,4,37,8	Nibino	lc8	13	-	keep	l
+scan_boss06	4	2,4,37,8	Nibino-	lc8	13	-	keep	l
 scan_boss06	4	2,12,37,8	kami	lc8	13	-	keep	l
 scan_boss07	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss07	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss07	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss07	4	2,4,36,16		lc8	13	-	row	l
-scan_boss07	4	2,4,37,8	Fuyuno	lc8	13	-	keep	l
+scan_boss07	4	2,4,37,8	Fuyuno-	lc8	13	-	keep	l
 scan_boss07	4	2,13,37,8	ryu	lc8	13	-	keep	l
 scan_boss07_c	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss07_c	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss07_c	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss07_c	4	2,4,36,16		lc8	13	-	row	l
-scan_boss07_c	4	2,4,37,8	Fuyuno	lc8	13	-	keep	l
+scan_boss07_c	4	2,4,37,8	Fuyuno-	lc8	13	-	keep	l
 scan_boss07_c	4	2,12,37,8	ryujin	lc8	13	-	keep	l
 scan_boss09	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss09	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss09	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss09	4	2,4,36,16		lc8	13	-	row	l
-scan_boss09	4	2,4,37,8	Jigenno	lc8	13	-	keep	l
-scan_boss09	4	2,13,37,8	ryu	lc8	13	-	keep	l
+scan_boss09	4	2,4,37,8	Jigen-	lc8	13	-	keep	l
+scan_boss09	4	2,13,37,8	noryu	lc8	13	-	keep	l
 scan_boss10	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss10	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss10	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss10	4	2,4,36,16		lc8	13	-	row	l
-scan_boss10	4	2,4,37,8	Okazeno	lc8	13	-	keep	l
-scan_boss10	4	2,13,37,8	ryu	lc8	13	-	keep	l
+scan_boss10	4	2,4,37,8	Okaze-	lc8	13	-	keep	l
+scan_boss10	4	2,13,37,8	noryu	lc8	13	-	keep	l
 scan_boss13	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss13	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss13	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss13	4	2,4,36,16		lc8	13	-	row	l
-scan_boss13	4	2,4,37,8	Musha	lc8	13	-	keep	l
+scan_boss13	4	2,4,37,8	Musha-	lc8	13	-	keep	l
 scan_boss13	4	2,12,37,8	buka	lc8	13	-	keep	l
 scan_boss13_c	4	1,23,36,29	4:1,17,36,29	paste	13	-	keep	l
 scan_boss13_c	4	1,20,37,1	4:1,14,37,1	paste	13	-	keep	l
 scan_boss13_c	4	1,14,37,1	4:1,16,37,1	paste	13	-	keep	l
 scan_boss13_c	4	2,4,36,16		lc8	13	-	row	l
-scan_boss13_c	4	2,4,37,8	Samurai	lc8	13	-	keep	l
+scan_boss13_c	4	2,4,37,8	Samurai-	lc8	13	-	keep	l
 scan_boss13_c	4	2,12,37,8	buka	lc8	13	-	keep	l
