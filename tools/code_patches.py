@@ -75,6 +75,47 @@ PATCHES = [
     (0x0211C4CC, 0x5E297019, 0x5E298019),
     (0x0211C4D0, 0x86291C49, 0x86293101),
     (0x0211C4D4, 0x29085E29, 0x29082200),
+    # The name field is one string over 16 px cells (13 px glyph + 3), so it is drawn full-width: half-width letters, 3-7 px
+    # wide, drifted off the cells. Four places cleared and drew the field with the same code (default fill, append, delete,
+    # init); each now calls one routine at 0x0211C54E (r0 = keyboard), spread over the room that frees:
+    #   push {r4,r5,lr}; sub sp,#0x24; ldr r4,[r0,#0x10]; adds r0,#0x94; add r1,sp,#0x10; b loop
+    #   st: strh r2,[r1]; adds r1,#2; cmp r2,#0; bne loop; r0-r3 = (field, 0, 1, 1); bl draw
+    #   loop (0x0211C4EA): ldrh r2,[r0]; adds r0,#2; r2 >= 0x80: st; r2 <= 0x20: r2 *= 0x180 (space -> U+3000, 0 -> 0)
+    #     else r2 -= 0x120 (= + 0xFEE0); b st
+    #   draw (0x0211CDBE): blx clear 0x0200C7A4; blx draw string 0x0200C85C(field, 0, 0, 11, 8, copy, 1, 1); return
+    (0x0211BC10, 0x2201692C, 0xF0001C28),
+    (0x0211BC14, 0x21001C20, 0xE010FC9C),
+    (0x0211C4E0, 0x692CFA1B, 0x1C28FA1B),
+    (0x0211C4E4, 0x1C202201, 0xF833F000),
+    (0x0211C4E8, 0x1C132100, 0x8802E00F),
+    (0x0211C4EC, 0xE95AF6F0, 0x09D33002),
+    (0x0211C4F0, 0x90002008, 0x2A20D133),
+    (0x0211C4F4, 0x21003594, 0x2360D803),
+    (0x0211C4F8, 0x20019501, 0x0092435A),
+    (0x0211C4FC, 0x90039002, 0x3AFFE02D),
+    (0x0211C500, 0x1C0A1C20, 0xE02A3A21),
+    (0x0211C544, 0x692CF9E9, 0x1C28F9E9),
+    (0x0211C548, 0x1C202201, 0xF801F000),
+    (0x0211C54C, 0x1C132100, 0xB530E00F),
+    (0x0211C550, 0xE928F6F0, 0x6904B089),
+    (0x0211C554, 0x90002008, 0xA9043094),
+    (0x0211C558, 0x21003594, 0x800AE7C7),
+    (0x0211C55C, 0x20019501, 0x2A003102),
+    (0x0211C560, 0x90039002, 0x1C20D1C3),
+    (0x0211C564, 0x1C0A1C20, 0x22012100),
+    (0x0211C568, 0xF6F0230B, 0xF0002301),
+    (0x0211C56C, 0x2000E978, 0x2000FC28),
+    (0x0211CDB4, 0x6920EE9A, 0x1C20EE9A),
+    (0x0211CDB8, 0x21002201, 0xFBC9F7FF),
+    (0x0211CDBC, 0x900A1C13, 0xF6EFE106),
+    (0x0211CDC0, 0xECF0F6EF, 0x2008ECF2),
+    (0x0211CDC4, 0x90002008, 0xA8049000),
+    (0x0211CDC8, 0x2100980E, 0x20019001),
+    (0x0211CDCC, 0x20019001, 0x90039002),
+    (0x0211CDD0, 0x90039002, 0x21001C20),
+    (0x0211CDD4, 0x1C0A980A, 0x230B2200),
+    (0x0211CDD8, 0xF6EF230B, 0xED40F6EF),
+    (0x0211CDDC, 0xE0F5ED40, 0xBD30B009),
     # The default-name loader (0x0211B930) counts bytes up to two zeros and halves: a half-width name ends in a zero
     # high byte, so "Ren" counted 2. Round up (r0 already points at the count): ldrh r0,[r0]; adds r0,#1.
     (0x0211B95C, 0x5E202030, 0x30018800),

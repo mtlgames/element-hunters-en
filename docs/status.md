@@ -13,6 +13,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/qa/verdicts/` (the harness checks that path).
 - **After any new build:** `qa_tour.py`, `qa_gate.py init` (command in `tools/phase8_check.py`), `vqa.py` verdicts, then
   `release.py --version X.Y`. Reviewer flags on mid-sentence page breaks are the game's own (Japanese `{page}`).
+- **Human QA running** (from 2026-12-27, `docs/bugs.md`): `humanqa.py serve --orca --play-arg=--strings=build/strings.tsv
+  --play-arg=--hook=tools/debug/textlog.lua`. Its fixes are in the source, not in the v1.0 zip; an arm9 change makes the
+  whole tour stale, so re-tour once, when the reports are done, then release a new version.
 - **Next:** publishing is the owner's call (D6). Nobody has played the game through: QA reached scenes by warping.
 - **Limits of the debug tool:**
   - Events, talks and bosses are called over the lobby or a mission map: backgrounds and actors can differ.

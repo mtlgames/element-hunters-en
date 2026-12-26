@@ -10,3 +10,8 @@ warping, plus a cold-boot start through the tutorial.
   circle is 37 px, and the split is at a part of the name.
 - [x] (ruled: the game's own) Warped `sc_ev_100`, `170`, `180` stop on a page; the Japanese ROM does the same (100 and
   170, 180 compared).
+
+Human QA of v1.0, from 2026-12-27 (reports in `work/qa/human/`).
+
+- [x] (fixed, confirmed by the user) 001 Name entry: typed letters drifted off their cells. The field is drawn full-width now
+  (`0x0211C54E`); the stored name is still half-width.

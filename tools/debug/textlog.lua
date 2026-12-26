@@ -50,5 +50,7 @@ L.on_exec(EXPAND, function()
   if not seen[id] then
     seen[id] = true
     L.log(string.format("TEXT %X frame %d", id, L.frame))
+  elseif L.text then
+    L.text(id)  -- humanqa.py: name a string each time it is shown; emu.py has no L.text
   end
 end)

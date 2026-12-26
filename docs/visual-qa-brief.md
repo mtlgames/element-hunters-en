@@ -62,8 +62,7 @@ How this game's sheets are made (ids say which), and what follows from it:
 - A full dialogue line ends 1 px before the frame's right edge, as the Japanese lines do. Report it only when a letter is cut.
 - "In" on the dial beside Info/Scan is the element symbol (indium) of the weapon the player holds, as in the original. The
   tiny HP/AT/DF/LE/WE lines on a boss's scan card are the original's own art, too small to read there as well.
-- Name entry: the name has 8 cells; a name in half-width letters fills fewer of them, and the light gap between two cells
-  shows behind a letter: not a stray pixel. Its keys are wide letters on purpose.
+- Name entry: the name has 8 cells with one letter centred in each; its letters and keys are wide on purpose.
 - Every digit has the same 7 px cell, so a "1" has room on both sides ("slot 1 ."): never an issue.
 - `max_*`: a save with the largest possible numbers; "999:99" as the play time cannot happen in play.
 - `list_prompt_*`, `list_save_*`: the game's messages in one real message box each; some are fragments the game puts

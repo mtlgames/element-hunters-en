@@ -80,7 +80,7 @@ Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045
 - Name entry: each unselected key row (`MessMode:164-173`) is drawn as ONE string at a 21 px pitch, so keys must be
   full-width (13 px) glyphs; only the highlighted key is drawn alone. The append method `0x0211C484` (thumb, class of
   the keyboard) is patched to store half-width (FFxx -> ASCII, U+3000 and the Space key -> U+0020), on all four pages.
-  The name field is one string too, so a half-width name sits left of the cells' centres (cosmetic).
+  The name field is one string too (16 px cells = 13 px glyph + 3): `0x0211C54E` (patched in) draws a full-width copy.
 - Related name code: the blank check (`0x0211BBC0`), the blank-name default (length hardcoded at `0x0211BC3C`, = length
   of `MessMode:191`: change both together) and the default loader `0x0211B930` (length = bytes / 2, rounded up now).
 - Box limits: `docs/boxes.tsv`, checked by `tools/boxmap.py`.
