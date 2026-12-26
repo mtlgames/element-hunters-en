@@ -95,7 +95,10 @@ EH_TUT_EV_170_B	scr	152,177,19,1		lc8	0	-	4	c
 EH_TUT_EV_170_B	scr	152,179,19,1		lc8	0	-	4	c
 EH_TUT_EV_170_B	scr	152,181,19,1		lc8	0	-	4	c
 EH_TUT_EV_170_B	scr	152,183,19,1		lc8	0	-	4	c
-EH_TUT_EV_170_B	scr	81,176,100,8	Falchion	lc8	14	-	keep	l
+EH_TUT_EV_170_B	scr	81,176,60,13	Falchion	lc12	14	-	keep	l
+EH_TUT_EV_170_B	scr	81,185,60,1		lc8	0	-	7	c
+EH_TUT_EV_170_B	scr	81,186,60,1		lc8	0	-	5	c
+EH_TUT_EV_170_B	scr	81,187,60,1		lc8	0	-	7	c
 EH_TUT_EV_170_C	scr	41,11,144,16		lc8	0	-	row	c
 EH_TUT_EV_170_C	scr	42,10,138,18	Create Arms	lc12b	15	-	keep	l
 EH_TUT_EV_170_C	scr	101,80,53,10		lc8	0	-	row	c
@@ -320,4 +323,5 @@ tutorial_BG_f	scr	3,42,35,12	Scan	lc12b	8	-	row	c
 tutorial_BG_h	scr	3,10,35,12	Info	lc12b	15	-	row	c
 tutorial_BG_h	scr	3,42,35,12	Scan	lc12b	15	-	row	c
 tutorial_BG_b	scr	94,175,40,9	Rhenium	lc8	7	-	row	c
-tutorial_BG_g	scr	0,10,40,11	Combine	lc8b	13	-	5	c
+tutorial_BG_g	scr	0,10,40,11		lc8	0	-	5	c
+tutorial_BG_g	scr	1,10,37,11	Combine	lc8	13	-	keep	c

@@ -129,6 +129,7 @@ class Tour:
             what = self.engine + repr(self.rows(name))
         elif name in self.lists:
             n, part = self.lists[name]
+            # shortcut: not the slots or the way there; after changing those in lists.py delete cover/list_<name>_*/done
             what = self.engine + lists.LISTS[n].play + repr([(i, self.text(i)) for row in part for i in row.values()])
         else:
             what = self.art + repr(self.boxes.get(name)) + self.drawn(name)
@@ -177,7 +178,7 @@ class Tour:
             args = ("--div", 1, "--cols", len(self.pics[name][1]) if len(self.pics[name][1]) > 1 else 4)
         else:
             shots, bad = self.play(name, out)
-            args = ("--div", 1, "--cols", 4, "--max", 20, "--changed", 0.03)
+            args = ("--div", 1, "--cols", 4, "--max", 16, "--changed", 0.03)  # 1544 px high: readers shrink taller ones
         if bad or not shots:
             print(name, bad, flush=True)
             return 1

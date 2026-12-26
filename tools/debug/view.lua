@@ -4,7 +4,7 @@
 local strings = dofile(VIEW_FILE)
 local EXPAND, SCRATCH = 0x02008FF8, 0x023C0000  -- scratch: zero-filled heap space in an event scene (RAM dump)
 local TAIL = 1500
-local at = 1
+local at, stop_at = 1, math.huge
 
 local function after(p)
   local i = 0
@@ -18,7 +18,8 @@ end
 -- so each swap is a fresh scratch block: the new string, then TAIL units of what followed the old one.
 L.on_exec(EXPAND, function()
   local s = strings[at]
-  if not s or memory.getregister("arm9.r14") == 0x02008FF0 then return end  -- that caller: {rank} inside a string
+  if memory.getregister("arm9.r14") == 0x02008FF0 then return end  -- that caller: {rank} inside a string
+  if not s then stop_at = L.frame; return end  -- the last text was read to its end
   local rest, tail, block = after(memory.getregister("arm9.r1")), {}, SCRATCH + (at % 16) * 0x2000
   for i = 1, TAIL do tail[i] = memory.readword(rest + (i - 1) * 2) end
   for i, u in ipairs(s.units) do memory.writeword(block + (i - 1) * 2, u) end
@@ -28,11 +29,9 @@ L.on_exec(EXPAND, function()
   L.log("VIEW " .. s.id .. " frame " .. L.frame)
   if s.no ~= "" then L.log("TEXT " .. s.no) end  -- for textcover.py
   at = at + 1
-  if at > #strings then
-    local stop_at = L.frame + STEP * s.pages + 10
-    L.on_frame(function(n) if n >= stop_at then L.stop() end end)
-  end
+  if at > #strings then stop_at = L.frame + STEP * 5 end
 end)
+L.on_frame(function(n) if n >= stop_at then L.stop() end end)
 
 -- One press every STEP frames, just after a multiple of STEP: a shot on the multiple shows each page complete.
 L.press("-", 5)

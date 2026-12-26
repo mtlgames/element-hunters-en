@@ -24,6 +24,11 @@ def test_units():
     assert units(data, 0) == [97, 98] and units(data, 1) == [99]
 
 
+def test_split_text_gives_the_game_one_part_a_page():
+    from view import PAGE, split
+    assert split([97, PAGE, 0, 98, 8, 0, 99]) == [[97, PAGE], [98, 8, 0, 99]]  # 8, 0 is {player}, not a terminator
+
+
 def test_picture_jobs(monkeypatch):
     import qa_tour
     monkeypatch.setattr(qa_tour, "PICTURES", {"boss": ("sc_x", (5,), "b1", ["b2", "b3", "b4", "b5", "b6"])})

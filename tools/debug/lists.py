@@ -60,7 +60,7 @@ LISTS = {
                     ("MessMode:160", mode("report_news") + ["MessMode:146", "MessMode:158", "MessMode:29"])]),
     "panel": List("MAP sc_a00_s005", TALK + " a . . . .", "a . . !", "0,0,256,192", 8, 2,
                   [("MessMode:34", mode("head", "head_wide")), ("MessMode:42", mode("line")), ("MessMode:64", mode("body"))]),
-    "prompt": List("MAP sc_a00_s002", "down@30 left@75 up@30 .", "a . . . . . . . !", "0,120,256,72", 8, 2,
+    "prompt": List("MAP sc_a00_s002", "down@30 left@75 up@30 .", "a . . . . . . . . . . . . !", "0,120,256,72", 8, 2,
                    [(f"MessTalk:{i}", ids("MessEvent", 0, 83)) for i in (2070, 2072)]),  # a question runs on into 2072
     "save": List("MODE 22", ". .", "a . !", "0,120,256,72", 8, 2, [("MessEvent:86", ids("MessEvent", 84, 103))]),
     "make": List("MAP sc_a00_s005", TALK + " down .", "a . . . . !", "0,0,256,384", 2, 2,

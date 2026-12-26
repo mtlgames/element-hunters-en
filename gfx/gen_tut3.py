@@ -87,7 +87,9 @@ for y, w in zip((96, 112, 128, 144, 160), ('Normaly', 'Zwein', 'Rapier', 'Great 
     clear(n, (81, y, 90, 12), 200)
     text(n, (81, y, 100, 12), w, 'lc12', WHITE, None, 'l')
 clear(n, (81, 176, 90, 9), 200)
-text(n, (81, 176, 100, 8), 'Falchion', 'lc8', WHITE, None, 'l')
+text(n, (81, 176, 60, 13), 'Falchion', 'lc12', WHITE, None, 'l')
+for y, ink in ((185, 7), (186, 5), (187, 7)):  # the panel's edge cuts this row, as in the original
+    out.append('\t'.join([n, 'scr', f'81,{y},60,1', '', 'lc8', '0', '-', str(ink), 'c']))
 
 n = 'EH_TUT_EV_170_C'
 clear(n, (41, 11, 144, 16), 40)
@@ -156,7 +158,8 @@ for n, scan_ink, info_ink in (('b', 15, 15), ('d', 13, 15), ('e', 7, 7), ('f', 8
     for y, words, ink in ((12, 'Info', info_ink), (44, 'Scan', scan_ink)):
         out.append('\t'.join([f'tutorial_BG_{n}', 'scr', f'3,{y - 2},35,12', words, 'lc12b', str(ink), '-', 'row', 'c']))
 out.append('\t'.join(['tutorial_BG_b', 'scr', '94,175,40,9', 'Rhenium', 'lc8', '7', '-', 'row', 'c']))
-out.append('\t'.join(['tutorial_BG_g', 'scr', '0,10,40,11', 'Combine', 'lc8b', '13', '-', '5', 'c']))
+out.append('\t'.join(['tutorial_BG_g', 'scr', '0,10,40,11', '', 'lc8', '0', '-', '5', 'c']))
+out.append('\t'.join(['tutorial_BG_g', 'scr', '1,10,37,11', 'Combine', 'lc8', '13', '-', 'keep', 'c']))
 
 open(ROOT + '/gfx/tut3.tsv', 'w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n')
 print(len(out), 'rows')

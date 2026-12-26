@@ -23,7 +23,8 @@ EH_TUT_EV_140_C	scr	86,4,52,11	Chance!	lc8b	14	1	keep	c
 EH_TUT_EV_060_A	scr	104,176,24,8		lc12	0	-	8	c
 EH_TUT_EV_060_A	scr	92,171,12,13	Hy	lc12	9	-	keep	l
 EH_TUT_EV_060_A	scr	104,171,19,13	dro	lc12	12	-	keep	l
-EH_TUT_EV_060_A	scr	122,174,19,13	gen	lc12	9	-	keep	l
+EH_TUT_EV_060_A	scr	122,174,6,13	g	lc12	12	-	keep	l
+EH_TUT_EV_060_A	scr	128,174,13,13	en	lc12	9	-	keep	l
 EH_TUT_EV_090_B	scr	124,169,68,7		lc12	0	-	5	c
 EH_TUT_EV_090_B	scr	128,176,64,6		lc12	0	-	5	c
 EH_TUT_EV_090_B	scr	96,169,120,13	Indium	lc12b	1	13	keep	c

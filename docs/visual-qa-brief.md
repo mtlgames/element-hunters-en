@@ -56,13 +56,18 @@ How this game's sheets are made (ids say which), and what follows from it:
   scrolled panel and are empty, or cut a line at the panel's edge in mid-scroll: never an issue.
 - "...!!" is three dots and two exclamation marks: the font's "!" ends in a dot like the ones before it. Not four dots.
 - The weapon icon beside an Arms name touches the name's first letter, as in the original: never an issue while the letter
-  can be read. The gap after a narrow name in `BQEX "Liquid"` lines comes from a fixed width per letter.
+  can be read. The gap after a narrow name in the `BQEX:` and `Main Element:` lines comes from a fixed width per letter.
+- The font's lower-case "j" has a small dot and a tail; it is not a capital. A boss's name after the red QEX stands where
+  the original has it, so a short name sits left of the middle.
+- A full dialogue line ends 1 px before the frame's right edge, as the Japanese lines do. Report it only when a letter is cut.
 - "In" on the dial beside Info/Scan is the element symbol (indium) of the weapon the player holds, as in the original. The
   tiny HP/AT/DF/LE/WE lines on a boss's scan card are the original's own art, too small to read there as well.
-- Name entry: the name has 8 cells; a name in half-width letters fills fewer of them. Its keys are wide letters on purpose.
+- Name entry: the name has 8 cells; a name in half-width letters fills fewer of them, and the light gap between two cells
+  shows behind a letter: not a stray pixel. Its keys are wide letters on purpose.
+- Every digit has the same 7 px cell, so a "1" has room on both sides ("slot 1 ."): never an issue.
 - `max_*`: a save with the largest possible numbers; "999:99" as the play time cannot happen in play.
 - `list_prompt_*`, `list_save_*`: the game's messages in one real message box each; some are fragments the game puts
-  between numbers or names (`Main Element "`), so they start or end in the middle: never an issue.
+  between numbers or names (`Main Element:`), so they start or end in the middle: never an issue.
 - `list_panel_*`: title, first line and body come from different screens: they need not match each other.
 - `list_talkmenu_*`: buttons that are not selected are dark on purpose.
 - `box_*`, `sc_*`: a route or a scene in time order. Scenes are called over another map, so the place can be wrong, and

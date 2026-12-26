@@ -66,5 +66,5 @@ savelord_BG	savelord_BGwindow	171,76,54,1		lc8	15	-	3	l
 savelord_BG	savelord_BGwindow	171,78,54,1		lc8	15	-	3	l
 savelord_BG	savelord_BGwindow	171,80,54,1		lc8	15	-	3	l
 savelord_BG	savelord_BGwindow	171,82,54,1		lc8	15	-	3	l
-savelord_BG	savelord_BGwindow	169,76,64,9	Elements Found	lc8	1	-	keep	l
-savelord_BG	savelord_BGwindow	168,75,64,9	Elements Found	lc8	15	-	keep	l
+savelord_BG	savelord_BGwindow	172,76,64,9	Elements Found	lc8	1	-	keep	l
+savelord_BG	savelord_BGwindow	171,75,64,9	Elements Found	lc8	15	-	keep	l

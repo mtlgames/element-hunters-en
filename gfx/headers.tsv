@@ -38,11 +38,11 @@ upscreen_indexOBJ64k	11	40,8,120,16	Friend Mailbox	lc12b	10	-	top	l
 upscreen_indexOBJ64k	12	40,8,120,16	Name Entry	lc12b	10	-	top	l
 upscreen_indexOBJ64k	13	40,8,136,16	Character Maker	lc12b	10	-	top	l
 upscreen_indexOBJ64k	14	40,8,96,16	Save Data	lc12b	10	-	top	l
-# Room tabs, flat dark ground. The Japanese is grey with a white outline; at this letter size only plain white reads well.
-upscreen_colony_indexOBJ	0	8,2,49,18	Lobby	lc12b	15	-	2	l
-upscreen_colony_indexOBJ	1	8,2,132,18	Mission Room	lc12b	15	-	2	l
-upscreen_colony_indexOBJ	2	8,2,84,18	My Room	lc12b	15	-	2	l
-upscreen_colony_indexOBJ	3	8,2,34,18	Lab	lc12b	15	-	2	l
-upscreen_colony_indexOBJ	4	8,2,116,18	Portal Room	lc12b	15	-	2	l
-upscreen_colony_indexOBJ	5	4,2,94,18		lc12b	15	-	2	l
-upscreen_colony_indexOBJ	5	4,2,99,16	Strategy Room	lc12b	15	-	keep	l
+# Room tabs. No palette file is named after them, so gfx.py shows them in greys; in the game 10 is white, 2 and 15 the plate's grey.
+upscreen_colony_indexOBJ	0	8,2,49,18	Lobby	lc12b	10	-	2	l
+upscreen_colony_indexOBJ	1	8,2,132,18	Mission Room	lc12b	10	-	2	l
+upscreen_colony_indexOBJ	2	8,2,84,18	My Room	lc12b	10	-	2	l
+upscreen_colony_indexOBJ	3	8,2,34,18	Lab	lc12b	10	-	2	l
+upscreen_colony_indexOBJ	4	8,2,116,18	Portal Room	lc12b	10	-	2	l
+upscreen_colony_indexOBJ	5	4,2,94,18		lc12b	10	-	2	l
+upscreen_colony_indexOBJ	5	4,2,99,16	Strategy Room	lc12b	10	-	keep	l

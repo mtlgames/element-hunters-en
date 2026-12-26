@@ -3,8 +3,10 @@ elebile_ver8_obj	38	1,11,37,13	Info	lc12b	5	-	3	c
 elebile_ver8_obj	39	1,11,37,13	Info	lc12b	3	-	5	c
 elebile_ver8_obj	40	1,11,37,13	Scan	lc12b	5	-	3	c
 elebile_ver8_obj	41	1,11,37,13	Scan	lc12b	3	-	5	c
-elebile_ver8_obj	42	0,11,39,13	Combine	lc8b	5	-	3	c
-elebile_ver8_obj	43	0,11,39,13	Combine	lc8b	3	-	5	c
+elebile_ver8_obj	42	0,11,39,13		lc8	0	-	3	c
+elebile_ver8_obj	42	1,11,37,13	Combine	lc8	5	-	keep	c
+elebile_ver8_obj	43	0,11,39,13		lc8	0	-	5	c
+elebile_ver8_obj	43	1,11,37,13	Combine	lc8	3	-	keep	c
 elebile_ver8_obj	54-55	8,16,32,17		lc12b	0	-	top	c
 elebile_ver8_obj	54-55	17,18,14,15		lc12b	12	-	12	c
 elebile_ver8_obj	54-55	18,18,12,15		lc12b	7	-	7	c
