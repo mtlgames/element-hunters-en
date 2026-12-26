@@ -35,3 +35,7 @@
 - emulator-qa.md: a string viewer must fail on a page without its "finished" mark (the page arrow): 43 of 2078 tiles had been
   shot a few letters early and most were passed. Rerun such a page slower than the unaided typing speed.
 - emulator-qa.md: a full-screen contact sheet taller than ~1600 px gets shrunk by the review agent: 16 DS screens a sheet, not 20.
+- emulator-qa.md: a viewer that takes one shot per page can miss a blinking page arrow (first string of a block): retry with
+  the rows rotated and merge both passes (`tools/debug/qa_tour.py`).
+- emulator-qa.md: a tour left running by a dead session fails every job with 0xC0000142 and can leave a corrupt PNG that
+  crashes the next run: kill its process tree and delete that job's cover dir.
