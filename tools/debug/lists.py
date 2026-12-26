@@ -40,6 +40,8 @@ def mode(*groups):
     return [f"MessMode:{i}" for a, b, g in boxmap.MODE if g in groups for i in range(a, b + 1)]
 
 
+PROMPTS = ids("MessTalk", 2053, 2053) + ids("MessTalk", 2057, 2063) + ids("MessTalk", 2066, 2078)  # the rest are buttons
+
 LISTS = {
     "arms": List("MAP sc_a00_s005", TALK + " a . . . . a . . . . a . .", "a . !", "24,276,216,50", 32, 2,
                  [("MessName:193", ids("MessName", 0, 480) + mode("storage_label")), ("MessName:482", ids("MessName", 481, 501)),
@@ -61,12 +63,12 @@ LISTS = {
     "panel": List("MAP sc_a00_s005", TALK + " a . . . .", "a . . !", "0,0,256,192", 8, 2,
                   [("MessMode:34", mode("head", "head_wide")), ("MessMode:42", mode("line")), ("MessMode:64", mode("body"))]),
     "prompt": List("MAP sc_a00_s002", "down@30 left@75 up@30 .", "a . . . . . . . . . . . . !", "0,120,256,72", 8, 2,
-                   [(f"MessTalk:{i}", ids("MessEvent", 0, 83)) for i in (2070, 2072)]),  # a question runs on into 2072
+                   [(f"MessTalk:{i}", ids("MessEvent", 0, 83) + PROMPTS) for i in (2070, 2072)]),  # a question runs on into 2072
     "save": List("MODE 22", ". .", "a . !", "0,120,256,72", 8, 2, [("MessEvent:86", ids("MessEvent", 84, 103))]),
     "make": List("MAP sc_a00_s005", TALK + " down .", "a . . . . !", "0,0,256,384", 2, 2,
                  [("MessMode:1", ["MessMode:1", "MessMode:2"])]),
     "talkmenu": List("MAP sc_a00_s005", "up@110 a . . . . .", "a . . . . . !", "0,192,256,192", 6, 2,
-                     [(f"MessTalk:{2054 + n}", ids("MessTalk", 2079 + n, 2098)[::3]) for n in range(3)]),
+                     [(f"MessTalk:{2054 + n}", ids("MessTalk", 2079 + n, 2099)[::3]) for n in range(3)]),
 }
 
 

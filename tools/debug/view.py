@@ -20,8 +20,8 @@ import mess  # noqa: E402
 from nds_gfx import files  # noqa: E402
 from tour import base_state, run  # noqa: E402
 
-EVENT, AT, BOXES = "sc_ev_060", 700, 24  # the event with the most boxes; a frame before its first; messages per run
-STEP = 90  # frames per page: the longest page has typed out by then
+EVENT, AT, BOXES = "sc_ev_060", 700, 10  # the event with the most boxes; a frame before its first; messages per run
+STEP, SLOW = 90, 420  # frames per page: enough for most, as a press ends the typing; unaided it takes 4 a letter
 BOX = "0,116,256,76"  # the dialogue box, on the top screen
 ARROW = (240, 182)
 PAGE, PROMPT = 0x0B, 0x0F
@@ -73,9 +73,8 @@ def event_state(rom, out):
 
 
 def complete(shots):
-    """The shots with the page arrow, i.e. typed to the end; all of them when none has it, so a fault is still seen."""
-    done = [p for p in shots if min(Image.open(p).convert("RGB").getpixel(ARROW)) > 200]
-    return done or shots
+    """The shots with the page arrow, i.e. typed to the end."""
+    return [p for p in shots if min(Image.open(p).convert("RGB").getpixel(ARROW)) > 200]
 
 
 def page_count(body):
@@ -89,7 +88,7 @@ def number(sid):
     return f"{(build.FILE_NO[sid.split(':')[0]] << 16) + int(sid.split(':')[1]):X}" if sid and ":" in sid else ""
 
 
-def show(rows, rom, out, state):
+def show(rows, rom, out, state, step=STEP):
     """Run up to BOXES rows through the box. Returns ({id: [shots, one per page]}, error text)."""
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("f0*.png"):
@@ -104,9 +103,9 @@ def show(rows, rom, out, state):
     table = out / "strings.lua"
     table.write_text("return {\n" + "".join(lines) + "}\n", "utf-8")
     presses = 2 * pages + 15
-    r = run("emu.py", rom, "--out", out, "--state-in", state, "--frames", STEP * presses, "--script",
+    r = run("emu.py", rom, "--out", out, "--state-in", state, "--frames", step * presses, "--script",
             ROOT / "tools/debug/view.lua", "--var", f"VIEW_FILE=[[{table.as_posix()}]]", "--var", f"VIEW_PRESSES={presses}",
-            "--var", f"STEP={STEP}", "--debugger", "--shot-every", STEP)
+            "--var", f"STEP={step}", "--debugger", "--shot-every", step)
     if not (out / "log.txt").is_file():
         return {}, f"no log: {r.stdout[-300:]}{r.stderr[-300:]}"
     log = (out / "log.txt").read_text("utf-8", errors="replace")
@@ -114,10 +113,14 @@ def show(rows, rom, out, state):
     if not at:
         return {}, f"exit {r.returncode}, no string shown: {log[-300:]}"
     ends = [f for _, f in at[1:]] + [10 ** 9]
-    shots = {i: complete([p for p in sorted(out.glob("f0*.png")) if f < int(p.stem[1:]) <= end])
-             for (i, f), end in zip(at, ends, strict=True)}
+    seen = {i: [p for p in sorted(out.glob("f0*.png")) if f < int(p.stem[1:]) <= end]
+            for (i, f), end in zip(at, ends, strict=True)}
+    shots = {i: complete(ps) for i, ps in seen.items()}
     missed = [i for i, _, _ in rows if not shots.get(i)]
-    return shots, f"exit {r.returncode}, not shown: {missed}" if r.returncode or missed else ""
+    if missed and step < SLOW:
+        return show(rows, rom, out, state, SLOW)
+    return ({i: ps or seen[i] for i, ps in shots.items()},  # an unfinished page fails, but is still in the sheet
+            f"exit {r.returncode}, not shown to the end: {missed}" if r.returncode or missed else "")
 
 
 def main():

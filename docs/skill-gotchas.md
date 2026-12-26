@@ -32,4 +32,6 @@
 - platform-nds.md: a name-entry grid may bind keys by position (dakuten, small kana), so a replaced letter there shows but types nothing: press every key of the special column.
 - graphics.md: a sprite with no palette file of its own name previews in greys, so ink can equal the ground in game (six room tabs came out blank): take the ink
   index from the original letters, and look at every such asset in a cold-boot shot before the review.
+- emulator-qa.md: a string viewer must fail on a page without its "finished" mark (the page arrow): 43 of 2078 tiles had been
+  shot a few letters early and most were passed. Rerun such a page slower than the unaided typing speed.
 - emulator-qa.md: a full-screen contact sheet taller than ~1600 px gets shrunk by the review agent: 16 DS screens a sheet, not 20.

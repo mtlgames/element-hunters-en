@@ -39,7 +39,7 @@ from tour import base_state, run  # noqa: E402
 sys.path.append(str(SCRIPTS))
 from pool import run_pool  # noqa: E402
 
-SAY = {"dialogue", "talk_ui"}  # boxes shown through view.py; the wider prompts are in lists.py
+SAY = {"dialogue"}  # boxes shown through view.py; the wider prompts (talk_ui, event_prompt) are in lists.py
 PER_SHEET = 8
 FILE_OF = {n: f for f, n in build.FILE_NO.items()}
 QA = ROOT / "work/qa/phase8"

@@ -72,6 +72,8 @@ How this game's sheets are made (ids say which), and what follows from it:
 - `list_talkmenu_*`: buttons that are not selected are dark on purpose.
 - `box_*`, `sc_*`: a route or a scene in time order. Scenes are called over another map, so the place can be wrong, and
   characters can stand still or overlap. Black halves are loading.
+- In `sc_*`, a first line cut in half at the top of the box, with the other lines whole below it, is the scroll to the next
+  page caught in motion (16 frames, the same on the Japanese ROM). Still report a line cut on the right or at the bottom.
 - "QEX", "BQEX", "Arms", "Elebile", "Normaly", "MISSION-", "NEUTRINO SCAN" are correct as spelled. "sec", "g", "p", "Lv",
   "AT", "DF", "ATC", "DFC", "SP" are units and stat names.
 - The title logo and the copyright line stay Japanese by decision.

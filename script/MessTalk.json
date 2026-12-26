@@ -5956,7 +5956,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "君たちエレメントハンターは{nl}頭の中に{nl}次元フィルター・ローブを{page}",
-   "en": "You Element Hunters each{nl}have something called a{nl}Dimension Filter Lobe{page}",
+   "en": "You Element Hunters have a{nl}Dimension Filter Lobe{nl}inside your heads.{page}",
    "status": "done",
    "notes": ""
   },
@@ -5967,7 +5967,7 @@
    "box": "dialogue",
    "speaker": "ユウガ",
    "jp": "持っているんだ{page}",
-   "en": "inside your heads.{page}",
+   "en": "Every one of you does.{page}",
    "status": "done",
    "notes": ""
   },
@@ -18382,7 +18382,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "うん　そうだよ{nl}新しいアームズのスキルだね",
-   "en": "Yep, that's right! The skills of{nl}the new Arms.",
+   "en": "Yep, that's right! The skill of{nl}the new Arms.",
    "status": "done",
    "notes": ""
   },
@@ -18690,7 +18690,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "うん　そうだよ{nl}新しいアームズのスキルだね",
-   "en": "Yep, that's right! The skills of{nl}the new Arms.",
+   "en": "Yep, that's right! The skill of{nl}the new Arms.",
    "status": "done",
    "notes": ""
   },
@@ -22070,7 +22070,7 @@
    "box": "dialogue",
    "speaker": "ティーチ",
    "jp": "ガイドメッセージは{nl}上画面の右上にひょうじされる{nl}ガイドメッセージを{page}",
-   "en": "Guide Messages controls the{nl}messages shown at the top{nl}right of the top screen.{page}",
+   "en": "Show Guide is for the guide{nl}messages at the top right{nl}of the top screen.{page}",
    "status": "done",
    "notes": ""
   },
