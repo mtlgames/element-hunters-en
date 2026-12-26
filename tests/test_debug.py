@@ -24,9 +24,10 @@ def test_units():
     assert units(data, 0) == [97, 98] and units(data, 1) == [99]
 
 
-def test_split_text_gives_the_game_one_part_a_page():
-    from view import PAGE, split
-    assert split([97, PAGE, 0, 98, 8, 0, 99]) == [[97, PAGE], [98, 8, 0, 99]]  # 8, 0 is {player}, not a terminator
+def test_page_count():
+    from view import PAGE, page_count
+    assert page_count([97]) == 1 and page_count([97, 10, 97, 10, 97, 10, 97]) == 2
+    assert page_count([97, 10, 97, PAGE, 98, 10, 98]) == 2
 
 
 def test_picture_jobs(monkeypatch):

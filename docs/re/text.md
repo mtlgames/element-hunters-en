@@ -62,7 +62,8 @@ Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045
 - The dialogue box wraps by itself at the pixel width, mid-word, so breaks must be stored; after 3 lines it waits for a
   button and scrolls on, but the scrolled page cuts off the top pixels of its first line (verified). No Japanese message is
   longer than 3 lines, so the build splits longer English ones into pages (`mess.pages`): after `{page}` the game draws the
-  next string in the file, so the parts are stored back to back under one id.
+  text with the next id (`0x02008F94`). A split text stays one string with `{page}` inside; the routine is patched to read
+  on in it while something follows `{page}` (`code_patches.py`, reading position `[box+0x4C]`).
 - `{num}` is written by `0x02017778` in full-width digits; `tools/code_patches.py` calls its half-width twin
   `0x020177F4` instead (r2 value, [sp] digits, 0 = as many as needed).
 - `{col12}` is green, `{col14}` red (verified).

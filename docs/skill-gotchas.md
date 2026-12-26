@@ -26,7 +26,8 @@
 - emulator-qa.md: hooking "open file by number" (and swapping the number) shows every redrawn picture without a route to each one,
   and the log against the list of changed files proves none was missed.
 - pipeline.md: a dialogue box that scrolls a fourth line may cut the scrolled line's top pixels; if the original never has four
-  lines, split the text into pages in the build.
+  lines, split the text into pages in the build. "Next page" may mean "text with the next id", not "next string in the
+  file": check a split text in its own scene. A viewer that swaps every text it is asked for hides that mistake.
 - platform-nds.md: number placeholders may be written in full-width digits by a flag; look for the half-width twin function.
 - platform-nds.md: a name-entry grid may bind keys by position (dakuten, small kana), so a replaced letter there shows but types nothing: press every key of the special column.
 - graphics.md: a sprite with no palette file of its own name previews in greys, so ink can equal the ground in game (six room tabs came out blank): take the ink

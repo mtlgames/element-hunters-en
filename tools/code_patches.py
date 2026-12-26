@@ -29,6 +29,35 @@ PATCHES = [
     # {num} in a text (expander 0x02008FF8) wrote full-width digits ("slot 0 ."): call the half-width twin 0x020177F4.
     (0x020091C0, 0xEB00396C, 0xEB00398B),  # bl 0x02017778 -> 0x020177F4
     (0x02009230, 0xEB003950, 0xEB00396F),
+    # After {page} the message box fetched the text with the next id (0x02008F94). A text longer than the box now holds
+    # several pages (mess.pages): while something follows {page}, the box reads on from there. Its reading position is
+    # [r9+0x4C]; the two "expand text (group, index)" routines in front are the same with fewer words, to make the room.
+    (0x02008F48, 0xE92D4010, 0xE92D4001),  # push {r0, lr}              expand(mgr, group, index, file), kept as current
+    (0x02008F4C, 0xE1A04000, 0xE080C103),  # add r12, r0, r3, lsl #2
+    (0x02008F50, 0xE084C103, 0xE5803058),  # str r3, [r0, #0x58]
+    (0x02008F54, 0xE5843058, 0xE59C3020),  # ldr r3, [r12, #0x20]
+    (0x02008F58, 0xE59C3020, 0xEB0039D7),  # bl 0x020176BC
+    (0x02008F5C, 0xEB0039D6, 0xE1A01000),  # mov r1, r0
+    (0x02008F60, 0xE1A01000, 0xE8BD4001),  # pop {r0, lr}
+    (0x02008F64, 0xE1A00004, 0xEA000023),  # b 0x02008FF8
+    (0x02008F68, 0xEB000022, 0xE599104C),  # ldr r1, [r9, #0x4C]        next page: called by {page} only
+    (0x02008F6C, 0xE8BD8010, 0xEA000006),  # b 0x02008F8C
+    (0x02008F70, 0xE92D4010, 0xE92D4001),  # push {r0, lr}              expand(mgr, group, index, file)
+    (0x02008F74, 0xE1A04000, 0xE0803103),  # add r3, r0, r3, lsl #2
+    (0x02008F78, 0xE0843103, 0xE5933020),  # ldr r3, [r3, #0x20]
+    (0x02008F7C, 0xE5933020, 0xEB0039C2),  # bl 0x0201768C
+    (0x02008F80, 0xEB0039C1, 0xE1A01000),  # mov r1, r0
+    (0x02008F84, 0xE1A01000, 0xE8BD4001),  # pop {r0, lr}
+    (0x02008F88, 0xE1A00004, 0xEA00001A),  # b 0x02008FF8
+    (0x02008F8C, 0xEB000019, 0xE1D120B0),  # ldrh r2, [r1]              next page, continued
+    (0x02008F90, 0xE8BD8010, 0xE3520000),  # cmp r2, #0
+    (0x02008F94, 0xE59FC00C, 0x11A00001),  # movne r0, r1
+    (0x02008F98, 0xE8900006, 0x112FFF1E),  # bxne lr
+    (0x02008F9C, 0xE5903058, 0xE8900006),  # ldm r0, {r1, r2}           nothing follows: the next id, as before
+    (0x02008FA0, 0xE2822001, 0xE5903058),  # ldr r3, [r0, #0x58]
+    (0x02008FA4, 0xE12FFF1C, 0xE2822001),  # add r2, r2, #1
+    (0x02008FA8, 0x02008F48, 0xEAFFFFE6),  # b 0x02008F48
+    (0x020255DC, 0xEBFF8E6C, 0xEBFF8E61),  # bl 0x02008F94 -> 0x02008F68
     # The mark after an arms name in a list: x = 74 + characters x 12.
     (0x020BB34C, 0x230C2002, 0x23062002),  # movs r3, #12 -> #6
     (0x021338C0, 0x435E260C, 0x435E2606),  # movs r6, #12 -> #6

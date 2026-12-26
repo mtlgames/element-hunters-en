@@ -78,15 +78,10 @@ def complete(shots):
     return done or shots
 
 
-def split(body):
-    """A text the build split into pages (mess.pages) holds a terminator after each {page}: the game asks for each part."""
-    out = [[]]
-    for i, u in enumerate(body):
-        if u == 0 and i and body[i - 1] == PAGE:
-            out.append([])
-        else:
-            out[-1].append(u)
-    return out
+def page_count(body):
+    """Boxes a text fills: each {page} inside it (mess.pages) starts a new one, and so does every fourth line."""
+    starts = [0, *(i + 1 for i, u in enumerate(body) if u == PAGE), len(body)]
+    return sum(-(-(body[a:b].count(10) + 1) // 3) for a, b in zip(starts, starts[1:]))
 
 
 def number(sid):
@@ -103,10 +98,9 @@ def show(rows, rom, out, state):
     for sid, name, body in rows:
         while body and body[-1] in (PAGE, PROMPT):  # {page} would show the next string without its speaker
             body = body[:-1]
-        parts = split(body)
-        pages += sum(-(-(p.count(10) + 1) // 3) for p in parts)
+        pages += page_count(body)
         lines += [f'{{id="{i}", no="{number(s)}", units={{{",".join(map(str, u))}}}}},\n'
-                  for i, s, u in (("name", names.get(sid), name), *((sid if p is parts[0] else "more", sid, p) for p in parts))]
+                  for i, s, u in (("name", names.get(sid), name), (sid, sid, body))]
     table = out / "strings.lua"
     table.write_text("return {\n" + "".join(lines) + "}\n", "utf-8")
     presses = 2 * pages + 15
@@ -116,7 +110,7 @@ def show(rows, rom, out, state):
     if not (out / "log.txt").is_file():
         return {}, f"no log: {r.stdout[-300:]}{r.stderr[-300:]}"
     log = (out / "log.txt").read_text("utf-8", errors="replace")
-    at = [(i, int(f)) for i, f in re.findall(r"^VIEW (\S+) frame (\d+)", log, re.M) if i not in ("name", "more")]
+    at = [(i, int(f)) for i, f in re.findall(r"^VIEW (\S+) frame (\d+)", log, re.M) if i != "name"]
     if not at:
         return {}, f"exit {r.returncode}, no string shown: {log[-300:]}"
     ends = [f for _, f in at[1:]] + [10 ** 9]

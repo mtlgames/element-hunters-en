@@ -123,7 +123,8 @@ def pages(text, lines=3):
     """Dialogue longer than the box as pages of at most `lines` lines, each but the last ending in {page}.
 
     The game can scroll a longer message, but cuts off the top pixels of the line that ends up first; no Japanese
-    message is longer. Stored back to back, the pages read as one message: after {page} the game draws the next string."""
+    message is longer. The build stores the pages joined, as one text: after {page} the patched box (code_patches.py)
+    reads on from there, and takes the next id only when nothing follows."""
     rows = text.split("{nl}")
     if len(rows) <= lines:
         return [text]

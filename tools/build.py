@@ -63,7 +63,7 @@ def entries():
 
 
 def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
-    """texts = {id: tagged text, or the list of its pages (mess.pages)}; None = the identity build (no text, font or code change)."""
+    """texts = {id: tagged text}; None = the identity build (no text, font or code change)."""
     if verify_rom:
         check_rom()
     orig = Path(orig_path).read_bytes()
@@ -75,7 +75,7 @@ def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
             for i in range(len(strings)):
                 text = left.pop(f"{Path(path).stem}:{i}", None)
                 if text is not None:
-                    strings[i] = b"".join(map(mess.encode, text if isinstance(text, list) else [text]))
+                    strings[i] = mess.encode(text)
             rom.files[fid] = bytearray(mess.pack(strings, groups))
     if left:
         raise KeyError(f"no such string id: {', '.join(left)}")
@@ -117,7 +117,7 @@ def main():
     texts |= dict(q.split("=", 1) for q in args.qa)
     dialogue = {e["id"] for e in rows if e["box"] == "dialogue"}
     data = build(args.out, args.orig, verify_rom=True,
-                 texts={i: mess.pages(t) if i in dialogue else t for i, t in texts.items()})
+                 texts={i: "".join(mess.pages(t)) if i in dialogue else t for i, t in texts.items()})
     sha1 = hashlib.sha1(data).hexdigest()
     if args.out == OUT_ROM:
         write_tables(rows, texts)

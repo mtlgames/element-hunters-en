@@ -129,8 +129,7 @@ class Tour:
             what = self.engine + repr(self.rows(name))
         elif name in self.lists:
             n, part = self.lists[name]
-            # shortcut: not the slots or the way there; after changing those in lists.py delete cover/list_<name>_*/done
-            what = self.engine + lists.LISTS[n].play + repr([(i, self.text(i)) for row in part for i in row.values()])
+            what = self.engine + repr((lists.LISTS[n], part)) + self.drawn(name)
         else:
             what = self.art + repr(self.boxes.get(name)) + self.drawn(name)
             if name in self.pics:

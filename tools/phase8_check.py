@@ -3,7 +3,15 @@
 Builds, smoke-boots, runs the repo check, then on the tour in work/qa/phase8 (tools/debug/qa_tour.py):
 every sheet comes from this build; every one has a visual-QA verdict; every string was drawn (docs/text_unshown.tsv
 lists the ones no player can see); every redrawn picture was opened in a run; centred texts are centred
-(docs/centred.tsv); every text fits its box (boxmap.py)."""
+(docs/centred.tsv); every text fits its box (boxmap.py).
+
+After a new tour, before the reviews (S = the skill's scripts/, Q = work/qa/phase8):
+    qa_gate.py init Q/manifest.tsv Q/tour --glob "*.png" --build build/element-hunters_en.nds --text-src "script/**"
+        --export build/text.tsv --cover Q/cover --strings build/strings.tsv --ignore "docs/**" "work/**" "tests/**" "*.md"
+        ".*/**" "tools/debug/**" tools/phase8_check.py
+    qa_gate.py todo Q/manifest.tsv Q/verdicts --size 24 --out-dir Q/chunks
+    vqa.py AGENT Q/chunks/*.txt --verdicts Q/verdicts --batch 6 --jobs 8      (no --jp: full-screen pairs get shrunk)
+"""
 import re
 import subprocess
 import sys

@@ -143,7 +143,7 @@
    "group": 2,
    "box": "mission_desc",
    "jp": "取ってきてほしい元素があるの{nl}白いラインをしたＱＥＸが持つ{nl}「レアメタル」ぞくせいが{nl}発明にひつようだから{nl}取ってきてちょうだい♪",
-   "en": "There's an element I want you to grab{nl}for me. QEX with white lines have{nl}the Rare Metal attribute, and I need{nl}it for my invention, so go get it,{nl}okay?♪",
+   "en": "There's an element I want you to{nl}grab for me. QEX with white lines{nl}have the Rare Metal attribute, and I{nl}need it for my invention, so go{nl}get it, okay?♪",
    "status": "done",
    "notes": ""
   },
@@ -583,7 +583,7 @@
    "group": 24,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryu has been{nl}sighted. Find where you can attack{nl}it.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Fuyunoryu has been sighted.{nl}Find where you can attack it.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
@@ -1203,7 +1203,7 @@
    "group": 55,
    "box": "mission_desc",
    "jp": "ＱＥアラート発生{nl}「フユノリュウ」の{nl}しゅつげんをかくにん{nl}こうげきできるところを{nl}見つけ出し{nl}すみやかにトウバツせよ",
-   "en": "QE Alert! Fuyunoryu has been{nl}sighted. Find where you can attack{nl}it.{nl}Hunt it down at once.",
+   "en": "QE Alert!{nl}Fuyunoryu has been sighted.{nl}Find where you can attack it.{nl}Hunt it down at once.",
    "status": "done",
    "notes": ""
   },
