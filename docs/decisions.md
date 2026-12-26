@@ -24,3 +24,4 @@ D1-D8 come from the owner's standing answers for unattended runs (2026-12-25), n
 | D14 | 2026-12-26 | English dialogue over 3 lines (agent's default) | let the box scroll, split into pages | Split at a sentence end or comma, by the build (`mess.pages`): the scrolled page cuts off the tops of its first line, and no Japanese message scrolls |
 | D15 | 2026-12-26 | Mission box: 「name」 pieces around a fixed-width name (agent's default) | keep quotes, colons | `BQEX: Dongu`, `Main Element: Ca`: the game prints the name 6 px per letter, so a closing quote floated away from it |
 | D13 | 2026-12-26 | Copyright line on `Prt_title`, `Prt_titleOBJ` (agent's default) | redraw, keep | Keep: it is the publisher's legal notice, like the logo beside it (D9) |
+| D17 | 2026-12-27 | Publish after the human QA session | - | User: "all good ... publish then clean up": repo public, release v1.0 with the name-entry fix. Overrides D6 for this release only |

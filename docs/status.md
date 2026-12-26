@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, done: `release/Element_Hunters_EN_v1.0.zip` (xdelta + README), from build sha1
-  `8c4eab899c0b6b59b23b821efa1bf8372d9371c4`. Not published.
+- **Phase:** 9. Release, done: `Element_Hunters_EN_v1.0.zip` (xdelta + README), from build sha1
+  `e605d46f59eeed65ac3a57c2a261cc23e9ddae0b`, published on the user's word (2026-12-27, D17).
 - **Done:** phases 0-9, agent playtest included (`docs/bugs.md`, all ruled). Text: 6,508 entries in `script/*.json`, reviewed by batch and by chapter
   (`work/qa/story/d/rereview.py` and `verdicts.py` redo a chapter after a text change). Graphics: `gfx/*.tsv` drawn by
   `tools/gfx.py`; `tut1.tsv` and `tut3.tsv` are written by `gfx/gen_tut1.py` and `gen_tut3.py`: edit the script, not the table.
@@ -13,10 +13,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `work/qa/verdicts/` (the harness checks that path).
 - **After any new build:** `qa_tour.py`, `qa_gate.py init` (command in `tools/phase8_check.py`), `vqa.py` verdicts, then
   `release.py --version X.Y`. Reviewer flags on mid-sentence page breaks are the game's own (Japanese `{page}`).
-- **Human QA running** (from 2026-12-27, `docs/bugs.md`): `humanqa.py serve --orca --play-arg=--strings=build/strings.tsv
-  --play-arg=--hook=tools/debug/textlog.lua`. Its fixes are in the source, not in the v1.0 zip; an arm9 change makes the
-  whole tour stale, so re-tour once, when the reports are done, then release a new version.
-- **Next:** publishing is the owner's call (D6). Nobody has played the game through: QA reached scenes by warping.
+- **Human QA** (2026-12-27, one report, `docs/bugs.md`): `humanqa.py serve --orca --play-arg=--strings=build/strings.tsv
+  --play-arg=--hook=tools/debug/textlog.lua`. An arm9 change makes the whole tour stale: collect fixes, re-tour once.
+- **Next:** player reports (GitHub issues). Nobody has played the game through: QA reached scenes by warping.
 - **Limits of the debug tool:**
   - Events, talks and bosses are called over the lobby or a mission map: backgrounds and actors can differ.
   - Talk scripts (`sc_tk*`) called that way show empty or garbled boxes, in the dump too; the viewer covers their text.
