@@ -17,7 +17,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Phase 8:  `python -X utf8 tools/phase8_check.py` (build, smoke, tests, tour, verdicts, string and picture coverage)
 - States:   `python -X utf8 tools/debug/regen.py [--resume]` (every scene; `gen_scenes.py` rewrites the list)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/Element Hunters (Japan).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/desmume/` (release `qa-6`, https://github.com/mtlgames/desmume/releases/download/qa-6/desmume-qa-219209b-win64.zip; gitignored; `fetch_emu.py desmume --version qa-6`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
