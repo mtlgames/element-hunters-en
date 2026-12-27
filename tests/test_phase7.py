@@ -18,7 +18,8 @@ def test_stray_writes_are_reported():
     assert phase7_check.stray_writes(orig, orig) == []
     rom = ndspy.rom.NintendoDSRom(orig)
     rom.arm7 = bytes([rom.arm7[0] ^ 1]) + rom.arm7[1:]
-    assert phase7_check.stray_writes(orig, rom.save()) == ["arm7 changed"]
+    rom.iconBanner = rom.iconBanner[:0x20] + bytes([rom.iconBanner[0x20] ^ 1]) + rom.iconBanner[0x21:]  # the icon
+    assert phase7_check.stray_writes(orig, rom.save()) == ["arm7 changed", "iconBanner changed"]
 
 
 def test_english_build_writes_only_what_it_means_to(tmp_path):
@@ -30,6 +31,11 @@ def test_english_build_writes_only_what_it_means_to(tmp_path):
     assert len(new) == len(orig)
     assert new[0x1000:0x1004] == orig[0x1000:0x1004]
     assert struct.unpack_from("<H", new, 0x15E)[0] == crc16(new[:0x15E])
+    # the DS menu title: English in all six slots, under the banner's own CRC
+    banner = ndspy.rom.NintendoDSRom(new).iconBanner
+    titles = {banner[at:at + 0x100].decode("utf-16le").rstrip("\0") for at in range(0x240, 0x840, 0x100)}
+    assert titles == {build.MENU_TITLE}
+    assert struct.unpack_from("<H", banner, 2)[0] == crc16(banner[0x20:0x840])
 
 
 def crc16(data):

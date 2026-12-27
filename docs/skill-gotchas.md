@@ -39,3 +39,5 @@
   the rows rotated and merge both passes (`tools/debug/qa_tour.py`).
 - emulator-qa.md: a tour left running by a dead session fails every job with 0xC0000142 and can leave a corrupt PNG that
   crashes the next run: kill its process tree and delete that job's cover dir.
+- pipeline.md (Release): `clean.py` deletes `manifest.tsv.ok` and the tour's cover logs, so `qa_gate.py check` and `textcover.py` fail
+  on the next hotfix release although nothing they cover changed.

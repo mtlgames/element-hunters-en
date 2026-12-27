@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, done: `Element_Hunters_EN_v1.0.zip` (xdelta + README), from build sha1
-  `e605d46f59eeed65ac3a57c2a261cc23e9ddae0b`, published on the user's word (2026-12-27, D17).
+- **Phase:** 9. Release, done: v1.0 (build sha1 `e605d46f59eeed65ac3a57c2a261cc23e9ddae0b`, D17) and v1.1 (build sha1
+  `d3f89da25360095bc5077ce2eb7329ab338ce22c`, D18), both 2026-12-27. v1.1 differs from v1.0 only in the DS menu banner:
+  `MENU_TITLE` in `tools/build.py`, 326 bytes with the banner's CRC.
+- `tools/clean.py` deletes `work/qa/manifest.tsv.ok` and `work/qa/phase8/cover`, which `release.py` needs: after a clean,
+  the next release needs the tour's runs again.
 - **Done:** phases 0-9, agent playtest included (`docs/bugs.md`, all ruled). Text: 6,508 entries in `script/*.json`, reviewed by batch and by chapter
   (`work/qa/story/d/rereview.py` and `verdicts.py` redo a chapter after a text change). Graphics: `gfx/*.tsv` drawn by
   `tools/gfx.py`; `tut1.tsv` and `tut3.tsv` are written by `gfx/gen_tut1.py` and `gen_tut3.py`: edit the script, not the table.

@@ -17,6 +17,7 @@ helps most.
 | Menus, items, elements, missions, system messages | Translated (the debug menu stays Japanese) |
 | Graphics with text | Translated (the title logo and copyright line stay) |
 | Name entry | English letters, digits and symbols |
+| Title in the DS menu | Translated (since v1.1) |
 | Ending text and credits | Translated |
 | Songs and any voice clips | Unchanged |
 

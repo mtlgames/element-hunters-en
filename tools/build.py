@@ -15,7 +15,7 @@ import time
 from pathlib import Path
 
 import ndspy.rom
-from ndspy import _lzCommon
+from ndspy import _common, _lzCommon
 
 from check_rom import ROOT, check as check_rom
 import mess
@@ -23,6 +23,7 @@ import ndsrom
 
 ORIG_ROM = ROOT / "rom" / "Element Hunters (Japan).nds"
 OUT_ROM = ROOT / "build" / "element-hunters_en.nds"
+MENU_TITLE = "Element Hunters\nBandai Namco Games"  # at most 3 lines, 127 characters
 # the game's own numbers for the text files (arm9 table 0x0217A8F0)
 FILE_NO = {n: i for i, n in enumerate(("MessDeBug", "MessMenu", "MessMode", "MessEvent", "MessScenario", "MessTalk",
                                        "MissionTxt", "MessName", "MessInfo", "MessOPED"), 1)}
@@ -62,7 +63,18 @@ def entries():
         yield from json.loads(path.read_text("utf-8"))["entries"]
 
 
-def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
+def patch_banner(rom):
+    """The title in the DS menu, English in all six language slots; the banner holds its own CRC-16 at +2."""
+    banner = bytearray(rom.iconBanner)
+    if struct.unpack_from("<H", banner)[0] != 1:
+        raise ValueError("the banner is not version 1: it has more titles and checksums")
+    for at in range(0x240, 0x840, 0x100):
+        banner[at:at + 0x100] = MENU_TITLE.encode("utf-16le").ljust(0x100, b"\0")
+    struct.pack_into("<H", banner, 2, _common.crc16(banner[0x20:0x840]))
+    rom.iconBanner = bytes(banner)
+
+
+def build(out_path=OUT_ROM,orig_path=ORIG_ROM, verify_rom=True, texts=None):
     """texts = {id: tagged text}; None = the identity build (no text, font or code change)."""
     if verify_rom:
         check_rom()
@@ -86,6 +98,7 @@ def build(out_path=OUT_ROM, orig_path=ORIG_ROM, verify_rom=True, texts=None):
         fonts.patch(rom)
         code_patches.patch(rom)
         gfx.patch(rom)
+        patch_banner(rom)
     data = ndsrom.save(rom, orig)
     out = Path(out_path)
     out.parent.mkdir(parents=True, exist_ok=True)

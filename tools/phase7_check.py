@@ -40,8 +40,12 @@ def stray_writes(orig, new):
     allowed = allowed_files()
     out = [f"file changed: {name_of.get(i, f'#{i}')}" for i in range(len(a.files))
            if a.files[i] != b.files[i] and not any(fnmatch(name_of.get(i, ""), p) for p in allowed)]
-    out += [f"{k} changed" for k in ("arm7", "arm9OverlayTable", "arm7OverlayTable", "iconBanner")
+    out += [f"{k} changed" for k in ("arm7", "arm9OverlayTable", "arm7OverlayTable")
             if getattr(a, k) != getattr(b, k)]
+    # the banner's CRC (+2) and titles (+0x240 to +0x840) are the build's; its icon and the rest are not
+    x, y = a.iconBanner, b.iconBanner
+    if (x[:2], x[4:0x240], x[0x840:]) != (y[:2], y[4:0x240], y[0x840:]):
+        out.append("iconBanner changed")
     # 0x02000BB4: the module params' end of the compressed arm9, which moves when a patched arm9 packs differently.
     words = {addr for addr, _, _ in code_patches.PATCHES} | {0x02000BB4}
     for x, y in zip(a.loadArm9().sections, b.loadArm9().sections, strict=True):
