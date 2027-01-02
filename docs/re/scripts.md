@@ -64,8 +64,12 @@ codes (libretro-database, usrcheat.dat; game `BELJ`) write to heap blocks at fix
 
 So LC12.NFTR and the mission record keep their Japanese sizes (`tests/test_fonts.py`). Still moved: blocks above
 `0x022A8580` on a mission map (`mess/*.dat` and LC8 are bigger), which no published code uses.
-Cheat databases find the game by code + CRC-32 of the header's 0x200 bytes: `9295793E` for the dump, `3E09591E` for v1.0
-and v1.1, so a device that looks it up there finds no codes for our builds (header 0x2C, 0x80 and 0xBE differ).
+S Rank is the Hunter Rank in the save data (+0x181, 5 = S; the profile shows it). All three were seen on screen in the
+Japanese game's places and, on v1.1, in the moved ones.
+Cheat lists (usrcheat.dat) find the game by code + inverted CRC-32 of the header's first 0x200 bytes (source of NitroHax,
+TWiLight Menu++, melonDS, DeSmuME): `9295793E` for the dump, `3E09591E` for v1.0 and v1.1. Since v1.2 `tools/ndsrom.py`
+solves four bytes at 0x170 for it: reserved, outside the CRC-16, not copied to RAM (GBATEK); a loader that copies them anyway
+puts them at `0x027FFF70`, which the game never reads (verified: no literal, no read in a run).
 
 ## Unverified
 - Talk scripts (`sc_tk*`) called over a map show empty or garbled boxes, in the dump too: they read their strings on from a

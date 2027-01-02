@@ -21,7 +21,9 @@ helps most.
 | Ending text and credits | Translated |
 | Songs and any voice clips | Unchanged |
 
-Tested in DeSmuME only, mostly by warping to scenes. Known issues: see [Issues](../../issues).
+The published Action Replay codes for the Japanese game (Time, HP, S Rank) write to the right places since v1.2.
+
+Tested in DeSmuME, mostly by warping to scenes, and the opening in melonDS. Not tested in DraStic or on a console. Known issues: see [Issues](../../issues).
 
 ## What's here
 
