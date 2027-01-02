@@ -5,9 +5,11 @@ import struct
 PATCHES = [
     # The current-mission record (constructor 0x0209CD04, pointer at 0x02188B6C) ends in two 0x100-byte slots: title at
     # +0x480, description at +0x580. A description over 127 characters ran into the next heap block and hung the next
-    # screen change. The record grows from 0x680 to 0x900 bytes: room for 447 characters.
-    (0x0209CF3C, 0xE3A00D1A, 0xE3A00D24),  # mov r0, #0x680 -> #0x900   allocation
-    (0x0209CE34, 0xE3A02C02, 0xE3A02D12),  # mov r2, #0x200 -> #0x480   cleared at start
+    # screen change. The title's slot is cut to 0x80 bytes (63 characters), so the description gets 0x180 (191). The
+    # record must keep its size: a bigger one moves the player's HP, where cheat codes write (issue #1).
+    (0x0209D84C, 0xE0800401, 0xE0800381),  # add r0, r0, r1, lsl #8 -> #7   the getter all readers use
+    (0x0209DB30, 0xE0870405, 0xE0870385),  # add r0, r7, r5, lsl #8 -> #7   copy
+    (0x0209DB3C, 0xE08A0405, 0xE08A0385),  # add r0, sl, r5, lsl #8 -> #7   its end mark
     # Mission info and report put the field after a name by its character count x a full-width glyph; English names
     # are at most 6 px per character (lc12).
     (0x02123E64, 0xE280000E, 0xE2800005),  # add r0, r0, #14 -> #5      after the opening quote

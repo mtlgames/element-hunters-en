@@ -49,6 +49,7 @@ class Font:
         for _, _, _, table in self.maps:
             for code, i in table.items():
                 self.codes.setdefault(code, i)
+        self.spare = []  # codes whose glyphs new characters may take
 
     def _map(self, o):
         a, b, kind = struct.unpack_from("<HHH", self.data, o + 8)
@@ -88,6 +89,9 @@ class Font:
         i = self.codes.get(code)
         if i is not None and list(self.codes.values()).count(i) == 1:
             self.glyphs[i] = glyph
+        elif self.spare:  # no glyph moves: FNIF names the fallback glyph by its number
+            self.codes[code] = self.codes.pop(self.spare.pop(0))
+            self.glyphs[self.codes[code]] = glyph
         else:
             self.codes[code] = len(self.glyphs)
             self.glyphs.append(glyph)

@@ -70,7 +70,8 @@ Full-width ！？ are ordinary characters (U+FF01, U+FF1F). Note: `MessTalk:2045
 - The player name holds 8 characters; a longer default name (`MessMode:191`) ends in a black screen (verified).
 - The current mission's title and description are copied into a 0x680-byte heap record with 0x100 bytes for each (title
   `+0x480`, description `+0x580`; unchecked copy at `0x0209DB38`). More than 127 characters hangs the next screen change
-  (verified). `tools/code_patches.py` enlarges the record: the description holds 447. Everything else is drawn straight
+  (verified). `tools/code_patches.py` moves the description to `+0x500`: title 63, description 191 characters, same record
+  size (scripts.md, Heap and cheat codes). Everything else is drawn straight
   from the loaded file, which gets as much memory as it needs (verified: all files at 2-3 times their size).
 - Mission info and report place the field after a label by its character count, not its width: count x 14 px (`0x02123EBC`,
   `0x021242E0`), x 12 (`0x021241DC`), x 7 (`0x021238F8`, `0x02124394`). A normal QEX hunt's target line has its own

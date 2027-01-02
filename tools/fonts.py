@@ -11,6 +11,7 @@ from nftr import Font, Glyph
 
 SPACE = 4  # px; letters are 5 px of ink + 1 px of shadow + 1 px gap
 LC12 = ("LC12.NFTR", "LC12_INFO.NFTR", "LC12_OPED.NFTR")
+KANJI = "剣銃小大"  # still in the text (MessDeBug)
 
 
 def read_art(path):
@@ -44,8 +45,11 @@ def ink_width(rows):
 
 
 def english(data):
-    """An LC12 font with proportional ASCII. Every other glyph keeps its cell and widths."""
+    """An LC12 font with proportional ASCII. New characters take the cells of kanji no English text uses, every other
+    glyph stays. The file must not outgrow the Japanese one: LC12 is loaded at boot, and its size moves everything
+    behind it on the heap, where cheat codes write (issue #1)."""
     font = Font(data)
+    font.spare = [c for c in font.codes if 0x4E00 <= c < 0xA000 and chr(c) not in KANJI]
     for ch, (first, ink) in read_art(ROOT / "fonts" / "lc12_extra.txt").items():
         font.set(ch, shadowed(first, ink, font.w, font.h))
     for code in range(0x21, 0x7F):
@@ -58,7 +62,7 @@ def english(data):
         g = font.get(chr(ord(wide) - 0xFEE0))
         if g:
             font.set(wide, Glyph(g.rows, (13 - g.width) // 2, g.width, 13))
-    return font.build()
+    return font.build().ljust(len(data), b"\0")
 
 
 def latin_lc8(data):

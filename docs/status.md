@@ -18,6 +18,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `release.py --version X.Y`. Reviewer flags on mid-sentence page breaks are the game's own (Japanese `{page}`).
 - **Human QA** (2026-12-27, one report, `docs/bugs.md`): `humanqa.py serve --orca --play-arg=--strings=build/strings.tsv
   --play-arg=--hook=tools/debug/textlog.lua`. An arm9 change makes the whole tour stale: collect fixes, re-tour once.
+- **Issue #1** (Action Replay codes, 2027-01-02): fixed in the source, not released; build sha1
+  `19ae890540c68609118e52dd98f6bcd386a2a913` (`docs/re/scripts.md`, Heap and cheat codes). The arm9 and the fonts changed, so
+  the next release needs the whole tour again.
 - **Next:** player reports (GitHub issues). Nobody has played the game through: QA reached scenes by warping.
 - **Limits of the debug tool:**
   - Events, talks and bosses are called over the lobby or a mission map: backgrounds and actors can differ.
@@ -27,4 +30,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Limits in `docs/boxes.tsv`:** store line breaks (`{nl}`), the game wraps mid-word. Dialogue: 3 lines of 184 px, the third
   168 px; the build splits longer texts into pages. Default player name (`MessMode:191`): 8 characters at most.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** the reply on issue #1 and a v1.2 release.

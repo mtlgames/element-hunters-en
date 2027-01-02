@@ -50,6 +50,23 @@ bits, u16 resolve points, u16 element, u16 0); +0x4C0 element bank, 4 bytes an e
 `0x020C39B4`). Made-up ability bits draw garbled icons, in the original too: leave them 0.
 The mode argument of `0x0201CF40` is kept at `0x021888A4`. Mode 17 is a tutorial picture page, 21 the element code screen.
 
+## Heap and cheat codes (verified: allocation logs of both games side by side, issue #1)
+One first-fit heap (alloc `0x02154E28`, free `0x02154F30`, new `0x02008B90`). `0x02016E0C` loads a file into a block of its
+size, so a file that stays loaded and grew, or a bigger record, moves every block after it. The published Action Replay
+codes (libretro-database, usrcheat.dat; game `BELJ`) write to heap blocks at fixed addresses:
+
+| Code | Japanese, and ours after v1.1 | v1.0, v1.1 | Block |
+|---|---|---|---|
+| Time 99'99"99 | `021E0270 21636300` | `021E05D0 21636300` | scene engine (`0x02019EF0`) |
+| HP never decreases | `021EC480 003E8000` | `021ECA60 003E8000` | the player (`0x0201A268`), after the mission record |
+| S Rank | `221A4741 00000005` | `221A4AA1 00000005` | made at boot, right after LC12.NFTR |
+| Moon Jump | pointer at `0x021888E4` (static) | same | - |
+
+So LC12.NFTR and the mission record keep their Japanese sizes (`tests/test_fonts.py`). Still moved: blocks above
+`0x022A8580` on a mission map (`mess/*.dat` and LC8 are bigger), which no published code uses.
+Cheat databases find the game by code + CRC-32 of the header's 0x200 bytes: `9295793E` for the dump, `3E09591E` for v1.0
+and v1.1, so a device that looks it up there finds no codes for our builds (header 0x2C, 0x80 and 0xBE differ).
+
 ## Unverified
 - Talk scripts (`sc_tk*`) called over a map show empty or garbled boxes, in the dump too: they read their strings on from a
   pointer the call does not set. Reach talk text by talking to the characters, or with the string viewer.
