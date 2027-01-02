@@ -1,6 +1,7 @@
 """The phase-7 write check must see a change no build step makes."""
 import struct
 import sys
+import zlib
 from pathlib import Path
 
 import ndspy.rom
@@ -31,6 +32,9 @@ def test_english_build_writes_only_what_it_means_to(tmp_path):
     assert len(new) == len(orig)
     assert new[0x1000:0x1004] == orig[0x1000:0x1004]
     assert struct.unpack_from("<H", new, 0x15E)[0] == crc16(new[:0x15E])
+    # cheat lists (usrcheat.dat) look the game up by the inverted CRC-32 of the first 0x200 bytes; nothing else may move for it
+    assert zlib.crc32(new[:0x200]) ^ 0xFFFFFFFF == 0x9295793E
+    assert {i for i in range(0x200) if new[i] != orig[i]} <= {*range(0x2C, 0x30), *range(0x80, 0x84), 0xBE, 0xBF, *range(0x170, 0x174)}
     # the DS menu title: English in all six slots, under the banner's own CRC
     banner = ndspy.rom.NintendoDSRom(new).iconBanner
     titles = {banner[at:at + 0x100].decode("utf-16le").rstrip("\0") for at in range(0x240, 0x840, 0x100)}

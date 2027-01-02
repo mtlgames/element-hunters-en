@@ -9,10 +9,13 @@ byte-exact against a retail dump; save() undoes it:
     cut at 0x80), so it is recomputed, not copied;
   - the header CRC (0x15E) stays the dump's: nds-bootstrap (anti-piracy fixes) and flashcart menus (AKAIO
     savelist.bin) look games up by game code + header CRC. Two reserved zero bytes (0xBE) are solved so the CRC
-    still checks.
+    still checks;
+  - the CRC-32 of the first 0x200 bytes stays the dump's too, through four reserved zero bytes at 0x170: cheat lists
+    (usrcheat.dat in NitroHax, TWiLight Menu++, melonDS, DeSmuME) look games up by game code + that CRC.
 """
 import struct
 import sys
+import zlib
 
 import ndspy.rom
 from ndspy import _common
@@ -28,20 +31,25 @@ def save(rom, orig):
 		del out[end:]
 		struct.pack_into("<I", out, 0x80, end)
 	if orig[0xBE:0xC0] == b"\0\0":  # reserved in retail headers
-		out[0xBE:0xC0] = crc_fill(out[:0xBE], out[0xC0:0x15E], struct.unpack_from("<H", orig, 0x15E)[0])
+		out[0xBE:0xC0] = crc_fill(0xA001, _common.crc16(out[:0xBE]), out[0xC0:0x15E], struct.unpack_from("<H", orig, 0x15E)[0])
 	struct.pack_into("<H", out, 0x15E, _common.crc16(out[:0x15E]))
+	if orig[0x170:0x174] == b"\0\0\0\0":  # reserved, outside the CRC-16, not copied to RAM (GBATEK)
+		out[0x170:0x174] = crc_fill(0xEDB88320, ~zlib.crc32(out[:0x170]) & 0xFFFFFFFF, out[0x174:0x200],
+									~zlib.crc32(orig[:0x200]) & 0xFFFFFFFF)
 	return bytes(out + b"\xff" * (len(orig) - len(out)))
 
 
-def crc_fill(head, tail, want):
-	"""The 2 bytes that make the header CRC-16 (0xA001, init 0xFFFF) of head + them + tail equal `want`."""
+def crc_fill(poly, crc, tail, want):
+	"""The bytes that take a reflected CRC's register from `crc` to `want`, with `tail` after them."""
+	width = poly.bit_length()
+
 	def back(c, bits):  # undo `bits` zero-input steps
 		for _ in range(bits):
-			c = ((c ^ 0xA001) << 1 | 1) if c & 0x8000 else c << 1
+			c = ((c ^ poly) << 1 | 1) if c >> width - 1 else c << 1
 		return c
 	for b in reversed(tail):
 		want = back(want, 8) ^ b
-	return (back(want, 16) ^ _common.crc16(head)).to_bytes(2, "little")
+	return (back(want, width) ^ crc).to_bytes(width // 8, "little")
 
 
 if __name__ == "__main__":
